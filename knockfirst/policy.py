@@ -203,12 +203,13 @@ def _plain(text):
 
 # "we close AI PRs without review" is a ban: a "without" that comes after the closing verb describes how they
 # close, not a condition on the contributor.
-CLOSING = re.compile(r"\b(clos|reject|declin|remov|delet|ban)\w*\b")
+CLOSING = re.compile(r"\b(we|we'll|we will|maintainers|they|will be|are|is|gets?|may be|can be) (\w+ ){0,2}?(clos|reject|declin|remov|delet|ban)\w*\b")
 
 
 def _condition(low):
     for m in CONDITION.finditer(low):
-        if m.group(0).startswith("without") and CLOSING.search(low[:m.start()]):
+        clause = re.split(r"[,;:]", low[:m.start()])[-1]  # only the part of the sentence the "without" is in
+        if m.group(0).startswith("without") and CLOSING.search(clause):
             continue
         return m
     return None

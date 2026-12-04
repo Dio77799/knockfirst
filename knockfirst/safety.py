@@ -138,7 +138,7 @@ def _only_makes_folders(text, key):
 
     The key must appear once and outside a comment; two copies or a commented one are read by hand.
     """
-    if text.count(f'"{key}"') != 1 or "/*" in text:
+    if text.count(f'"{key}"') != 1 or "/*" in text or "\\u" in text:
         return False
     m = re.search(rf'"{key}"\s*:\s*"([^"\\]*)"', text)
     if not m:
