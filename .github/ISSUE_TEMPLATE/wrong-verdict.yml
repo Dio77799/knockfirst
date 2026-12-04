@@ -1,0 +1,31 @@
+name: This verdict is wrong
+description: The AI rule shown for a project does not match what the project wrote.
+title: "Wrong verdict: OWNER/REPO"
+labels: ["verdict"]
+body:
+  - type: input
+    id: repo
+    attributes:
+      label: Project
+      placeholder: owner/repo
+    validations:
+      required: true
+  - type: input
+    id: line
+    attributes:
+      label: Link to the line that has the rule
+      placeholder: https://github.com/owner/repo/blob/main/CONTRIBUTING.md#L42
+    validations:
+      required: true
+  - type: dropdown
+    id: verdict
+    attributes:
+      label: What it should say
+      options: [banned, disclose, allowed, mixed, scoped, none]
+    validations:
+      required: true
+  - type: textarea
+    id: more
+    attributes:
+      label: Anything else
+      description: If you maintain the project, say so. Corrections from maintainers go first.

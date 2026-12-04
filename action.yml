@@ -1,0 +1,21 @@
+name: knockfirst
+description: Check that your repo states an AI contribution policy and that nothing in it runs by itself when an agent opens it.
+branding:
+  icon: shield
+  color: green
+inputs:
+  fail-on:
+    description: Comma list of verdicts that fail the job (danger, caution, unknown, banned, disclose, allowed).
+    default: danger
+runs:
+  using: composite
+  steps:
+    - uses: actions/setup-python@v5
+      with:
+        python-version: "3.12"
+    - shell: bash
+      env:
+        FAIL_ON: ${{ inputs.fail-on }}
+      run: |
+        python -m pip install --quiet "${{ github.action_path }}"
+        knockfirst "$GITHUB_WORKSPACE" --no-color --fail-on "$FAIL_ON"

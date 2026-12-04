@@ -1,0 +1,378 @@
+{
+ "activepieces/activepieces": {
+  "archived": false,
+  "description": "AI Agents & MCPs & AI Workflow Automation • (~400 MCP servers for AI agents) • AI Automation / AI Agent with MCPs • AI Workflows & AI Agents • MCPs for AI Agents",
+  "good_first": {
+   "capped": false,
+   "label": "good first issue",
+   "open": 0
+  },
+  "license": "NOASSERTION",
+  "measured_on": "2026-12-03",
+  "outside_prs": {
+   "closed_sample": 100,
+   "merged": 75,
+   "outside": 0,
+   "since": "2026-11-25T11:57:44Z"
+  },
+  "policy_files": {
+   ".github/CODE_OF_CONDUCT.md": "56a73ea00d0093e54a2b5ac2b9d750f6a148f018",
+   ".github/pull_request_template.md": "1cf500d5be0d26ce0be249a7fdd83d70b37eef3b",
+   "AGENTS.md": "bb0537b9bd624c32a258ce17c890b7233cf4cbe2",
+   "CLAUDE.md": "1fe137bff98902b1e6dcb872a398a46efd7cd790",
+   "CONTRIBUTING.md": "558799fe42b21f600823555ed7aeaf0470aa79aa",
+   "README.md": "a0b8adff34d2909d02480a2ed61a13b4e87a2ce4",
+   "docs/CLAUDE.md": "4be1cf7d46ce427e23610f5ac714dd0997318919",
+   "docs/README.md": "055c983adbe012e7990378a0d2f784a6379aa0d6"
+  },
+  "pushed_at": "2026-12-03T02:32:39Z",
+  "ref": "main",
+  "repo": "activepieces/activepieces",
+  "safe": {
+   "findings": 5,
+   "partial": true,
+   "verdict": "caution"
+  },
+  "seed": "activepieces/activepieces",
+  "stars": 25849,
+  "url": "https://github.com/activepieces/activepieces"
+ },
+ "appflowy-io/appflowy": {
+  "archived": false,
+  "description": "Bring projects, wikis, and teams together with AI. AppFlowy is the AI collaborative workspace where you achieve more without losing control of your data. The leading open source Notion alternative.",
+  "good_first": {
+   "capped": false,
+   "label": "good first issue for devs",
+   "open": 8
+  },
+  "license": "AGPL-3.0",
+  "measured_on": "2026-12-03",
+  "outside_prs": {
+   "closed_sample": 100,
+   "merged": 3,
+   "outside": 2,
+   "since": "2026-03-20T06:02:01Z"
+  },
+  "policy_files": {
+   ".github/PULL_REQUEST_TEMPLATE.md": "f71d51f2636bb02067e7429a6b274e5ee20b8ffa",
+   "CODE_OF_CONDUCT.md": "ab8693f1db746f3139968dfb9b8085c037e128bf",
+   "README.md": "4072edec24f1e38f47c48ec774eca09ce06af354",
+   "doc/CONTRIBUTING.md": "349c087c70f2d02c95195b0c90de3c557d18f072"
+  },
+  "pushed_at": "2026-11-15T11:08:51Z",
+  "ref": "main",
+  "repo": "AppFlowy-IO/AppFlowy",
+  "safe": {
+   "findings": 0,
+   "partial": false,
+   "verdict": "clear"
+  },
+  "seed": "AppFlowy-IO/appflowy",
+  "stars": 79894,
+  "url": "https://github.com/AppFlowy-IO/AppFlowy"
+ },
+ "bangle-io/bangle-io": {
+  "archived": false,
+  "description": "A web only WYSIWYG note taking app that saves notes locally in markdown format. v2: https://app.bangle.io/",
+  "good_first": {
+   "capped": false,
+   "label": "good first issue",
+   "open": 0
+  },
+  "license": "AGPL-3.0",
+  "measured_on": "2026-12-03",
+  "outside_prs": {
+   "closed_sample": 100,
+   "merged": 92,
+   "outside": 89,
+   "since": "2026-07-06T03:31:23Z"
+  },
+  "policy_files": {
+   "AGENTS.md": "af1639ab806b6850db62bb7d350d18ae01686b3a",
+   "CLAUDE.md": "47dc3e3d863cfb5727b87d785d09abf9743c0a72",
+   "CONTRIBUTING.md": "b1f4bfca0c378b60f4087d4ee0b627f633bbccf7",
+   "README.md": "6983b455c428ee399f74027b4a750e469597bb20"
+  },
+  "pushed_at": "2026-11-30T18:49:00Z",
+  "ref": "main",
+  "repo": "bangle-io/bangle-io",
+  "safe": {
+   "findings": 0,
+   "partial": true,
+   "verdict": "clear"
+  },
+  "seed": "bangle-io/bangle-io",
+  "stars": 1236,
+  "url": "https://github.com/bangle-io/bangle-io"
+ },
+ "boostio/boostnote-app": {
+  "archived": true,
+  "description": "Boost Note is a document driven project management tool that maximizes remote DevOps team velocity.",
+  "good_first": {
+   "capped": false,
+   "label": null,
+   "open": 0
+  },
+  "license": "NOASSERTION",
+  "measured_on": "2026-12-03",
+  "outside_prs": {
+   "closed_sample": 100,
+   "merged": 60,
+   "outside": 42,
+   "since": "2022-02-06T23:38:35Z"
+  },
+  "policy_files": {
+   "CODE_OF_CONDUCT.md": "260103eea4daa029f9f9000265c2d69edb621f06",
+   "CONTRIBUTING.md": "bc1b20bcc3a6734d9b42131ff4a3460e18bf6d3b",
+   "readme.md": "5483bac6e1bcf2d653cf8f514f4edbbf378ed010"
+  },
+  "pushed_at": "2026-03-17T06:23:53Z",
+  "ref": "master",
+  "repo": "BoostIO/BoostNote-App",
+  "safe": {
+   "findings": 1,
+   "partial": false,
+   "verdict": "clear"
+  },
+  "seed": "BoostIO/BoostNote-App",
+  "stars": 4037,
+  "url": "https://github.com/BoostIO/BoostNote-App"
+ },
+ "churichard/notabase": {
+  "archived": false,
+  "description": "A second brain for your knowledge, thoughts, and ideas.",
+  "good_first": {
+   "capped": false,
+   "label": "good first issue",
+   "open": 0
+  },
+  "license": "AGPL-3.0",
+  "measured_on": "2026-12-03",
+  "outside_prs": {
+   "closed_sample": 100,
+   "merged": 27,
+   "outside": 0,
+   "since": "2025-12-07T22:33:18Z"
+  },
+  "policy_files": {
+   "README.md": "64c2f688893831fc7e36db10dc8971436bd46437"
+  },
+  "pushed_at": "2026-07-17T17:01:40Z",
+  "ref": "main",
+  "repo": "churichard/notabase",
+  "safe": {
+   "findings": 1,
+   "partial": false,
+   "verdict": "clear"
+  },
+  "seed": "churichard/notabase",
+  "stars": 915,
+  "url": "https://github.com/churichard/notabase"
+ },
+ "mattermost-community/focalboard": {
+  "archived": false,
+  "description": "Focalboard is an open source, self-hosted alternative to Trello, Notion, and Asana.",
+  "good_first": {
+   "capped": false,
+   "label": "Good First Issue",
+   "open": 11
+  },
+  "license": "NOASSERTION",
+  "measured_on": "2026-12-03",
+  "outside_prs": {
+   "closed_sample": 100,
+   "merged": 56,
+   "outside": 40,
+   "since": "2023-07-10T15:46:55Z"
+  },
+  "policy_files": {
+   "CONTRIBUTING.md": "26378e1373a883da87859c38ddce92c83e2ca710",
+   "README.md": "3da7d00b7a8e237c74ea48e5fee50067383837ef",
+   "docs/README.md": "1bbec21686bce73529717ef9604e6bb46ed3925a",
+   "pull_request_template.md": "713d3ea4465b9726ef4e0f061a2d8e9f67ea7714"
+  },
+  "pushed_at": "2026-05-18T16:05:00Z",
+  "ref": "main",
+  "repo": "mattermost-community/focalboard",
+  "safe": {
+   "findings": 0,
+   "partial": false,
+   "verdict": "clear"
+  },
+  "seed": "mattermost/focalboard",
+  "stars": 26582,
+  "url": "https://github.com/mattermost-community/focalboard"
+ },
+ "n8n-io/n8n": {
+  "archived": false,
+  "description": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
+  "good_first": {
+   "capped": false,
+   "label": "Good First Issue",
+   "open": 0
+  },
+  "license": "NOASSERTION",
+  "measured_on": "2026-12-03",
+  "outside_prs": {
+   "closed_sample": 100,
+   "merged": 92,
+   "outside": 53,
+   "since": "2026-12-01T14:10:02Z"
+  },
+  "policy_files": {
+   ".github/CLAUDE.md": "2d4b1f74576c4aa45cb25cd5c746c4aa11bc5d89",
+   ".github/pull_request_template.md": "2cf98af0919b9c03dbb67984c9b4ffe339d70b1a",
+   "AGENTS.md": "660fe6312347b1aa5d02a913cbc209a9dd1e1a91",
+   "CLAUDE.md": "43c994c2d3617f947bcb5adf1933e21dabe46bb5",
+   "CODE_OF_CONDUCT.md": "0cc6a5543af3ea7bdcabc54f539402fb1b6a3fc8",
+   "CONTRIBUTING.md": "dc905525bfb9ae7c57f4a352d826b113e6dc62cd",
+   "README.md": "2d2053d58750e70ca43f946ab75a6ec5d532f87c"
+  },
+  "pushed_at": "2026-12-03T03:13:39Z",
+  "ref": "master",
+  "repo": "n8n-io/n8n",
+  "safe": {
+   "findings": 9,
+   "partial": true,
+   "verdict": "caution"
+  },
+  "seed": "n8n-io/n8n",
+  "stars": 212906,
+  "url": "https://github.com/n8n-io/n8n"
+ },
+ "outline/outline": {
+  "archived": false,
+  "description": "The fastest knowledge base for growing teams. Beautiful, realtime collaborative, feature packed, and markdown compatible.",
+  "good_first": {
+   "capped": false,
+   "label": "good first issue",
+   "open": 0
+  },
+  "license": "NOASSERTION",
+  "measured_on": "2026-12-03",
+  "outside_prs": {
+   "closed_sample": 100,
+   "merged": 100,
+   "outside": 0,
+   "since": "2026-11-26T23:59:09Z"
+  },
+  "policy_files": {
+   "AGENTS.md": "032e8e2346e33f1df2b5617ebc38bd1d91e8a03e",
+   "README.md": "d2322f6e876fedef7110d4374f0f0dd09d514c18",
+   "docs/CODE_OF_CONDUCT.md": "67dcad92ac6e5729ce1f5c79ce5df9e7776ad6ca"
+  },
+  "pushed_at": "2026-12-03T03:12:59Z",
+  "ref": "main",
+  "repo": "outline/outline",
+  "safe": {
+   "findings": 2,
+   "partial": false,
+   "verdict": "clear"
+  },
+  "seed": "outline/outline",
+  "stars": 41455,
+  "url": "https://github.com/outline/outline"
+ },
+ "pipedreamhq/pipedream": {
+  "archived": false,
+  "description": "Connect APIs, remarkably fast.  Free for developers.",
+  "good_first": {
+   "capped": true,
+   "label": "good first issue",
+   "open": 100
+  },
+  "license": "NOASSERTION",
+  "measured_on": "2026-12-03",
+  "outside_prs": {
+   "closed_sample": 100,
+   "merged": 73,
+   "outside": 34,
+   "since": "2026-10-27T19:14:15Z"
+  },
+  "policy_files": {
+   ".github/pull_request_template.md": "a377836c1433628ce46da5edb312e99968085583",
+   "CONTRIBUTING.md": "1e3ceb95c692c63c07709d98136242fd6f8fcc6c",
+   "README.md": "d055ce1830c7b3a1e384903b9e177948241909f7"
+  },
+  "pushed_at": "2026-12-02T21:49:07Z",
+  "ref": "master",
+  "repo": "PipedreamHQ/pipedream",
+  "safe": {
+   "findings": 1,
+   "partial": false,
+   "verdict": "clear"
+  },
+  "seed": "PipedreamHQ/pipedream",
+  "stars": 11809,
+  "url": "https://github.com/PipedreamHQ/pipedream"
+ },
+ "temporalio/temporal": {
+  "archived": false,
+  "description": "Temporal service",
+  "good_first": {
+   "capped": false,
+   "label": "good first issue",
+   "open": 6
+  },
+  "license": "MIT",
+  "measured_on": "2026-12-03",
+  "outside_prs": {
+   "closed_sample": 100,
+   "merged": 64,
+   "outside": 44,
+   "since": "2026-11-21T11:28:07Z"
+  },
+  "policy_files": {
+   ".github/PULL_REQUEST_TEMPLATE.md": "68005f6d8b18c6f5fb764f1d157805bdd9864960",
+   "AGENTS.md": "ecce76b6a75e5e138c3076d7a3880365096ae4f2",
+   "CONTRIBUTING.md": "3da213c1e944998f2a53c6a8cb57b393c2365362",
+   "README.md": "d89e30ebb9863ea82c9203e1e696170ea9484af9",
+   "docs/README.md": "7a3f52d66527b116330c93c9387156a597d0b5f2"
+  },
+  "pushed_at": "2026-12-03T03:14:37Z",
+  "ref": "main",
+  "repo": "temporalio/temporal",
+  "safe": {
+   "findings": 0,
+   "partial": false,
+   "verdict": "clear"
+  },
+  "seed": "temporalio/temporal",
+  "stars": 24848,
+  "url": "https://github.com/temporalio/temporal"
+ },
+ "tracardi/tracardi": {
+  "archived": false,
+  "description": "TRACARDI is a new HOME for your customer data. TRACARDI is an Composable API-first solution for any company that need inexpensive CDP to intergrate with. ",
+  "good_first": {
+   "capped": false,
+   "label": "good first issue",
+   "open": 11
+  },
+  "license": "NOASSERTION",
+  "measured_on": "2026-12-03",
+  "outside_prs": {
+   "closed_sample": 100,
+   "merged": 90,
+   "outside": 84,
+   "since": "2022-07-03T20:41:58Z"
+  },
+  "policy_files": {
+   ".github/pull_request_template.md": "95faa85833e15f9efaa1d3bc3c9ae80dabc90d64",
+   "CODE_OF_CONDUCT.md": "2731e6928e10b35b4a23e477c61e10e809efa23f",
+   "CONTRIBUTING.md": "613ac2a5ed71ed186cd8ea3b111e2c392418872c",
+   "README.md": "8620edcce78bf014ef841dd71b6adb6da1531cee"
+  },
+  "pushed_at": "2026-09-22T15:34:42Z",
+  "ref": "1.1.x",
+  "repo": "Tracardi/tracardi",
+  "safe": {
+   "findings": 0,
+   "partial": false,
+   "verdict": "clear"
+  },
+  "seed": "tracardi/tracardi",
+  "stars": 658,
+  "url": "https://github.com/Tracardi/tracardi"
+ }
+}

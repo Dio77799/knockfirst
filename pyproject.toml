@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "knockfirst"
+version = "0.1.0"
+description = "Before you or your agent touch a repo: is it safe to open, and do the maintainers welcome AI help?"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE", "LICENSE-DATA", "CREDITS.md"]
+authors = [{ name = "James V" }]
+requires-python = ">=3.9"
+dependencies = []
+keywords = ["ai", "agents", "open-source", "contributing", "security", "mcp", "claude-code"]
+classifiers = [
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "Programming Language :: Python :: 3",
+    "Topic :: Software Development :: Quality Assurance",
+    "Topic :: Security",
+]
+
+[project.urls]
+Homepage = "https://github.com/Dio77799/knockfirst"
+Issues = "https://github.com/Dio77799/knockfirst/issues"
+
+[project.scripts]
+knockfirst = "knockfirst.cli:main"
+knockfirst-mcp = "knockfirst.mcp:main"
+
+[tool.setuptools]
+packages = ["knockfirst"]

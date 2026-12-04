@@ -1,0 +1,122 @@
+[
+ [
+  "banned",
+  "We will not accept pull requests that were produced with AI coding assistants."
+ ],
+ [
+  "banned",
+  "Contributions that include LLM generated text or code are not welcome here."
+ ],
+ [
+  "banned",
+  "Any code produced by Copilot, ChatGPT, Claude or similar must not be submitted."
+ ],
+ [
+  "banned",
+  "The use of generative AI to create contributions is not permitted."
+ ],
+ [
+  "banned",
+  "We ask that you do not submit patches created by language models."
+ ],
+ [
+  "banned",
+  "PRs authored by AI agents are closed on sight."
+ ],
+ [
+  "banned",
+  "Vibe coded pull requests will be rejected."
+ ],
+ [
+  "banned",
+  "Please refrain from using AI tools when writing code for this repository."
+ ],
+ [
+  "disclose",
+  "When AI tools were used to write any part of a pull request, the author must disclose it."
+ ],
+ [
+  "disclose",
+  "Please indicate in your PR whether you used an AI assistant."
+ ],
+ [
+  "disclose",
+  "If an AI tool wrote part of your change, mention it in the commit message."
+ ],
+ [
+  "disclose",
+  "- [x] This PR contains code generated with AI and I have reviewed it"
+ ],
+ [
+  "disclose",
+  "AI assistance must be acknowledged in the pull request description."
+ ],
+ [
+  "allowed",
+  "Contributors may use AI tools as long as they follow the code of conduct."
+ ],
+ [
+  "allowed",
+  "Using an LLM to draft documentation is perfectly acceptable."
+ ],
+ [
+  "allowed",
+  "We have no problem with AI assisted pull requests."
+ ],
+ [
+  "allowed",
+  "AI generated code is welcome provided that it passes review."
+ ],
+ [
+  "allowed",
+  "You are free to use whatever tools you like, including AI assistants."
+ ],
+ [
+  "allowed",
+  "We will close AI generated PRs that do not follow the template."
+ ],
+ [
+  "allowed",
+  "Do not blindly paste output from ChatGPT into a PR."
+ ],
+ [
+  "none",
+  "Our AI team meets on Thursdays to review proposals."
+ ],
+ [
+  "none",
+  "Do not open a pull request that only bumps the LLM dependency."
+ ],
+ [
+  "none",
+  "Copilot users can find the VS Code settings in docs/editor.md."
+ ],
+ [
+  "none",
+  "We do not accept changes to the generated parser files, regenerate them instead."
+ ],
+ [
+  "none",
+  "Pull requests that touch the AI module must include tests."
+ ],
+ [
+  "none",
+  "Please state your operating system when filing a bug about the Claude integration."
+ ],
+ [
+  "none",
+  "The machine learning models in this repo are not covered by the MIT license."
+ ],
+ [
+  "none",
+  "Large language models are evaluated nightly in CI."
+ ],
+ [
+  "none",
+  "Feel free to open an issue if you think the AI agent example is broken."
+ ],
+ [
+  "none",
+  "Generated files are rejected by the linter, so do not commit them."
+ ]
+]

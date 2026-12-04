@@ -1,0 +1,110 @@
+[
+ [
+  "banned",
+  "We do not accept contributions generated with the help of large language models."
+ ],
+ [
+  "banned",
+  "Submissions created with generative AI tools will be rejected."
+ ],
+ [
+  "banned",
+  "This project does not accept code written by AI."
+ ],
+ [
+  "banned",
+  "Use of AI code generators is prohibited for all contributions."
+ ],
+ [
+  "banned",
+  "Do **not** post LLM-generated review comments."
+ ],
+ [
+  "banned",
+  "AI generated patches will not be merged."
+ ],
+ [
+  "banned",
+  "We don't take pull requests written by ChatGPT or similar tools."
+ ],
+ [
+  "disclose",
+  "If you used any AI tool, please disclose this in your pull request."
+ ],
+ [
+  "disclose",
+  "Tell us in the PR description if an LLM helped you write the change."
+ ],
+ [
+  "disclose",
+  "- [ ] I have disclosed any use of AI tools in this PR"
+ ],
+ [
+  "disclose",
+  "Commits made with AI assistance must include an Assisted-by trailer."
+ ],
+ [
+  "disclose",
+  "You must state whether generative AI was used."
+ ],
+ [
+  "allowed",
+  "You are welcome to use AI tools, but you are responsible for the code you submit."
+ ],
+ [
+  "allowed",
+  "Using Copilot or similar assistants is fine."
+ ],
+ [
+  "allowed",
+  "We accept AI assisted contributions as long as a human has reviewed them."
+ ],
+ [
+  "allowed",
+  "Feel free to use an LLM to help, just make sure you understand the result."
+ ],
+ [
+  "allowed",
+  "AI tools may be used to help write code."
+ ],
+ [
+  "allowed",
+  "We close AI generated PRs that the author clearly has not reviewed."
+ ],
+ [
+  "allowed",
+  "Do not submit AI output you cannot explain."
+ ],
+ [
+  "none",
+  "This is an AI framework; do not commit API keys."
+ ],
+ [
+  "none",
+  "Do not submit PRs that change the default LLM model without an issue."
+ ],
+ [
+  "none",
+  "We reject PRs that add new AI providers without tests."
+ ],
+ [
+  "none",
+  "Issues about Copilot integration should go to the extension repo."
+ ],
+ [
+  "none",
+  "Please declare new dependencies in pyproject.toml, including AI SDKs."
+ ],
+ [
+  "none",
+  "Don't forget to run the AI evaluation suite before opening a PR."
+ ],
+ [
+  "none",
+  "Generative models are loaded lazily; do not import them at module level."
+ ],
+ [
+  "none",
+  "We welcome contributions of all kinds, from docs to new LLM backends."
+ ]
+]

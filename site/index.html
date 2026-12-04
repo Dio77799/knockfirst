@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>knockfirst: open source alternatives and their AI contribution rules</title>
+<meta name="description" content="Open source alternatives to the apps you know, and whether they welcome your AI assisted pull request.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; base-uri 'none'; form-action 'none'">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>Alternative to&hellip;</h1>
+  <p class="lead">Open source alternatives to the apps you know, and whether they welcome your AI assisted pull request.
+  Every AI rule shown here quotes the project's own words and was read by a person.</p>
+  <label class="search">
+    <span class="sr">Search by product or project</span>
+    <input id="q" type="search" placeholder="Notion, Zapier, TeamViewer, Auth0&hellip;" autocomplete="off" autofocus>
+  </label>
+  <p class="examples">Try <button type="button" class="ex">Notion</button> <button type="button" class="ex">Zapier</button>
+  <button type="button" class="ex">Firebase</button> <button type="button" class="ex">Google Analytics</button></p>
+  <div class="chips" role="group" aria-label="Filters">
+    <button type="button" class="chip" data-f="allowed">Welcomes AI help</button>
+    <button type="button" class="chip" data-f="disclose">Asks you to disclose</button>
+    <button type="button" class="chip" data-f="banned">No AI</button>
+    <button type="button" class="chip" data-f="mixed">Mixed or partial rules</button>
+    <button type="button" class="chip" data-f="none">No written policy</button>
+    <button type="button" class="chip" data-f="unreviewed">Not checked yet</button>
+    <button type="button" class="chip" data-f="outside">Merges outside PRs</button>
+    <button type="button" class="chip" data-f="gfi">Has good first issues</button>
+    <button type="button" class="chip" data-f="inactive">Show inactive</button>
+  </div>
+  <p id="summary" class="summary" aria-live="polite"></p>
+</header>
+<main id="list"></main>
+<footer>
+  <p>Respect the rule each project wrote. A project that says no AI means no AI.</p>
+  <p>Outside PRs counts merged pull requests whose author GitHub marks as a contributor or first timer, among the
+  last 100 closed. Some of them can be staff who keep their organization private. Good first issues counts open
+  issues under the project's beginner label. Safe to open comes from the knockfirst check for files that run by
+  themselves when an editor or agent opens the folder.</p>
+  <p>Data: <a href="data.json">data.json</a> under <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY SA 4.0</a>.
+  Seed list adapted from <a href="https://github.com/RunaCapital/awesome-oss-alternatives">RunaCapital/awesome-oss-alternatives</a> (MIT).
+  Wrong verdict? <a href="https://github.com/Dio77799/knockfirst/issues/new/choose">Open an issue</a> and it gets fixed first.</p>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>

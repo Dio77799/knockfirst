@@ -1,0 +1,44 @@
+# Weekly measurement of the directory. Reads public repos over the GitHub API with this repo's GITHUB_TOKEN
+# (1,000 requests per hour per repo), one request at a time, with ETag. Writes only to this repo.
+name: directory
+on:
+  schedule:
+    - cron: "17 6 * * 1"
+  workflow_dispatch:
+    inputs:
+      part:
+        description: "Batch as i/n, for example 1/7. Empty measures every repo."
+        required: false
+permissions:
+  contents: write
+concurrency:
+  group: directory
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/cache@v4
+        with:
+          path: directory/.cache
+          key: etags-${{ github.run_id }}
+          restore-keys: etags-
+      - name: Measure
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          PART: ${{ inputs.part }}
+        run: |
+          if [ -n "$PART" ]; then python directory/build.py --part "$PART" --max-requests 900
+          else python directory/build.py --max-requests 900; fi
+      - name: Commit the new data
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add directory/measured.json directory/data.json site/data.json
+          git diff --cached --quiet || git commit -m "Directory data $(date -u +%F)"
+          git push

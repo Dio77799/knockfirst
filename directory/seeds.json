@@ -1,0 +1,2252 @@
+{
+ "sources": {
+  "RunaCapital/awesome-oss-alternatives": {
+   "license": "MIT",
+   "url": "https://github.com/RunaCapital/awesome-oss-alternatives"
+  }
+ },
+ "seeds": [
+  {
+   "name": "Apache APISIX",
+   "repo": "apache/apisix",
+   "category": "API Gateway",
+   "description": "Cloud Native API Gateway under the Apache Software Foundation",
+   "alternative_to": [
+    "apigee"
+   ],
+   "source": "RunaCapital/awesome-oss-alternatives"
+  },
+  {
+   "name": "Firecamp",
+   "repo": "firecamp-dev/firecamp",
+   "category": "API Platform",
+   "description": "DX first open-source API devtool",
+   "alternative_to": [
+    "Postman"
+   ],
+   "source": "RunaCapital/awesome-oss-alternatives"
+  },
+  {
+   "name": "Fusio",
+   "repo": "apioo/fusio",
+   "category": "API Platform",
+   "description": "API management platform",
+   "alternative_to": [
+    "Postman"
+   ],
+   "source": "RunaCapital/awesome-oss-alternatives"
+  },
+  {
+   "name": "Hoppscotch",
+   "repo": "hoppscotch/hoppscotch",
+   "category": "API Platform",
+   "description": "API development ecosystem",
+   "alternative_to": [
+    "Postman"
+   ],
+   "source": "RunaCapital/awesome-oss-alternatives"
+  },
+  {
+   "name": "Keploy",
+   "repo": "keploy/keploy",
+   "category": "API Platform",
+   "description": "e2e Testing and Data Mocking",
+   "alternative_to": [
+    "Smartbear",
+    "Newman"
+   ],
+   "source": "RunaCapital/awesome-oss-alternatives"
+  },
+  {
+   "name": "Step CI",
+   "repo": "stepci/stepci",
+   "category": "API Platform",
+   "description": "API Testing and Monitoring",
+   "alternative_to": [
+    "Checkly",
+    "Postman"
+   ],
+   "source": "RunaCapital/awesome-oss-alternatives"
+  },
+  {
+   "name": "BoxyHQ",
+   "repo": "boxyhq/jackson",
+   "category": "Auth & SSO",
+   "description": "Enterprise Readiness made simple",
+   "alternative_to": [
+    "Auth0"
+   ],
+   "source": "RunaCapital/awesome-oss-alternatives"
+  },
+  {
+   "name": "Cerbos",
+   "repo": "cerbos/cerbos",
+   "category": "Auth & SSO",
+   "description": "Granular access control",
+   "alternative_to": [
+    "Okta",
+    "Auth0"
+   ],
+   "source": "RunaCapital/awesome-oss-alternatives"
+  },
+  {
+   "name": "FusionAuth",
+   "repo": "FusionAuth/fusionauth-containers",
+   "category": "Auth & SSO",
+   "description": "User authentication and session management framework",
+   "alternative_to": [
+    "Okta",
+    "Auth0"
+   ],
+   "source": "RunaCapital/awesome-oss-alternatives"
+  },
+  {
+   "name": "Hanko",
+   "repo": "teamhanko/hanko",
+   "category": "Auth & SSO",
+   "description": "Passkey-first authentication framework",
+   "alternative_to": [
+    "Okta",
+    "Auth0"
+   ],
+   "source": "RunaCapital/awesome-oss-alternatives"
+  },
+  {
+   "name": "Keycloak",
+   "repo": "keycloak/keycloak",
+   "category": "Auth & SSO",
+   "description": "User authentication and session management framework",
+   "alternative_to": [
+    "Okta",
+    "Auth0"
+   ],
+   "source": "RunaCapital/awesome-oss-alternatives"
+  },
+  {
+   "name": "OPAL (Permit.io)",
+   "repo": "permitio/opal",
+   "category": "Auth & SSO",
+   "description": "Authorization administration framework (Open Policy)",
+   "alternative_to": [
+    "Okta",
+    "Auth0"
+   ],
+   "source": "RunaCapital/awesome-oss-alternatives"
+  },
+  {
+   "name": "Ory",
+   "repo": "ory/kratos",
+   "category": "Auth & SSO",
+   "description": "Identity platform",
+   "alternative_to": [
+    "Okta",
+    "Auth0"
+   ],
+   "source": "RunaCapital/awesome-oss-alternatives"
+  },
+  {
+   "name": "Oso",
+   "repo": "osohq/oso",
+   "category": "Auth & SSO",
+   "description": "Authorization building framework",
+   "alternative_to": [
+    "Okta",
+    "Auth0"
+   ],
+   "source": "RunaCapital/awesome-oss-alternatives"
+  },
+  {
+   "name": "Supertokens",
+   "repo": "supertokens/supertokens-core",
+   "category": "Auth & SSO",
+   "description": "User authentication and session management framework",
+   "alternative_to": [
+    "Okta",
+    "Auth0"
+   ],
+   "source": "RunaCapital/awesome-oss-alternatives"
+  },
+  {
+   "name": "Warrant",
+   "repo": "warrant-dev/warrant",
+   "category": "Auth & SSO",
+   "description": "Authorization and access control as a service",
+   "alternative_to": [
+    "Okta",
+    "Auth0"
+   ],
+   "source": "RunaCapital/awesome-oss-alternatives"
+  },
+  {
+   "name": "Zitadel",
+   "repo": "zitadel/zitadel",
+   "category": "Auth & SSO",
+   "description": "User authentication and session management framework",
+   "alternative_to": [
+    "Okta",
+    "Auth0"
+   ],
+   "source": "RunaCapital/awesome-oss-alternatives"
+  },
+  {
+   "name": "AceBase",
+   "repo": "appy-one/acebase",
+   "category": "Backend as a service",
+   "description": "Backend server with REST APIs to manage core backend needs",
+   "alternative_to": [
+    "Firebase"
+   ],
+   "source": "RunaCapital/awesome-oss-alternatives"
+  },
+  {
+   "name": "Amplication",
+   "repo": "amplication/amplication",
+   "category": "Backend as a service",
+   "description": "Backend server with REST and GraphQL APIs to manage core backend needs",
+   "alternative_to": [
+    "Firebase"
+   ],
+   "source": "RunaCapital/awesome-oss-alternatives"
+  },
+  {
+   "name": "Appwrite",
+   "repo": "appwrite/appwrite",
+   "category": "Backend as a service",
+   "description": "Backend server with REST APIs to manage core backend needs",
+   "alternative_to": [
+    "Firebase"
+   ],
+   "source": "RunaCapital/awesome-oss-alternatives"
+  },
+  {
+   "name": "CASE",
+   "repo": "casejs/case",
+   "category": "Backend as a service",
+   "description": "Lightweight Backend-as-a-Service with essential features",
+   "alternative_to": [
+    "Firebase"
+   ],
+   "source": "RunaCapital/awesome-oss-alternatives"
+  },
+  {
+   "name": "Encore",
+   "repo": "encoredev/encore",
+   "category": "Backend as a service",
+   "description": "Backend Development Engine for cloud-based apps, APIs, and distributed systems",
+   "alternative_to": [
+    "Firebase"
+   ],
+   "source": "RunaCapital/awesome-oss-alternatives"
+  },
+  {
+   "name": "Kuzzle",
+   "repo": "kuzzleio/kuzzle",
+   "category": "Backend as a service",
+   "description": "Backend server with REST APIs to manage core backend needs",
+   "alternative_to": [
+    "Firebase"
+   ],
+   "source": "RunaCapital/awesome-oss-alternatives"
+  },
+  {
+   "name": "Nhost",
+   "repo": "nhost/nhost",
+   "category": "Backend as a service",
+   "description": "Backend server with GraphQL",
+   "alternative_to": [
+    "Firebase"
+   ],
+   "source": "RunaCapital/awesome-oss-alternatives"
+  },
+  {
+   "name": "PocketBase",
+   "repo": "pocketbase/pocketbase",
+   "category": "Backend as a service",
+   "description": "Backend server with REST APIs to manage core backend needs",
+   "alternative_to": [
+    "Firebase"
+   ],
+   "source": "RunaCapital/awesome-oss-alternatives"
+  },
+  {
+   "name": "Supabase",
+   "repo": "supabase/supabase",
+   "category": "Backend as a service",
+   "description": "Backend server with REST APIs to manage core backend needs",
+   "alternative_to": [
+    "Firebase"
+   ],
+   "source": "RunaCapital/awesome-oss-alternatives"
+  },
+  {
+   "name": "Metabase",
+   "repo": "metabase/metabase",
+   "category": "Business Intelligence",
+   "description": "Business intelligence software",
+   "alternative_to": [
+    "Tableau",
+    "Power BI",
+    "DataStudio"
+   ],
+   "source": "RunaCapital/awesome-oss-alternatives"
+  },
+  {
+   "name": "Preset",
+   "repo": "apache/superset",
+   "category": "Business Intelligence",
+   "description": "Modern BI platform powered by Apache Superset",
+   "alternative_to": [
+    "PowerBI",
+    "Tableau",
+    "Mode Analytics"
+   ],
+   "source": "RunaCapital/awesome-oss-alternatives"
+  },
+  {
+   "name": "Databend",
+   "repo": "datafuselabs/databend",
+   "category": "Cloud Data Warehouse",
+   "description": "Elastic and Workload-Aware Modern Cloud Data Warehouse",
+   "alternative_to": [
+    "Snowflake"
+   ],
+   "source": "RunaCapital/awesome-oss-alternatives"
+  },
+  {
+   "name": "Gitpod",
+   "repo": "gitpod-io/gitpod",
+   "category": "Cloud Development Environment",
+   "description": "Automated provisioning of cloud development environments with multiple git providers & IDEs",
+   "alternative_to": [
+    "Codespaces"
+   ],
+   "source": "RunaCapital/awesome-oss-alternatives"
+  },
+  {
+   "name": "Minio",
+   "repo": "minio/minio",
+   "category": "Cloud Storage",
+   "description": "S3 compatible object storage",
+   "alternative_to": [
+    "Amazon S3"
+   ],
+   "source": "RunaCapital/awesome-oss-alternatives"
+  },
+  {
+   "name": "Storj",
+   "repo": "storj/storj",
+   "category": "Cloud Storage",
+   "description": "Decentralized cloud storage",
+   "alternative_to": [
+    "Amazon S3"
+   ],
+   "source": "RunaCapital/awesome-oss-alternatives"
+  },
+  {
+   "name": "Deepfence ThreatMapper",
+   "repo": "deepfence/ThreatMapper",
+   "category": "Cloud-Native Application Protection Platform",
+   "description": "Apache v2, powerful runtime vulnerability and compliance scanner for kubernetes, virtual machines, cloud and serverless.",
+   "alternative_to": [
+    "Palo Alto Prisma"
+   ],
+   "source": "RunaCapital/awesome-oss-alternatives"
+  },
+  {
+   "name": "Builder",
+   "repo": "builderio/builder",
+   "category": "CMS",
+   "description": "Drag and drop page builder and CMS",
+   "alternative_to": [
+    "Contentful"
+   ],
+   "source": "RunaCapital/awesome-oss-alternatives"
+  },
+  {
+   "name": "Concrete",
+   "repo": "concrete5/concrete5",
+   "category": "CMS",
+   "description": "CMS for teams",
+   "alternative_to": [
+    "Contentful"
+   ],
+   "source": "RunaCapital/awesome-oss-alternatives"
+  },
+  {
+   "name": "Decap CMS",
+   "repo": "decaporg/decap-cms",
+   "category": "CMS",
+   "description": "Git-based CMS for static site generators",
+   "alternative_to": [
+    "Contentful"
+   ],
+   "source": "RunaCapital/awesome-oss-alternatives"
+  },
+  {
+   "name": "Directus",
+   "repo": "directus/directus",
+   "category": "CMS",
+   "description": "Data platform which wraps any database with an intuitive app",
+   "alternative_to": [
+    "Contentful"
+   ],
+   "source": "RunaCapital/awesome-oss-alternatives"
+  },
+  {
+   "name": "Ghost",
+   "repo": "tryghost/ghost",
+   "category": "CMS",
+   "description": "Headless Node.js publishing platform",
+   "alternative_to": [
+    "Medium",
+    "Substack"
+   ],
+   "source": "RunaCapital/awesome-oss-alternatives"
+  },
+  {
+   "name": "Plasmic",
+   "repo": "plasmicapp/plasmic",
+   "category": "CMS",
+   "description": "The headless page builder for singe-page frameworks",
+   "alternative_to": [
+    "Contentful"
+   ],
+   "source": "RunaCapital/awesome-oss-alternatives"
+  },
+  {
+   "name": "Strapi",
+   "repo": "strapi/strapi",
+   "category": "CMS",
+   "description": "Node.js Headless CMS to build customisable APIs",
+   "alternative_to": [
+    "Contentful"
+   ],
+   "source": "RunaCapital/awesome-oss-alternatives"
+  },
+  {
+   "name": "Sulu",
+   "repo": "sulu/sulu",
+   "category": "CMS",
+   "description": "Modern Symfony based CMS",
+   "alternative_to": [
+    "Contentful"
+   ],
+   "source": "RunaCapital/awesome-oss-alternatives"
+  },
+  {
+   "name": "Tina",
+   "repo": "tinacms/tinacms",
+   "category": "CMS",
+   "description": "Visual editor for React websites",
+   "alternative_to": [
+    "Contentful"
+   ],
+   "source": "RunaCapital/awesome-oss-alternatives"
+  },
+  {
+   "name": "Webiny",
+   "repo": "webiny/webiny-js",
+   "category": "CMS",
+   "description": "Enterprise serverless CMS",
+   "alternative_to": [
+    "Contentful"
+   ],
+   "source": "RunaCapital/awesome-oss-alternatives"
+  },
+  {
+   "name": "Fonoster",
+   "repo": "fonoster/fonoster",
+   "category": "Communication",
+   "description": "APIs for SMS, voice and video",
+   "alternative_to": [
+    "Twilio"
+   ],
+   "source": "RunaCapital/awesome-oss-alternatives"
+  },
+  {
+   "name": "Novu",
+   "repo": "novuhq/novu",
+   "category": "Communication",
+   "description": "Components and APIs for email, sms, direct and push",
+   "alternative_to": [
+    "Courier",
+    "MagicBell",
+    "Knock"
+   ],
+   "source": "RunaCapital/awesome-oss-alternatives"
+  },
+  {
+   "name": "crowd.dev",
+   "repo": "CrowdDotDev/crowd.dev",
+   "category": "Community Platform",
+   "description": "Suite of community and data tools built to unlock community-led growth for your organization",
+   "alternative_to": [
+    "Orbit",
+    "Common Room",
+    "Commsor"
+   ],
+   "source": "RunaCapital/awesome-oss-alternatives"
+  },
+  {
+   "name": "Jitsu",
+   "repo": "jitsucom/jitsu",
+   "category": "Customer Data Platform",
+   "description": "Fully-scriptable data ingestion engine for modern data teams",
+   "alternative_to": [
+    "Segment"
+   ],
+   "source": "RunaCapital/awesome-oss-alternatives"
+  },
+  {
+   "name": "Rudderstack",
+   "repo": "rudderlabs/rudder-server",
+   "category": "Customer Data Platform",
+   "description": "Customer data platform for developers",
+   "alternative_to": [
+    "Segment"
+   ],
+   "source": "RunaCapital/awesome-oss-alternatives"
+  },
+  {
+   "name": "Tracardi",
+   "repo": "tracardi/tracardi",
+   "category": "Customer Data Platform",
+   "description": "Customer Data Platform with Consumer Journey automation engine",
+   "alternative_to": [
+    "Segment",
+    "Zapier"
+   ],
+   "source": "RunaCapital/awesome-oss-alternatives"
+  },
+  {
+   "name": "Chaskiq",
+   "repo": "chaskiq/chaskiq",
+   "category": "Customer Engagement",
+   "description": "Live chat widget",
+   "alternative_to": [
+    "Intercom",
+    "Zendesk"
+   ],
+   "source": "RunaCapital/awesome-oss-alternatives"
+  },
+  {
+   "name": "Chatwoot",
+   "repo": "chatwoot/chatwoot",
+   "category": "Customer Engagement",
+   "description": "Live chat widget",
+   "alternative_to": [
+    "Intercom",
+    "Zendesk"
+   ],
+   "source": "RunaCapital/awesome-oss-alternatives"
+  },
+  {
+   "name": "Papercups",
+   "repo": "papercups-io/papercups",
+   "category": "Customer Engagement",
+   "description": "Live chat widget",
+   "alternative_to": [
+    "Intercom",
+    "Zendesk"
+   ],
+   "source": "RunaCapital/awesome-oss-alternatives"
+  },
+  {
+   "name": "CloudQuery",
+   "repo": "cloudquery/cloudquery",
+   "category": "Cybersecurity",
+   "description": "Assess, audit, and evaluate the configurations of your cloud assets.",
+   "alternative_to": [
+    "AWS Config",
+    "GCP Cloud Asset Inventory",
+    "AWS GuardDuty"
+   ],
+   "source": "RunaCapital/awesome-oss-alternatives"
+  },
+  {
+   "name": "CrowdSec",
+   "repo": "crowdsecurity/crowdsec",
+   "category": "Cybersecurity",
+   "description": "Collaborative IPS able to analyze visitor behavior and to provide an adapted response to all kinds of attacks.",
+   "alternative_to": [
+    "GreyNoise"
+   ],
+   "source": "RunaCapital/awesome-oss-alternatives"
+  },
+  {
+   "name": "Faraday",
+   "repo": "infobyte/faraday",
+   "category": "Cybersecurity",
+   "description": "Open Source Vulnerability Management and Orchestration Platform",
+   "alternative_to": [
+    "Plextrac",
+    "Vulcan"
+   ],
+   "source": "RunaCapital/awesome-oss-alternatives"
+  },
+  {
+   "name": "Firezone",
+   "repo": "firezone/firezone",
+   "category": "Cybersecurity",
+   "description": "VPN Server & Firewall for teams",
+   "alternative_to": [
+    "OpenVPN Access Server"
+   ],
+   "source": "RunaCapital/awesome-oss-alternatives"
+  },
+  {
+   "name": "Gravitl",
+   "repo": "gravitl/netmaker",
+   "category": "Cybersecurity",
+   "description": "WireGuard virtual networking platform (VPN)",
+   "alternative_to": [
+    "Tailscale",
+    "OpenVPN"
+   ],
+   "source": "RunaCapital/awesome-oss-alternatives"
+  },
+  {
+   "name": "LunaTrace",
+   "repo": "lunasec-io/lunasec",
+   "category": "Cybersecurity",
+   "description": "Dependency Vulnerability Scanner and SBOM Inventory",
+   "alternative_to": [
+    "GitHub Dependabot",
+    "Snyk.io",
+    "SonaType Nexus"
+   ],
+   "source": "RunaCapital/awesome-oss-alternatives"
+  },
+  {
+   "name": "Matano",
+   "repo": "matanolabs/matano",
+   "category": "Cybersecurity",
+   "description": "Open source cloud-native security lake platform (SIEM alternative) for threat hunting, detection & response, and cybersecurity analytics at petabyte scale on AWS",
+   "alternative_to": [
+    "Splunk",
+    "Elastic Cloud"
+   ],
+   "source": "RunaCapital/awesome-oss-alternatives"
+  },
+  {
+   "name": "NetBird",
+   "repo": "netbirdio/netbird",
+   "category": "Cybersecurity",
+   "description": "Zero Configuration Mesh VPN for Business",
+   "alternative_to": [
+    "Tailscale",
+    "OpenVPN"
+   ],
+   "source": "RunaCapital/awesome-oss-alternatives"
+  },
+  {
+   "name": "Nuclei",
+   "repo": "projectdiscovery/nuclei",
+   "category": "Cybersecurity",
+   "description": "Vulnerability scanner based on simple YAML based DSL",
+   "alternative_to": [
+    "Tenable Nessus"
+   ],
+   "source": "RunaCapital/awesome-oss-alternatives"
+  },
+  {
+   "name": "21st.dev",
+   "repo": "rorkai/21st",
+   "category": "Design",
+   "description": "The NPM for Design Engineers",
+   "alternative_to": [
+    "Landingfolio"
+   ],
+   "source": "RunaCapital/awesome-oss-alternatives"
+  },
+  {
+   "name": "Modulz",
+   "repo": "radix-ui/primitives",
+   "category": "Design",
+   "description": "Code-based tool for designing and prototyping",
+   "alternative_to": [
+    "Figma"
+   ],
+   "source": "RunaCapital/awesome-oss-alternatives"
+  },
+  {
+   "name": "Penpot",
+   "repo": "penpot/penpot",
+   "category": "Design",
+   "description": "Design & prototyping platform",
+   "alternative_to": [
+    "Figma"
+   ],
+   "source": "RunaCapital/awesome-oss-alternatives"
+  },
+  {
+   "name": "Documenso",
+   "repo": "documenso/documenso",
+   "category": "Digital Signature",
+   "description": "Digital Signing Infrastructure",
+   "alternative_to": [
+    "DocuSign"
+   ],
+   "source": "RunaCapital/awesome-oss-alternatives"
+  },
+  {
+   "name": "DocuSeal",
+   "repo": "docusealco/docuseal",
+   "category": "Digital Signature",
+   "description": "Digital Signing Infrastructure",
+   "alternative_to": [
+    "DocuSign"
+   ],
+   "source": "RunaCapital/awesome-oss-alternatives"
+  },
+  {
+   "name": "LibreSign",
+   "repo": "LibreSign/libresign",
+   "category": "Digital Signature",
+   "description": "Digital document signer",
+   "alternative_to": [
+    "DocuSign"
+   ],
+   "source": "RunaCapital/awesome-oss-alternatives"
+  },
+  {
+   "name": "Bagisto",
+   "repo": "bagisto/bagisto",
+   "category": "E-commerce",
+   "description": "Headless e-commerce platform",
+   "alternative_to": [
+    "Shopify",
+    "Ecwid"
+   ],
+   "source": "RunaCapital/awesome-oss-alternatives"
+  },
+  {
+   "name": "Medusa",
+   "repo": "medusajs/medusa",
+   "category": "E-commerce",
+   "description": "Headless e-commerce platform",
+   "alternative_to": [
+    "Shopify",
+    "Ecwid"
+   ],
+   "source": "RunaCapital/awesome-oss-alternatives"
+  },
+  {
+   "name": "Saleor",
+   "repo": "saleor/saleor",
+   "category": "E-commerce",
+   "description": "Headless e-commerce platform",
+   "alternative_to": [
+    "Shopify",
+    "Ecwid"
+   ],
+   "source": "RunaCapital/awesome-oss-alternatives"
+  },
+  {
+   "name": "Shuup",
+   "repo": "shuup/shuup",
+   "category": "E-commerce",
+   "description": "Headless e-commerce platform",
+   "alternative_to": [
+    "Shopify",
+    "Ecwid"
+   ],
+   "source": "RunaCapital/awesome-oss-alternatives"
+  },
+  {
+   "name": "Sylius",
+   "repo": "sylius/sylius",
+   "category": "E-commerce",
+   "description": "Headless e-commerce platform",
+   "alternative_to": [
+    "Shopify",
+    "Ecwid"
+   ],
+   "source": "RunaCapital/awesome-oss-alternatives"
+  },
+  {
+   "name": "Vendure",
+   "repo": "vendure-ecommerce/vendure",
+   "category": "E-commerce",
+   "description": "Headless e-commerce platform",
+   "alternative_to": [
+    "Shopify",
+    "Ecwid"
+   ],
+   "source": "RunaCapital/awesome-oss-alternatives"
+  },
+  {
+   "name": "Vue Storefront",
+   "repo": "vuestorefront/vue-storefront",
+   "category": "E-commerce",
+   "description": "Frontend for e-commerce platform",
+   "alternative_to": [
+    "Shogun"
+   ],
+   "source": "RunaCapital/awesome-oss-alternatives"
+  },
+  {
+   "name": "Airbyte",
+   "repo": "airbytehq/airbyte",
+   "category": "ELT / ETL",
+   "description": "Data integration platform",
+   "alternative_to": [
+    "Fivetran"
+   ],
+   "source": "RunaCapital/awesome-oss-alternatives"
+  },
+  {
+   "name": "Benthos",
+   "repo": "benthosdev/benthos",
+   "category": "ELT / ETL",
+   "description": "Data streaming processor with yaml-driven pipeline configuration",
+   "alternative_to": [
+    "Fivetran"
+   ],
+   "source": "RunaCapital/awesome-oss-alternatives"
+  },
+  {
+   "name": "Dagster",
+   "repo": "dagster-io/dagster",
+   "category": "ELT / ETL",
+   "description": "Orchestration platform for data assets",
+   "alternative_to": [
+    "Fivetran"
+   ],
+   "source": "RunaCapital/awesome-oss-alternatives"
+  },
+  {
+   "name": "Kestra",
+   "repo": "kestra-io/kestra",
+   "category": "ELT / ETL",
+   "description": "orchestration and scheduling platform",
+   "alternative_to": [
+    "Fivetran"
+   ],
+   "source": "RunaCapital/awesome-oss-alternatives"
+  },
+  {
+   "name": "Orchest",
+   "repo": "orchest/orchest",
+   "category": "ELT / ETL",
+   "description": "No-code data pipelines builder",
+   "alternative_to": [
+    "Fivetran"
+   ],
+   "source": "RunaCapital/awesome-oss-alternatives"
+  },
+  {
+   "name": "Prefect",
+   "repo": "prefecthq/prefect",
+   "category": "ELT / ETL",
+   "description": "Data orchestration platform for a modern data stack",
+   "alternative_to": [
+    "Fivetran"
+   ],
+   "source": "RunaCapital/awesome-oss-alternatives"
+  },
+  {
+   "name": "Selefra",
+   "repo": "selefra/selefra",
+   "category": "ELT / ETL",
+   "description": "An open-source policy-as-code software that provides analytics for multi-cloud and SaaS.",
+   "alternative_to": [
+    "Fivetran"
+   ],
+   "source": "RunaCapital/awesome-oss-alternatives"
+  },
+  {
+   "name": "Keila",
+   "repo": "pentacent/keila",
+   "category": "Email marketing",
+   "description": "Email newsletter tool",
+   "alternative_to": [
+    "Mailchimp",
+    "Sendinblue"
+   ],
+   "source": "RunaCapital/awesome-oss-alternatives"
+  },
+  {
+   "name": "AppBase",
+   "repo": "appbaseio/reactivesearch",
+   "category": "Enterprise Search",
+   "description": "Search UI components for React and Vue",
+   "alternative_to": [
+    "Algolia"
+   ],
+   "source": "RunaCapital/awesome-oss-alternatives"
+  },
+  {
+   "name": "deepset",
+   "repo": "deepset-ai/haystack",
+   "category": "Enterprise Search",
+   "description": "NLP platform to build enterprise-grade semantic search",
+   "alternative_to": [
+    "AWS Kendra",
+    "QnA Maker"
+   ],
+   "source": "RunaCapital/awesome-oss-alternatives"
+  },
+  {
+   "name": "Jina.ai",
+   "repo": "jina-ai/jina",
+   "category": "Enterprise Search",
+   "description": "Neural search framework for 𝙖𝙣𝙮 kind of data (including images)",
+   "alternative_to": [
+    "Algolia"
+   ],
+   "source": "RunaCapital/awesome-oss-alternatives"
+  },
+  {
+   "name": "Manticore Search",
+   "repo": "manticoresoftware/manticoresearch",
+   "category": "Enterprise Search",
+   "description": "Easy to use open source fast database for search",
+   "alternative_to": [
+    "Elastic Cloud"
+   ],
+   "source": "RunaCapital/awesome-oss-alternatives"
+  },
+  {
+   "name": "Meilisearch",
+   "repo": "meilisearch/meilisearch",
+   "category": "Enterprise Search",
+   "description": "Typo tolerant search engine",
+   "alternative_to": [
+    "Algolia"
+   ],
+   "source": "RunaCapital/awesome-oss-alternatives"
+  },
+  {
+   "name": "Qdrant",
+   "repo": "qdrant/qdrant",
+   "category": "Enterprise Search",
+   "description": "Vector similarity search engine with extended filtering support",
+   "alternative_to": [
+    "Google Vertex AI",
+    "Algolia"
+   ],
+   "source": "RunaCapital/awesome-oss-alternatives"
+  },
+  {
+   "name": "SeMI",
+   "repo": "semi-technologies/weaviate",
+   "category": "Enterprise Search",
+   "description": "Real-time vector search engine",
+   "alternative_to": [
+    "Google Vertex AI",
+    "Algolia"
+   ],
+   "source": "RunaCapital/awesome-oss-alternatives"
+  },
+  {
+   "name": "TypeSense",
+   "repo": "typesense/typesense",
+   "category": "Enterprise Search",
+   "description": "Typo tolerant fuzzy search engine",
+   "alternative_to": [
+    "Algolia"
+   ],
+   "source": "RunaCapital/awesome-oss-alternatives"
+  },
+  {
+   "name": "Zilliz",
+   "repo": "milvus-io/milvus",
+   "category": "Enterprise Search",
+   "description": "Vector database for AI applications",
+   "alternative_to": [
+    "Google Vertex AI"
+   ],
+   "source": "RunaCapital/awesome-oss-alternatives"
+  },
+  {
+   "name": "Zinc Labs",
+   "repo": "prabhatsharma/zinc",
+   "category": "Enterprise Search",
+   "description": "Cloud native full text search",
+   "alternative_to": [
+    "Elastic Cloud"
+   ],
+   "source": "RunaCapital/awesome-oss-alternatives"
+  },
+  {
+   "name": "DoliCloud",
+   "repo": "Dolibarr/dolibarr",
+   "category": "ERP",
+   "description": "Business management suite (ERP and CRM)",
+   "alternative_to": [
+    "Oracle Fusion ERP Cloud",
+    "Odoo",
+    "Microsoft Dynamics"
+   ],
+   "source": "RunaCapital/awesome-oss-alternatives"
+  },
+  {
+   "name": "ERPNext",
+   "repo": "frappe/erpnext",
+   "category": "ERP",
+   "description": "Agile, modern, module based Business management suite",
+   "alternative_to": [
+    "SAP Business One",
+    "Odoo"
+   ],
+   "source": "RunaCapital/awesome-oss-alternatives"
+  },
+  {
+   "name": "FlagSmith",
+   "repo": "Flagsmith/flagsmith",
+   "category": "Feature flag and toggle management",
+   "description": "Feature Flag & Remote Config Service",
+   "alternative_to": [
+    "LaunchDarkly"
+   ],
+   "source": "RunaCapital/awesome-oss-alternatives"
+  },
+  {
+   "name": "GrowthBook",
+   "repo": "growthbook/growthbook",
+   "category": "Feature flag and toggle management",
+   "description": "Feature flags and A/B testing",
+   "alternative_to": [
+    "LaunchDarkly"
+   ],
+   "source": "RunaCapital/awesome-oss-alternatives"
+  },
+  {
+   "name": "Unleash",
+   "repo": "Unleash/unleash",
+   "category": "Feature flag and toggle management",
+   "description": "Feature flags platform",
+   "alternative_to": [
+    "LaunchDarkly"
+   ],
+   "source": "RunaCapital/awesome-oss-alternatives"
+  },
+  {
+   "name": "Filestash",
+   "repo": "mickael-kerjean/filestash",
+   "category": "File Hosting",
+   "description": "A file manager that let you manage your data anywhere it is located",
+   "alternative_to": [
+    "Dropbox",
+    "Google Drive"
+   ],
+   "source": "RunaCapital/awesome-oss-alternatives"
+  },
+  {
+   "name": "Nextcloud",
+   "repo": "nextcloud/server",
+   "category": "File Hosting",
+   "description": "A personal cloud which runs on your own server",
+   "alternative_to": [
+    "Dropbox",
+    "Google Drive"
+   ],
+   "source": "RunaCapital/awesome-oss-alternatives"
+  },
+  {
+   "name": "Owncloud",
+   "repo": "owncloud/core",
+   "category": "File Hosting",
+   "description": "A personal cloud which runs on your own server",
+   "alternative_to": [
+    "Dropbox",
+    "Google Drive"
+   ],
+   "source": "RunaCapital/awesome-oss-alternatives"
+  },
+  {
+   "name": "Spacedrive",
+   "repo": "spacedriveapp/spacedrive",
+   "category": "File Hosting",
+   "description": "Cross-platform file manager, powered by a virtual distributed filesystem (VDFS) written in Rust",
+   "alternative_to": [
+    "Dropbox",
+    "Google Drive"
+   ],
+   "source": "RunaCapital/awesome-oss-alternatives"
+  },
+  {
+   "name": "Lago",
+   "repo": "getlago/lago",
+   "category": "Financial Service",
+   "description": "Open Source Billing API",
+   "alternative_to": [
+    "Stripe Billing",
+    "Chargebee"
+   ],
+   "source": "RunaCapital/awesome-oss-alternatives"
+  },
+  {
+   "name": "OpenBB Terminal",
+   "repo": "GamestonkTerminal/GamestonkTerminal",
+   "category": "Financial Service",
+   "description": "Investment research for everyone",
+   "alternative_to": [
+    "Bloomberg"
+   ],
+   "source": "RunaCapital/awesome-oss-alternatives"
+  },
+  {
+   "name": "Formbricks",
+   "repo": "formbricks/formbricks",
+   "category": "Form Building",
+   "description": "Build forms and receive & manage submission data in one platform",
+   "alternative_to": [
+    "Typeform",
+    "Google Forms",
+    "React Hook Form"
+   ],
+   "source": "RunaCapital/awesome-oss-alternatives"
+  },
+  {
+   "name": "Formio",
+   "repo": "formio/formio",
+   "category": "Form Building",
+   "description": "A Form and Data Management Platform for Progressive Web Applications",
+   "alternative_to": [
+    "Vueform",
+    "Typeform"
+   ],
+   "source": "RunaCapital/awesome-oss-alternatives"
+  },
+  {
+   "name": "FormKit",
+   "repo": "formkit/formkit",
+   "category": "Form Building",
+   "description": "A software to help build attractive forms",
+   "alternative_to": [
+    "Vueform",
+    "Typeform"
+   ],
+   "source": "RunaCapital/awesome-oss-alternatives"
+  },
+  {
+   "name": "Discourse",
+   "repo": "discourse/discourse",
+   "category": "Forum Software",
+   "description": "A platform for community discussion",
+   "alternative_to": [
+    "Tribe",
+    "Circle"
+   ],
+   "source": "RunaCapital/awesome-oss-alternatives"
+  },
+  {
+   "name": "Vanilla",
+   "repo": "vanilla/vanilla",
+   "category": "Forum Software",
+   "description": "A platform for community discussion",
+   "alternative_to": [
+    "Tribe",
+    "Circle"
+   ],
+   "source": "RunaCapital/awesome-oss-alternatives"
+  },
+  {
+   "name": "ArangoDB",
+   "repo": "arangodb/arangodb",
+   "category": "Graph database",
+   "description": "Graph database and document store",
+   "alternative_to": [
+    "TigerGraph",
+    "Amazon Neptune"
+   ],
+   "source": "RunaCapital/awesome-oss-alternatives"
+  },
+  {
+   "name": "Memgraph",
+   "repo": "memgraph/memgraph",
+   "category": "Graph database",
+   "description": "In-memory graph database",
+   "alternative_to": [
+    "TigerGraph",
+    "Amazon Neptune"
+   ],
+   "source": "RunaCapital/awesome-oss-alternatives"
+  },
+  {
+   "name": "Neo4j",
+   "repo": "neo4j/neo4j",
+   "category": "Graph database",
+   "description": "Graph database platform",
+   "alternative_to": [
+    "TigerGraph",
+    "Amazon Neptune"
+   ],
+   "source": "RunaCapital/awesome-oss-alternatives"
+  },
+  {
+   "name": "TerminusDB",
+   "repo": "terminusdb/terminusdb",
+   "category": "Graph database",
+   "description": "Knowledge graph and document store",
+   "alternative_to": [
+    "TigerGraph",
+    "Amazon Neptune"
+   ],
+   "source": "RunaCapital/awesome-oss-alternatives"
+  },
+  {
+   "name": "Peppermint",
+   "repo": "Peppermint-Lab/peppermint",
+   "category": "Helpdesk Solution",
+   "description": "Ticket Management & Helpdesk system",
+   "alternative_to": [
+    "Zendesk"
+   ],
+   "source": "RunaCapital/awesome-oss-alternatives"
+  },
+  {
+   "name": "UVDesk",
+   "repo": "uvdesk/community-skeleton",
+   "category": "Helpdesk Solution",
+   "description": "Ticket Management & Helpdesk system",
+   "alternative_to": [
+    "Zendesk"
+   ],
+   "source": "RunaCapital/awesome-oss-alternatives"
+  },
+  {
+   "name": "AppSmith",
+   "repo": "appsmithorg/appsmith",
+   "category": "Internal Tools",
+   "description": "Low-code platform for internal tools",
+   "alternative_to": [
+    "Retool"
+   ],
+   "source": "RunaCapital/awesome-oss-alternatives"
+  },
+  {
+   "name": "Budibase",
+   "repo": "Budibase/budibase",
+   "category": "Internal Tools",
+   "description": "Low-code platform for internal tools",
+   "alternative_to": [
+    "Retool"
+   ],
+   "source": "RunaCapital/awesome-oss-alternatives"
+  },
+  {
+   "name": "ILLA Cloud",
+   "repo": "illacloud/illa-builder",
+   "category": "Internal Tools",
+   "description": "Low-code platform for developers to build internal tools in minutes.",
+   "alternative_to": [
+    "Retool"
+   ],
+   "source": "RunaCapital/awesome-oss-alternatives"
+  },
+  {
+   "name": "Lowdefy",
+   "repo": "lowdefy/lowdefy",
+   "category": "Internal Tools",
+   "description": "YAML-based low-code platform for internal tools",
+   "alternative_to": [
+    "Retool"
+   ],
+   "source": "RunaCapital/awesome-oss-alternatives"
+  },
+  {
+   "name": "Tooljet",
+   "repo": "tooljet/tooljet",
+   "category": "Internal Tools",
+   "description": "Low-code framework for internal tools",
+   "alternative_to": [
+    "Retool"
+   ],
+   "source": "RunaCapital/awesome-oss-alternatives"
+  },
+  {
+   "name": "Windmill",
+   "repo": "windmill-labs/windmill",
+   "category": "Internal Tools",
+   "description": "Company-wide apps and automations from minimal python or typescript scripts",
+   "alternative_to": [
+    "Retool"
+   ],
+   "source": "RunaCapital/awesome-oss-alternatives"
+  },
+  {
+   "name": "inlang",
+   "repo": "inlang/inlang",
+   "category": "Localization (i18n)",
+   "description": "Developer-first localization infrastructure built on git",
+   "alternative_to": [
+    "Lokalise",
+    "Transifex",
+    "Crowdin",
+    "POEditor"
+   ],
+   "source": "RunaCapital/awesome-oss-alternatives"
+  },
+  {
+   "name": "Tolgee",
+   "repo": "tolgee/tolgee-platform",
+   "category": "Localization (i18n)",
+   "description": "Developer & translator friendly web-based localization platform",
+   "alternative_to": [
+    "Lokalise",
+    "Transifex",
+    "Crowdin",
+    "POEditor"
+   ],
+   "source": "RunaCapital/awesome-oss-alternatives"
+  },
+  {
+   "name": "Graylog",
+   "repo": "Graylog2/graylog2-server",
+   "category": "Log Management",
+   "description": "Log management platform",
+   "alternative_to": [
+    "Splunk"
+   ],
+   "source": "RunaCapital/awesome-oss-alternatives"
+  },
+  {
+   "name": "Quickwit",
+   "repo": "quickwit-oss/quickwit",
+   "category": "Log Management",
+   "description": "Cloud-native log management & analytics",
+   "alternative_to": [
+    "Elastic Cloud"
+   ],
+   "source": "RunaCapital/awesome-oss-alternatives"
+  },
+  {
+   "name": "Dub",
+   "repo": "steven-tey/dub",
+   "category": "Marketing SaaS",
+   "description": "Open-source Bitly Alternative with built-in analytics",
+   "alternative_to": [
+    "Bitly"
+   ],
+   "source": "RunaCapital/awesome-oss-alternatives"
+  },
+  {
+   "name": "Element",
+   "repo": "vector-im/element-web",
+   "category": "Messaging",
+   "description": "Enterprise communication platform",
+   "alternative_to": [
+    "Slack"
+   ],
+   "source": "RunaCapital/awesome-oss-alternatives"
+  },
+  {
+   "name": "Mattermost",
+   "repo": "mattermost/mattermost-server",
+   "category": "Messaging",
+   "description": "Enterprise communication platform for developers",
+   "alternative_to": [
+    "Slack"
+   ],
+   "source": "RunaCapital/awesome-oss-alternatives"
+  },
+  {
+   "name": "Rocket.chat",
+   "repo": "RocketChat/Rocket.Chat",
+   "category": "Messaging",
+   "description": "Enterprise communication platform",
+   "alternative_to": [
+    "Slack"
+   ],
+   "source": "RunaCapital/awesome-oss-alternatives"
+  },
+  {
+   "name": "Tinode",
+   "repo": "tinode/chat",
+   "category": "Messaging",
+   "description": "General instant messaging",
+   "alternative_to": [
+    "WhatsApp",
+    "Telegram"
+   ],
+   "source": "RunaCapital/awesome-oss-alternatives"
+  },
+  {
+   "name": "Zulip",
+   "repo": "zulip/zulip",
+   "category": "Messaging",
+   "description": "Team chat",
+   "alternative_to": [
+    "Slack"
+   ],
+   "source": "RunaCapital/awesome-oss-alternatives"
+  },
+  {
+   "name": "Cube.js",
+   "repo": "cube-js/cube.js",
+   "category": "Metrics store",
+   "description": "Headless business intelligence suite",
+   "alternative_to": [
+    "Looker"
+   ],
+   "source": "RunaCapital/awesome-oss-alternatives"
+  },
+  {
+   "name": "Evidence",
+   "repo": "evidence-dev/evidence",
+   "category": "Metrics store",
+   "description": "Lightweight BI using SQL and markdown",
+   "alternative_to": [
+    "Looker"
+   ],
+   "source": "RunaCapital/awesome-oss-alternatives"
+  },
+  {
+   "name": "LightDash",
+   "repo": "lightdash/lightdash",
+   "category": "Metrics store",
+   "description": "Low-code metrics layer, alternative to Looker",
+   "alternative_to": [
+    "Looker"
+   ],
+   "source": "RunaCapital/awesome-oss-alternatives"
+  },
+  {
+   "name": "MetriQL",
+   "repo": "metriql/metriql",
+   "category": "Metrics store",
+   "description": "Headless business intelligence suite",
+   "alternative_to": [
+    "Looker"
+   ],
+   "source": "RunaCapital/awesome-oss-alternatives"
+  },
+  {
+   "name": "MLCraft",
+   "repo": "mlcraft-io/mlcraft",
+   "category": "Metrics store",
+   "description": "Low-code metrics layer, alternative to Looker",
+   "alternative_to": [
+    "Looker"
+   ],
+   "source": "RunaCapital/awesome-oss-alternatives"
+  },
+  {
+   "name": "Cortex",
+   "repo": "cortexlabs/cortex",
+   "category": "ML Ops",
+   "description": "Production infrastructure for machine learning",
+   "alternative_to": [
+    "AWS SageMaker"
+   ],
+   "source": "RunaCapital/awesome-oss-alternatives"
+  },
+  {
+   "name": "Metarank",
+   "repo": "metarank/metarank",
+   "category": "ML Ops",
+   "description": "AutoML style personalized ranking",
+   "alternative_to": [
+    "AWS Personalize",
+    "Tecton"
+   ],
+   "source": "RunaCapital/awesome-oss-alternatives"
+  },
+  {
+   "name": "MindsDB",
+   "repo": "mindsdb/mindsdb",
+   "category": "ML Ops",
+   "description": "In-database machine learning platform",
+   "alternative_to": [
+    "BigQuery ML"
+   ],
+   "source": "RunaCapital/awesome-oss-alternatives"
+  },
+  {
+   "name": "Ploomber",
+   "repo": "ploomber/ploomber",
+   "category": "ML Ops",
+   "description": "YAML-based pipeline builder for ML models",
+   "alternative_to": [
+    "AWS SageMaker"
+   ],
+   "source": "RunaCapital/awesome-oss-alternatives"
+  },
+  {
+   "name": "Seldon",
+   "repo": "SeldonIO/seldon-core",
+   "category": "ML Ops",
+   "description": "Deployment & monitoring for machine learning at scale",
+   "alternative_to": [
+    "AWS SageMaker",
+    "Google Vertex AI"
+   ],
+   "source": "RunaCapital/awesome-oss-alternatives"
+  },
+  {
+   "name": "Zilliz",
+   "repo": "towhee-io/towhee",
+   "category": "ML Ops",
+   "description": "Platform for generating embedding vectors",
+   "alternative_to": [
+    "AWS SageMaker"
+   ],
+   "source": "RunaCapital/awesome-oss-alternatives"
+  },
+  {
+   "name": "NocoDB",
+   "repo": "nocodb/nocodb",
+   "category": "No-code database",
+   "description": "No-code database and Airtable alternative",
+   "alternative_to": [
+    "AirTable"
+   ],
+   "source": "RunaCapital/awesome-oss-alternatives"
+  },
+  {
+   "name": "Rowy",
+   "repo": "rowyio/rowy",
+   "category": "No-code database",
+   "description": "Extendable Airtable-like spreadsheet UI for databases",
+   "alternative_to": [
+    "AirTable"
+   ],
+   "source": "RunaCapital/awesome-oss-alternatives"
+  },
+  {
+   "name": "Totum",
+   "repo": "totumonline/totum-mit",
+   "category": "No-code database",
+   "description": "Business database for non-programmers",
+   "alternative_to": [
+    "AirTable"
+   ],
+   "source": "RunaCapital/awesome-oss-alternatives"
+  },
+  {
+   "name": "AppFlowy",
+   "repo": "AppFlowy-IO/appflowy",
+   "category": "Notetaking",
+   "description": "Open-source alternative to Notion",
+   "alternative_to": [
+    "Notion"
+   ],
+   "source": "RunaCapital/awesome-oss-alternatives"
+  },
+  {
+   "name": "Athens Research",
+   "repo": "athensresearch/athens",
+   "category": "Notetaking",
+   "description": "Knowledge graph for research and notetaking",
+   "alternative_to": [
+    "Roam Research"
+   ],
+   "source": "RunaCapital/awesome-oss-alternatives"
+  },
+  {
+   "name": "Bangle.io",
+   "repo": "bangle-io/bangle-io",
+   "category": "Notetaking",
+   "description": "A rich note note taking web app that works on top of your locally saved Markdown files",
+   "alternative_to": [
+    "Notion"
+   ],
+   "source": "RunaCapital/awesome-oss-alternatives"
+  },
+  {
+   "name": "Boost Note",
+   "repo": "BoostIO/BoostNote-App",
+   "category": "Notetaking",
+   "description": "Collaborative workspace for developer teams",
+   "alternative_to": [
+    "Notion"
+   ],
+   "source": "RunaCapital/awesome-oss-alternatives"
+  },
+  {
+   "name": "Dendron",
+   "repo": "dendronhq/dendron",
+   "category": "Notetaking",
+   "description": "Knowledge base plugin for VS Code",
+   "alternative_to": [
+    "Roam Research"
+   ],
+   "source": "RunaCapital/awesome-oss-alternatives"
+  },
+  {
+   "name": "Joplin",
+   "repo": "laurent22/joplin",
+   "category": "Notetaking",
+   "description": "Secure, Cross-platform, Open-Source  Markdown Note Taking App",
+   "alternative_to": [
+    "Evernote",
+    "Onenote",
+    "Roam Research"
+   ],
+   "source": "RunaCapital/awesome-oss-alternatives"
+  },
+  {
+   "name": "Logseq",
+   "repo": "logseq/logseq",
+   "category": "Notetaking",
+   "description": "Knowledge base manager",
+   "alternative_to": [
+    "Roam Research"
+   ],
+   "source": "RunaCapital/awesome-oss-alternatives"
+  },
+  {
+   "name": "Notabase",
+   "repo": "churichard/notabase",
+   "category": "Notetaking",
+   "description": "Powerful and easy-to-use note-taking app for networked thinking",
+   "alternative_to": [
+    "Notion",
+    "Roam Research"
+   ],
+   "source": "RunaCapital/awesome-oss-alternatives"
+  },
+  {
+   "name": "Notesnook",
+   "repo": "streetwriters/notesnook",
+   "category": "Notetaking",
+   "description": "A fully open source & end-to-end encrypted note taking alternative to Evernote.",
+   "alternative_to": [
+    "Evernote",
+    "OneNote"
+   ],
+   "source": "RunaCapital/awesome-oss-alternatives"
+  },
+  {
+   "name": "Outline",
+   "repo": "outline/outline",
+   "category": "Notetaking",
+   "description": "Wiki and knowledge base",
+   "alternative_to": [
+    "Notion"
+   ],
+   "source": "RunaCapital/awesome-oss-alternatives"
+  },
+  {
+   "name": "Trilium.cc",
+   "repo": "zadam/trilium",
+   "category": "Notetaking",
+   "description": "Personal knowledge base",
+   "alternative_to": [
+    "Evernote",
+    "Onenote"
+   ],
+   "source": "RunaCapital/awesome-oss-alternatives"
+  },
+  {
+   "name": "Chaos Genius",
+   "repo": "chaos-genius/chaos_genius",
+   "category": "Observability and monitoring",
+   "description": "ML powered analytics engine for outlier/anomaly detection and root cause analysis",
+   "alternative_to": [
+    "AWS Lookout",
+    "Anodot",
+    "Sisu Data",
+    "Outlier"
+   ],
+   "source": "RunaCapital/awesome-oss-alternatives"
+  },
+  {
+   "name": "Grafana",
+   "repo": "grafana/grafana",
+   "category": "Observability and monitoring",
+   "description": "Observability and data visualization platform",
+   "alternative_to": [
+    "DataDog",
+    "NewRelic"
+   ],
+   "source": "RunaCapital/awesome-oss-alternatives"
+  },
+  {
+   "name": "Netdata",
+   "repo": "netdata/netdata",
+   "category": "Observability and monitoring",
+   "description": "Application monitoring and observability platform",
+   "alternative_to": [
+    "DataDog",
+    "NewRelic"
+   ],
+   "source": "RunaCapital/awesome-oss-alternatives"
+  },
+  {
+   "name": "OpenStatus",
+   "repo": "openstatusHQ/openstatus",
+   "category": "Observability and monitoring",
+   "description": "Synthetic monitoring platform",
+   "alternative_to": [
+    "DataDog",
+    "NewRelic"
+   ],
+   "source": "RunaCapital/awesome-oss-alternatives"
+  },
+  {
+   "name": "Sentry",
+   "repo": "getsentry/sentry",
+   "category": "Observability and monitoring",
+   "description": "Application monitoring with a focus on error reporting",
+   "alternative_to": [
+    "DataDog",
+    "NewRelic"
+   ],
+   "source": "RunaCapital/awesome-oss-alternatives"
+  },
+  {
+   "name": "Signoz",
+   "repo": "signoz/signoz",
+   "category": "Observability and monitoring",
+   "description": "Application monitoring and observability platform",
+   "alternative_to": [
+    "DataDog",
+    "NewRelic"
+   ],
+   "source": "RunaCapital/awesome-oss-alternatives"
+  },
+  {
+   "name": "Uptrace",
+   "repo": "uptrace/uptrace",
+   "category": "Observability and monitoring",
+   "description": "Application monitoring and observability platform",
+   "alternative_to": [
+    "DataDog",
+    "NewRelic"
+   ],
+   "source": "RunaCapital/awesome-oss-alternatives"
+  },
+  {
+   "name": "VictoriaMetrics",
+   "repo": "VictoriaMetrics/VictoriaMetrics",
+   "category": "Observability and monitoring",
+   "description": "Application monitoring and observability platform",
+   "alternative_to": [
+    "DataDog",
+    "NewRelic"
+   ],
+   "source": "RunaCapital/awesome-oss-alternatives"
+  },
+  {
+   "name": "BitWarden",
+   "repo": "bitwarden/server",
+   "category": "Password manager",
+   "description": "Password manager for teams and individuals",
+   "alternative_to": [
+    "1Password"
+   ],
+   "source": "RunaCapital/awesome-oss-alternatives"
+  },
+  {
+   "name": "Padloc",
+   "repo": "padloc/padloc",
+   "category": "Password manager",
+   "description": "Password manager for teams and individuals",
+   "alternative_to": [
+    "1Password"
+   ],
+   "source": "RunaCapital/awesome-oss-alternatives"
+  },
+  {
+   "name": "Passbolt",
+   "repo": "passbolt/passbolt_api",
+   "category": "Password manager",
+   "description": "Password manager for teams and individuals",
+   "alternative_to": [
+    "1Password"
+   ],
+   "source": "RunaCapital/awesome-oss-alternatives"
+  },
+  {
+   "name": "Coolify",
+   "repo": "coollabsio/coolify",
+   "category": "Platform as a service",
+   "description": "Self-hostable Heroku alternative",
+   "alternative_to": [
+    "Heroku"
+   ],
+   "source": "RunaCapital/awesome-oss-alternatives"
+  },
+  {
+   "name": "Dokku",
+   "repo": "dokku/dokku",
+   "category": "Platform as a service",
+   "description": "An open source PAAS alternative to Heroku",
+   "alternative_to": [
+    "Heroku"
+   ],
+   "source": "RunaCapital/awesome-oss-alternatives"
+  },
+  {
+   "name": "dyrector.io",
+   "repo": "dyrector-io/dyrectorio",
+   "category": "Platform as a service",
+   "description": "Simplify container delivery without vendor lock",
+   "alternative_to": [
+    "Heroku"
+   ],
+   "source": "RunaCapital/awesome-oss-alternatives"
+  },
+  {
+   "name": "Otomi",
+   "repo": "redkubes/otomi-core",
+   "category": "Platform as a service",
+   "description": "Self-hosted PaaS for Kubernetes",
+   "alternative_to": [
+    "Heroku"
+   ],
+   "source": "RunaCapital/awesome-oss-alternatives"
+  },
+  {
+   "name": "Porter",
+   "repo": "porter-dev/porter",
+   "category": "Platform as a service",
+   "description": "Kubernetes powered PaaS that runs in your own cloud",
+   "alternative_to": [
+    "Heroku"
+   ],
+   "source": "RunaCapital/awesome-oss-alternatives"
+  },
+  {
+   "name": "Pulumi",
+   "repo": "pulumi/pulumi",
+   "category": "Platform as a service",
+   "description": "Universal Infrastructure as Code",
+   "alternative_to": [
+    "Heroku"
+   ],
+   "source": "RunaCapital/awesome-oss-alternatives"
+  },
+  {
+   "name": "Qovery",
+   "repo": "Qovery/engine",
+   "category": "Platform as a service",
+   "description": "Kubernetes powered PaaS that runs in your own cloud",
+   "alternative_to": [
+    "Heroku"
+   ],
+   "source": "RunaCapital/awesome-oss-alternatives"
+  },
+  {
+   "name": "Space Cloud",
+   "repo": "spacecloud-io/space-cloud",
+   "category": "Platform as a service",
+   "description": "Serverless cloud deployment platform",
+   "alternative_to": [
+    "Heroku"
+   ],
+   "source": "RunaCapital/awesome-oss-alternatives"
+  },
+  {
+   "name": "Objectiv",
+   "repo": "objectiv/objectiv-analytics",
+   "category": "Product Analytics",
+   "description": "Product analytics infrastructure",
+   "alternative_to": [
+    "Google Analytics",
+    "Amplitude",
+    "Mixpanel"
+   ],
+   "source": "RunaCapital/awesome-oss-alternatives"
+  },
+  {
+   "name": "PostHog",
+   "repo": "PostHog/posthog",
+   "category": "Product Analytics",
+   "description": "Product analytics platform",
+   "alternative_to": [
+    "Amplitude",
+    "MixPanel"
+   ],
+   "source": "RunaCapital/awesome-oss-alternatives"
+  },
+  {
+   "name": "Trench",
+   "repo": "FrigadeHQ/trench",
+   "category": "Product Analytics",
+   "description": "Open source analytics infrastructure",
+   "alternative_to": [
+    "Segment",
+    "Google Analytics",
+    "Amplitude"
+   ],
+   "source": "RunaCapital/awesome-oss-alternatives"
+  },
+  {
+   "name": "Focalboard",
+   "repo": "mattermost/focalboard",
+   "category": "Project Management",
+   "description": "Alternative to Trello, Notion, and Asana",
+   "alternative_to": [
+    "Trello",
+    "Notion",
+    "Asana"
+   ],
+   "source": "RunaCapital/awesome-oss-alternatives"
+  },
+  {
+   "name": "OpenProject",
+   "repo": "opf/openproject",
+   "category": "Project Management",
+   "description": "Project management software",
+   "alternative_to": [
+    "Asana",
+    "Trello"
+   ],
+   "source": "RunaCapital/awesome-oss-alternatives"
+  },
+  {
+   "name": "Plane",
+   "repo": "makeplane/plane",
+   "category": "Project Management",
+   "description": "Alternative to Linear, JIRA, Trello and Height",
+   "alternative_to": [
+    "Linear",
+    "JIRA",
+    "Trello",
+    "Height"
+   ],
+   "source": "RunaCapital/awesome-oss-alternatives"
+  },
+  {
+   "name": "Taiga",
+   "repo": "kaleidos-ventures/taiga-docker",
+   "category": "Project Management",
+   "description": "Project management software",
+   "alternative_to": [
+    "Asana",
+    "Trello",
+    "Jira"
+   ],
+   "source": "RunaCapital/awesome-oss-alternatives"
+  },
+  {
+   "name": "Vikunja",
+   "repo": "go-vikunja/api",
+   "category": "Project Management",
+   "description": "The to-do app to organize your next project.",
+   "alternative_to": [
+    "Todoist",
+    "Trello",
+    "Asana"
+   ],
+   "source": "RunaCapital/awesome-oss-alternatives"
+  },
+  {
+   "name": "PingCAP",
+   "repo": "pingcap/tidb",
+   "category": "Relational database",
+   "description": "NewSQL database that supports HTAP workloads",
+   "alternative_to": [
+    "Amazon Aurora",
+    "Google Cloud Spanner"
+   ],
+   "source": "RunaCapital/awesome-oss-alternatives"
+  },
+  {
+   "name": "Yugabyte",
+   "repo": "yugabyte/yugabyte-db",
+   "category": "Relational database",
+   "description": "High-performance distributed SQL database",
+   "alternative_to": [
+    "Amazon Aurora",
+    "Google Cloud Spanner"
+   ],
+   "source": "RunaCapital/awesome-oss-alternatives"
+  },
+  {
+   "name": "RustDesk",
+   "repo": "rustdesk/rustdesk",
+   "category": "Remote Desktop Application",
+   "description": "Open source virtual / remote desktop infrastructure for everyone",
+   "alternative_to": [
+    "TeamViewer"
+   ],
+   "source": "RunaCapital/awesome-oss-alternatives"
+  },
+  {
+   "name": "Castled",
+   "repo": "castledio/castled",
+   "category": "Reverse ETL",
+   "description": "Data synchronization framework focused on external apps",
+   "alternative_to": [
+    "Hightouch",
+    "NewRelic"
+   ],
+   "source": "RunaCapital/awesome-oss-alternatives"
+  },
+  {
+   "name": "Grouparoo",
+   "repo": "grouparoo/grouparoo",
+   "category": "Reverse ETL",
+   "description": "Data synchronization framework",
+   "alternative_to": [
+    "Hightouch"
+   ],
+   "source": "RunaCapital/awesome-oss-alternatives"
+  },
+  {
+   "name": "RoboCorp",
+   "repo": "robocorp/rcc",
+   "category": "Robotic Process Automation (RPA)",
+   "description": "Set of tooling that allows to create automation packages",
+   "alternative_to": [
+    "UiPath"
+   ],
+   "source": "RunaCapital/awesome-oss-alternatives"
+  },
+  {
+   "name": "Cal.com",
+   "repo": "calendso/calendso",
+   "category": "Scheduling",
+   "description": "Scheduling infrastructure, alternative to Calendly",
+   "alternative_to": [
+    "Calendly"
+   ],
+   "source": "RunaCapital/awesome-oss-alternatives"
+  },
+  {
+   "name": "OpenReplay",
+   "repo": "openreplay/openreplay",
+   "category": "Session replay software",
+   "description": "Session replay stack for developers",
+   "alternative_to": [
+    "LogRocket",
+    "FullStory"
+   ],
+   "source": "RunaCapital/awesome-oss-alternatives"
+  },
+  {
+   "name": "Postiz",
+   "repo": "gitroomhq/postiz-app",
+   "category": "Social Media",
+   "description": "Self-hosted social media scheduling tool",
+   "alternative_to": [
+    "Buffer",
+    "Hootsuite"
+   ],
+   "source": "RunaCapital/awesome-oss-alternatives"
+  },
+  {
+   "name": "Glimesh",
+   "repo": "glimesh/glimesh.tv",
+   "category": "Streaming",
+   "description": "Live streaming platform",
+   "alternative_to": [
+    "Twitch"
+   ],
+   "source": "RunaCapital/awesome-oss-alternatives"
+  },
+  {
+   "name": "LimeSurvey",
+   "repo": "LimeSurvey/LimeSurvey",
+   "category": "Surveys",
+   "description": "Online survey platform",
+   "alternative_to": [
+    "SurveyMonkey",
+    "Qualtrics"
+   ],
+   "source": "RunaCapital/awesome-oss-alternatives"
+  },
+  {
+   "name": "CrateDB",
+   "repo": "crate/crate",
+   "category": "Timeseries database",
+   "description": "Distributed SQL database for real-time analytics of time series data",
+   "alternative_to": [
+    "Kdb+"
+   ],
+   "source": "RunaCapital/awesome-oss-alternatives"
+  },
+  {
+   "name": "InfluxDB",
+   "repo": "influxdata/influxdb",
+   "category": "Timeseries database",
+   "description": "Database designed to process time series data",
+   "alternative_to": [
+    "Kdb+"
+   ],
+   "source": "RunaCapital/awesome-oss-alternatives"
+  },
+  {
+   "name": "QuestDB",
+   "repo": "questdb/questdb",
+   "category": "Timeseries database",
+   "description": "Database designed to process time series data",
+   "alternative_to": [
+    "Kdb+"
+   ],
+   "source": "RunaCapital/awesome-oss-alternatives"
+  },
+  {
+   "name": "TDengine",
+   "repo": "taosdata/TDengine",
+   "category": "Timeseries database",
+   "description": "Database designed to process time series data",
+   "alternative_to": [
+    "Kdb+"
+   ],
+   "source": "RunaCapital/awesome-oss-alternatives"
+  },
+  {
+   "name": "TimescaleDB",
+   "repo": "timescale/timescaledb",
+   "category": "Timeseries database",
+   "description": "Database designed to process time series data",
+   "alternative_to": [
+    "Kdb+"
+   ],
+   "source": "RunaCapital/awesome-oss-alternatives"
+  },
+  {
+   "name": "Tunnelmole",
+   "repo": "robbie-cahill/tunnelmole-client",
+   "category": "Tunnelling",
+   "description": "Get a Public URL for your local development enviornment",
+   "alternative_to": [
+    "Ngrok"
+   ],
+   "source": "RunaCapital/awesome-oss-alternatives"
+  },
+  {
+   "name": "Jitsi",
+   "repo": "jitsi/jitsi-meet",
+   "category": "Video Conferencing",
+   "description": "Video conferences platform and SDK",
+   "alternative_to": [
+    "Zoom"
+   ],
+   "source": "RunaCapital/awesome-oss-alternatives"
+  },
+  {
+   "name": "LiveKit",
+   "repo": "livekit/livekit-server",
+   "category": "Video Conferencing",
+   "description": "SFU and SDKs for high-performance, scalable WebRTC",
+   "alternative_to": [
+    "Twilio",
+    "Agora"
+   ],
+   "source": "RunaCapital/awesome-oss-alternatives"
+  },
+  {
+   "name": "OpenVidu",
+   "repo": "OpenVidu/openvidu",
+   "category": "Video Conferencing",
+   "description": "Platform and SDKs to build on-premises WebRTC video conferences",
+   "alternative_to": [
+    "Twilio"
+   ],
+   "source": "RunaCapital/awesome-oss-alternatives"
+  },
+  {
+   "name": "OmniEdge",
+   "repo": "omniedgeio/omniedge",
+   "category": "VPN as a Service",
+   "description": "No-code P2P layer-2 mesh VPN for enterprise with zero config",
+   "alternative_to": [
+    "OpenVPN",
+    "Ngrok",
+    "Oray",
+    "AWS VPC"
+   ],
+   "source": "RunaCapital/awesome-oss-alternatives"
+  },
+  {
+   "name": "Svix",
+   "repo": "svix/svix-webhooks",
+   "category": "Webhooks",
+   "description": "Webhooks as a Service",
+   "alternative_to": [
+    "Pusher"
+   ],
+   "source": "RunaCapital/awesome-oss-alternatives"
+  },
+  {
+   "name": "GoatCounter",
+   "repo": "arp242/goatcounter",
+   "category": "Website analytics",
+   "description": "Google Analytics alternative",
+   "alternative_to": [
+    "Google Analytics"
+   ],
+   "source": "RunaCapital/awesome-oss-alternatives"
+  },
+  {
+   "name": "Matomo",
+   "repo": "matomo-org/matomo",
+   "category": "Website analytics",
+   "description": "Google Analytics alternative",
+   "alternative_to": [
+    "Google Analytics"
+   ],
+   "source": "RunaCapital/awesome-oss-alternatives"
+  },
+  {
+   "name": "Plausible",
+   "repo": "plausible/analytics",
+   "category": "Website analytics",
+   "description": "Google Analytics alternative",
+   "alternative_to": [
+    "Google Analytics"
+   ],
+   "source": "RunaCapital/awesome-oss-alternatives"
+  },
+  {
+   "name": "Swetrix",
+   "repo": "swetrix/swetrix-js",
+   "category": "Website analytics",
+   "description": "Google Analytics alternative",
+   "alternative_to": [
+    "Google Analytics"
+   ],
+   "source": "RunaCapital/awesome-oss-alternatives"
+  },
+  {
+   "name": "Umami",
+   "repo": "mikecao/umami",
+   "category": "Website analytics",
+   "description": "Google Analytics alternative",
+   "alternative_to": [
+    "Google Analytics"
+   ],
+   "source": "RunaCapital/awesome-oss-alternatives"
+  },
+  {
+   "name": "Activepieces",
+   "repo": "activepieces/activepieces",
+   "category": "Workflow automation",
+   "description": "No-code business automation tool",
+   "alternative_to": [
+    "Zapier",
+    "Tray"
+   ],
+   "source": "RunaCapital/awesome-oss-alternatives"
+  },
+  {
+   "name": "N8N",
+   "repo": "n8n-io/n8n",
+   "category": "Workflow automation",
+   "description": "Node-based workflow automation tool for developers",
+   "alternative_to": [
+    "Zapier"
+   ],
+   "source": "RunaCapital/awesome-oss-alternatives"
+  },
+  {
+   "name": "Pipedream",
+   "repo": "PipedreamHQ/pipedream",
+   "category": "Workflow automation",
+   "description": "Workflow automation and API integration platform",
+   "alternative_to": [
+    "Zapier",
+    "Integromat"
+   ],
+   "source": "RunaCapital/awesome-oss-alternatives"
+  },
+  {
+   "name": "Temporal",
+   "repo": "temporalio/temporal",
+   "category": "Workflow automation",
+   "description": "Workflows as code platform",
+   "alternative_to": [
+    "Zapier"
+   ],
+   "source": "RunaCapital/awesome-oss-alternatives"
+  }
+ ]
+}

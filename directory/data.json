@@ -1,0 +1,400 @@
+{
+ "count": 11,
+ "credits": "Seed list adapted from RunaCapital/awesome-oss-alternatives (MIT). See CREDITS.md.",
+ "failed": [],
+ "generated": "2026-12-03",
+ "license": "CC-BY-SA-4.0",
+ "rows": [
+  {
+   "ai": {
+    "status": "unreviewed"
+   },
+   "alternative_to": [
+    "Zapier",
+    "Tray"
+   ],
+   "category": [
+    "Workflow automation"
+   ],
+   "description": "AI Agents & MCPs & AI Workflow Automation • (~400 MCP servers for AI agents) • AI Automation / AI Agent with MCPs • AI Workflows & AI Agents • MCPs for AI Agents",
+   "good_first": {
+    "capped": false,
+    "label": "good first issue",
+    "open": 0
+   },
+   "inactive": false,
+   "license": "NOASSERTION",
+   "measured_on": "2026-12-03",
+   "name": "Activepieces",
+   "outside_prs": {
+    "closed_sample": 100,
+    "merged": 75,
+    "outside": 0,
+    "since": "2026-11-25T11:57:44Z"
+   },
+   "pushed_at": "2026-12-03T02:32:39Z",
+   "repo": "activepieces/activepieces",
+   "safe": "caution",
+   "seed_sources": [
+    "RunaCapital/awesome-oss-alternatives"
+   ],
+   "stars": 25849,
+   "url": "https://github.com/activepieces/activepieces"
+  },
+  {
+   "ai": {
+    "status": "unreviewed"
+   },
+   "alternative_to": [
+    "Notion"
+   ],
+   "category": [
+    "Notetaking"
+   ],
+   "description": "Bring projects, wikis, and teams together with AI. AppFlowy is the AI collaborative workspace where you achieve more without losing control of your data. The leading open source Notion alternative.",
+   "good_first": {
+    "capped": false,
+    "label": "good first issue for devs",
+    "open": 8
+   },
+   "inactive": false,
+   "license": "AGPL-3.0",
+   "measured_on": "2026-12-03",
+   "name": "AppFlowy",
+   "outside_prs": {
+    "closed_sample": 100,
+    "merged": 3,
+    "outside": 2,
+    "since": "2026-03-20T06:02:01Z"
+   },
+   "pushed_at": "2026-11-15T11:08:51Z",
+   "repo": "AppFlowy-IO/AppFlowy",
+   "safe": "clear",
+   "seed_sources": [
+    "RunaCapital/awesome-oss-alternatives"
+   ],
+   "stars": 79894,
+   "url": "https://github.com/AppFlowy-IO/AppFlowy"
+  },
+  {
+   "ai": {
+    "status": "unreviewed"
+   },
+   "alternative_to": [
+    "Notion"
+   ],
+   "category": [
+    "Notetaking"
+   ],
+   "description": "A web only WYSIWYG note taking app that saves notes locally in markdown format. v2: https://app.bangle.io/",
+   "good_first": {
+    "capped": false,
+    "label": "good first issue",
+    "open": 0
+   },
+   "inactive": false,
+   "license": "AGPL-3.0",
+   "measured_on": "2026-12-03",
+   "name": "Bangle.io",
+   "outside_prs": {
+    "closed_sample": 100,
+    "merged": 92,
+    "outside": 89,
+    "since": "2026-07-06T03:31:23Z"
+   },
+   "pushed_at": "2026-11-30T18:49:00Z",
+   "repo": "bangle-io/bangle-io",
+   "safe": "clear",
+   "seed_sources": [
+    "RunaCapital/awesome-oss-alternatives"
+   ],
+   "stars": 1236,
+   "url": "https://github.com/bangle-io/bangle-io"
+  },
+  {
+   "ai": {
+    "status": "unreviewed"
+   },
+   "alternative_to": [
+    "Notion"
+   ],
+   "category": [
+    "Notetaking"
+   ],
+   "description": "Boost Note is a document driven project management tool that maximizes remote DevOps team velocity.",
+   "good_first": {
+    "capped": false,
+    "label": null,
+    "open": 0
+   },
+   "inactive": true,
+   "license": "NOASSERTION",
+   "measured_on": "2026-12-03",
+   "name": "Boost Note",
+   "outside_prs": {
+    "closed_sample": 100,
+    "merged": 60,
+    "outside": 42,
+    "since": "2022-02-06T23:38:35Z"
+   },
+   "pushed_at": "2026-03-17T06:23:53Z",
+   "repo": "BoostIO/BoostNote-App",
+   "safe": "clear",
+   "seed_sources": [
+    "RunaCapital/awesome-oss-alternatives"
+   ],
+   "stars": 4037,
+   "url": "https://github.com/BoostIO/BoostNote-App"
+  },
+  {
+   "ai": {
+    "status": "unreviewed"
+   },
+   "alternative_to": [
+    "Notion",
+    "Roam Research"
+   ],
+   "category": [
+    "Notetaking"
+   ],
+   "description": "A second brain for your knowledge, thoughts, and ideas.",
+   "good_first": {
+    "capped": false,
+    "label": "good first issue",
+    "open": 0
+   },
+   "inactive": false,
+   "license": "AGPL-3.0",
+   "measured_on": "2026-12-03",
+   "name": "Notabase",
+   "outside_prs": {
+    "closed_sample": 100,
+    "merged": 27,
+    "outside": 0,
+    "since": "2025-12-07T22:33:18Z"
+   },
+   "pushed_at": "2026-07-17T17:01:40Z",
+   "repo": "churichard/notabase",
+   "safe": "clear",
+   "seed_sources": [
+    "RunaCapital/awesome-oss-alternatives"
+   ],
+   "stars": 915,
+   "url": "https://github.com/churichard/notabase"
+  },
+  {
+   "ai": {
+    "status": "unreviewed"
+   },
+   "alternative_to": [
+    "Trello",
+    "Notion",
+    "Asana"
+   ],
+   "category": [
+    "Project Management"
+   ],
+   "description": "Focalboard is an open source, self-hosted alternative to Trello, Notion, and Asana.",
+   "good_first": {
+    "capped": false,
+    "label": "Good First Issue",
+    "open": 11
+   },
+   "inactive": false,
+   "license": "NOASSERTION",
+   "measured_on": "2026-12-03",
+   "name": "Focalboard",
+   "outside_prs": {
+    "closed_sample": 100,
+    "merged": 56,
+    "outside": 40,
+    "since": "2023-07-10T15:46:55Z"
+   },
+   "pushed_at": "2026-05-18T16:05:00Z",
+   "repo": "mattermost-community/focalboard",
+   "safe": "clear",
+   "seed_sources": [
+    "RunaCapital/awesome-oss-alternatives"
+   ],
+   "stars": 26582,
+   "url": "https://github.com/mattermost-community/focalboard"
+  },
+  {
+   "ai": {
+    "status": "unreviewed"
+   },
+   "alternative_to": [
+    "Zapier"
+   ],
+   "category": [
+    "Workflow automation"
+   ],
+   "description": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
+   "good_first": {
+    "capped": false,
+    "label": "Good First Issue",
+    "open": 0
+   },
+   "inactive": false,
+   "license": "NOASSERTION",
+   "measured_on": "2026-12-03",
+   "name": "N8N",
+   "outside_prs": {
+    "closed_sample": 100,
+    "merged": 92,
+    "outside": 53,
+    "since": "2026-12-01T14:10:02Z"
+   },
+   "pushed_at": "2026-12-03T03:13:39Z",
+   "repo": "n8n-io/n8n",
+   "safe": "caution",
+   "seed_sources": [
+    "RunaCapital/awesome-oss-alternatives"
+   ],
+   "stars": 212906,
+   "url": "https://github.com/n8n-io/n8n"
+  },
+  {
+   "ai": {
+    "status": "unreviewed"
+   },
+   "alternative_to": [
+    "Notion"
+   ],
+   "category": [
+    "Notetaking"
+   ],
+   "description": "The fastest knowledge base for growing teams. Beautiful, realtime collaborative, feature packed, and markdown compatible.",
+   "good_first": {
+    "capped": false,
+    "label": "good first issue",
+    "open": 0
+   },
+   "inactive": false,
+   "license": "NOASSERTION",
+   "measured_on": "2026-12-03",
+   "name": "Outline",
+   "outside_prs": {
+    "closed_sample": 100,
+    "merged": 100,
+    "outside": 0,
+    "since": "2026-11-26T23:59:09Z"
+   },
+   "pushed_at": "2026-12-03T03:12:59Z",
+   "repo": "outline/outline",
+   "safe": "clear",
+   "seed_sources": [
+    "RunaCapital/awesome-oss-alternatives"
+   ],
+   "stars": 41455,
+   "url": "https://github.com/outline/outline"
+  },
+  {
+   "ai": {
+    "status": "unreviewed"
+   },
+   "alternative_to": [
+    "Zapier",
+    "Integromat"
+   ],
+   "category": [
+    "Workflow automation"
+   ],
+   "description": "Connect APIs, remarkably fast.  Free for developers.",
+   "good_first": {
+    "capped": true,
+    "label": "good first issue",
+    "open": 100
+   },
+   "inactive": false,
+   "license": "NOASSERTION",
+   "measured_on": "2026-12-03",
+   "name": "Pipedream",
+   "outside_prs": {
+    "closed_sample": 100,
+    "merged": 73,
+    "outside": 34,
+    "since": "2026-10-27T19:14:15Z"
+   },
+   "pushed_at": "2026-12-02T21:49:07Z",
+   "repo": "PipedreamHQ/pipedream",
+   "safe": "clear",
+   "seed_sources": [
+    "RunaCapital/awesome-oss-alternatives"
+   ],
+   "stars": 11809,
+   "url": "https://github.com/PipedreamHQ/pipedream"
+  },
+  {
+   "ai": {
+    "status": "unreviewed"
+   },
+   "alternative_to": [
+    "Zapier"
+   ],
+   "category": [
+    "Workflow automation"
+   ],
+   "description": "Temporal service",
+   "good_first": {
+    "capped": false,
+    "label": "good first issue",
+    "open": 6
+   },
+   "inactive": false,
+   "license": "MIT",
+   "measured_on": "2026-12-03",
+   "name": "Temporal",
+   "outside_prs": {
+    "closed_sample": 100,
+    "merged": 64,
+    "outside": 44,
+    "since": "2026-11-21T11:28:07Z"
+   },
+   "pushed_at": "2026-12-03T03:14:37Z",
+   "repo": "temporalio/temporal",
+   "safe": "clear",
+   "seed_sources": [
+    "RunaCapital/awesome-oss-alternatives"
+   ],
+   "stars": 24848,
+   "url": "https://github.com/temporalio/temporal"
+  },
+  {
+   "ai": {
+    "status": "unreviewed"
+   },
+   "alternative_to": [
+    "Segment",
+    "Zapier"
+   ],
+   "category": [
+    "Customer Data Platform"
+   ],
+   "description": "TRACARDI is a new HOME for your customer data. TRACARDI is an Composable API-first solution for any company that need inexpensive CDP to intergrate with. ",
+   "good_first": {
+    "capped": false,
+    "label": "good first issue",
+    "open": 11
+   },
+   "inactive": false,
+   "license": "NOASSERTION",
+   "measured_on": "2026-12-03",
+   "name": "Tracardi",
+   "outside_prs": {
+    "closed_sample": 100,
+    "merged": 90,
+    "outside": 84,
+    "since": "2022-07-03T20:41:58Z"
+   },
+   "pushed_at": "2026-09-22T15:34:42Z",
+   "repo": "Tracardi/tracardi",
+   "safe": "clear",
+   "seed_sources": [
+    "RunaCapital/awesome-oss-alternatives"
+   ],
+   "stars": 658,
+   "url": "https://github.com/Tracardi/tracardi"
+  }
+ ]
+}

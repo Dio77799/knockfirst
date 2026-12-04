@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+directory/.cache/
+directory/queue.json
+*.tmp
+*.egg-info/
+build/
+dist/
