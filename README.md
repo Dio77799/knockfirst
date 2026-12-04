@@ -15,6 +15,8 @@ The same checks run from your terminal and from your agent with the `knockfirst`
 
 ## The directory
 
+Live at https://dio77799.github.io/knockfirst/. It is updated every Monday.
+
 The site lives in [`site/`](site/) and reads `site/data.json`. To see it locally:
 
 ```
