@@ -1,8 +1,13 @@
 {
- "count": 11,
+ "count": 67,
  "credits": "Seed list adapted from RunaCapital/awesome-oss-alternatives (MIT). See CREDITS.md.",
- "failed": [],
- "generated": "2026-12-03",
+ "failed": [
+  {
+   "error": "repo castledio/castled not found (or it is private)",
+   "repo": "castledio/castled"
+  }
+ ],
+ "generated": "2026-12-04",
  "license": "CC-BY-SA-4.0",
  "rows": [
   {
@@ -46,6 +51,218 @@
     "status": "unreviewed"
    },
    "alternative_to": [
+    "Fivetran"
+   ],
+   "category": [
+    "ELT / ETL"
+   ],
+   "description": "Open-source data movement for ELT pipelines and AI agents — from APIs, databases & files to warehouses, lakes, and AI applications. Both self-hosted and Cloud.",
+   "good_first": {
+    "capped": false,
+    "label": null,
+    "open": 0
+   },
+   "inactive": false,
+   "license": "NOASSERTION",
+   "measured_on": "2026-12-04",
+   "name": "Airbyte",
+   "outside_prs": {
+    "closed_sample": 100,
+    "merged": 92,
+    "outside": 60,
+    "since": "2026-11-17T07:41:37Z"
+   },
+   "pushed_at": "2026-12-04T00:11:17Z",
+   "repo": "airbytehq/airbyte",
+   "safe": "danger",
+   "seed_sources": [
+    "RunaCapital/awesome-oss-alternatives"
+   ],
+   "stars": 22478,
+   "url": "https://github.com/airbytehq/airbyte"
+  },
+  {
+   "ai": {
+    "status": "unreviewed"
+   },
+   "alternative_to": [
+    "Firebase"
+   ],
+   "category": [
+    "Backend as a service"
+   ],
+   "description": "Amplication brings order to the chaos of large-scale software development by creating Golden Paths for developers - streamlined workflows that drive consistency, enable high-quality code practices, si",
+   "good_first": {
+    "capped": false,
+    "label": "good first issue",
+    "open": 20
+   },
+   "inactive": false,
+   "license": "NOASSERTION",
+   "measured_on": "2026-12-04",
+   "name": "Amplication",
+   "outside_prs": {
+    "closed_sample": 100,
+    "merged": 21,
+    "outside": 7,
+    "since": "2025-03-26T08:45:30Z"
+   },
+   "pushed_at": "2026-06-30T13:46:55Z",
+   "repo": "amplication/amplication",
+   "safe": "clear",
+   "seed_sources": [
+    "RunaCapital/awesome-oss-alternatives"
+   ],
+   "stars": 16002,
+   "url": "https://github.com/amplication/amplication"
+  },
+  {
+   "ai": {
+    "status": "unreviewed"
+   },
+   "alternative_to": [
+    "apigee"
+   ],
+   "category": [
+    "API Gateway"
+   ],
+   "description": "The Cloud-Native API Gateway and AI Gateway",
+   "good_first": {
+    "capped": false,
+    "label": "good first issue",
+    "open": 10
+   },
+   "inactive": false,
+   "license": "Apache-2.0",
+   "measured_on": "2026-12-04",
+   "name": "Apache APISIX",
+   "outside_prs": {
+    "closed_sample": 100,
+    "merged": 90,
+    "outside": 44,
+    "since": "2026-10-27T12:22:14Z"
+   },
+   "pushed_at": "2026-12-03T13:17:13Z",
+   "repo": "apache/apisix",
+   "safe": "clear",
+   "seed_sources": [
+    "RunaCapital/awesome-oss-alternatives"
+   ],
+   "stars": 17398,
+   "url": "https://github.com/apache/apisix"
+  },
+  {
+   "ai": {
+    "status": "unreviewed"
+   },
+   "alternative_to": [
+    "PowerBI",
+    "Tableau",
+    "Mode Analytics"
+   ],
+   "category": [
+    "Business Intelligence"
+   ],
+   "description": "Apache Superset is a Data Visualization and Data Exploration Platform",
+   "good_first": {
+    "capped": false,
+    "label": null,
+    "open": 0
+   },
+   "inactive": false,
+   "license": "Apache-2.0",
+   "measured_on": "2026-12-04",
+   "name": "Preset",
+   "outside_prs": {
+    "closed_sample": 100,
+    "merged": 87,
+    "outside": 42,
+    "since": "2026-11-26T09:26:53Z"
+   },
+   "pushed_at": "2026-12-04T01:12:27Z",
+   "repo": "apache/superset",
+   "safe": "danger",
+   "seed_sources": [
+    "RunaCapital/awesome-oss-alternatives"
+   ],
+   "stars": 75789,
+   "url": "https://github.com/apache/superset"
+  },
+  {
+   "ai": {
+    "status": "unreviewed"
+   },
+   "alternative_to": [
+    "Postman"
+   ],
+   "category": [
+    "API Platform"
+   ],
+   "description": "Self-Hosted API Management for Builders",
+   "good_first": {
+    "capped": false,
+    "label": null,
+    "open": 0
+   },
+   "inactive": false,
+   "license": "Apache-2.0",
+   "measured_on": "2026-12-04",
+   "name": "Fusio",
+   "outside_prs": {
+    "closed_sample": 15,
+    "merged": 3,
+    "outside": 3,
+    "since": "2021-04-07T16:50:30Z"
+   },
+   "pushed_at": "2026-11-29T21:46:55Z",
+   "repo": "apioo/fusio",
+   "safe": "clear",
+   "seed_sources": [
+    "RunaCapital/awesome-oss-alternatives"
+   ],
+   "stars": 2134,
+   "url": "https://github.com/apioo/fusio"
+  },
+  {
+   "ai": {
+    "status": "unreviewed"
+   },
+   "alternative_to": [
+    "Algolia"
+   ],
+   "category": [
+    "Enterprise Search"
+   ],
+   "description": "Search UI components for React and Vue",
+   "good_first": {
+    "capped": false,
+    "label": "good first issue :wave:",
+    "open": 7
+   },
+   "inactive": false,
+   "license": "Apache-2.0",
+   "measured_on": "2026-12-04",
+   "name": "AppBase",
+   "outside_prs": {
+    "closed_sample": 100,
+    "merged": 73,
+    "outside": 16,
+    "since": "2023-06-22T15:10:14Z"
+   },
+   "pushed_at": "2026-12-03T03:55:47Z",
+   "repo": "appbaseio/reactivesearch",
+   "safe": "clear",
+   "seed_sources": [
+    "RunaCapital/awesome-oss-alternatives"
+   ],
+   "stars": 4923,
+   "url": "https://github.com/appbaseio/reactivesearch"
+  },
+  {
+   "ai": {
+    "status": "unreviewed"
+   },
+   "alternative_to": [
     "Notion"
    ],
    "category": [
@@ -75,6 +292,253 @@
    ],
    "stars": 79894,
    "url": "https://github.com/AppFlowy-IO/AppFlowy"
+  },
+  {
+   "ai": {
+    "status": "unreviewed"
+   },
+   "alternative_to": [
+    "Retool"
+   ],
+   "category": [
+    "Internal Tools"
+   ],
+   "description": "Platform to build admin panels, internal tools, and dashboards. Integrates with 25+ databases and any API.",
+   "good_first": {
+    "capped": false,
+    "label": null,
+    "open": 0
+   },
+   "inactive": false,
+   "license": "Apache-2.0",
+   "measured_on": "2026-12-04",
+   "name": "AppSmith",
+   "outside_prs": {
+    "closed_sample": 100,
+    "merged": 81,
+    "outside": 54,
+    "since": "2026-11-13T06:10:34Z"
+   },
+   "pushed_at": "2026-12-03T23:25:05Z",
+   "repo": "appsmithorg/appsmith",
+   "safe": "clear",
+   "seed_sources": [
+    "RunaCapital/awesome-oss-alternatives"
+   ],
+   "stars": 41342,
+   "url": "https://github.com/appsmithorg/appsmith"
+  },
+  {
+   "ai": {
+    "status": "unreviewed"
+   },
+   "alternative_to": [
+    "Firebase"
+   ],
+   "category": [
+    "Backend as a service"
+   ],
+   "description": "The open-source cloud for agents & devs. Including Auth, Databases, Storage, Functions, Messaging, Hosting, Realtime, WAF and more",
+   "good_first": {
+    "capped": false,
+    "label": "good first issue",
+    "open": 0
+   },
+   "inactive": false,
+   "license": "BSD-3-Clause",
+   "measured_on": "2026-12-04",
+   "name": "Appwrite",
+   "outside_prs": {
+    "closed_sample": 100,
+    "merged": 96,
+    "outside": 9,
+    "since": "2026-12-02T09:52:01Z"
+   },
+   "pushed_at": "2026-12-04T01:10:21Z",
+   "repo": "appwrite/appwrite",
+   "safe": "clear",
+   "seed_sources": [
+    "RunaCapital/awesome-oss-alternatives"
+   ],
+   "stars": 58817,
+   "url": "https://github.com/appwrite/appwrite"
+  },
+  {
+   "ai": {
+    "status": "unreviewed"
+   },
+   "alternative_to": [
+    "Firebase"
+   ],
+   "category": [
+    "Backend as a service"
+   ],
+   "description": "A fast, low memory, transactional, index & query enabled NoSQL database engine and server for node.js and browser with realtime data change notifications",
+   "good_first": {
+    "capped": false,
+    "label": "good first issue",
+    "open": 0
+   },
+   "inactive": false,
+   "license": "MIT",
+   "measured_on": "2026-12-04",
+   "name": "AceBase",
+   "outside_prs": {
+    "closed_sample": 94,
+    "merged": 81,
+    "outside": 8,
+    "since": "2021-04-19T15:34:53Z"
+   },
+   "pushed_at": "2026-12-03T11:51:48Z",
+   "repo": "appy-one/acebase",
+   "safe": "clear",
+   "seed_sources": [
+    "RunaCapital/awesome-oss-alternatives"
+   ],
+   "stars": 524,
+   "url": "https://github.com/appy-one/acebase"
+  },
+  {
+   "ai": {
+    "status": "unreviewed"
+   },
+   "alternative_to": [
+    "TigerGraph",
+    "Amazon Neptune"
+   ],
+   "category": [
+    "Graph database"
+   ],
+   "description": "🥑 ArangoDB is a native multi-model database with flexible data models for documents, graphs, and key-values. Build high performance applications using a convenient SQL-like query language or JavaScrip",
+   "good_first": {
+    "capped": false,
+    "label": "3 Starter",
+    "open": 8
+   },
+   "inactive": false,
+   "license": "NOASSERTION",
+   "measured_on": "2026-12-04",
+   "name": "ArangoDB",
+   "outside_prs": {
+    "closed_sample": 100,
+    "merged": 82,
+    "outside": 73,
+    "since": "2026-11-16T08:33:38Z"
+   },
+   "pushed_at": "2026-12-03T22:16:36Z",
+   "repo": "arangodb/arangodb",
+   "safe": "clear",
+   "seed_sources": [
+    "RunaCapital/awesome-oss-alternatives"
+   ],
+   "stars": 14310,
+   "url": "https://github.com/arangodb/arangodb"
+  },
+  {
+   "ai": {
+    "status": "unreviewed"
+   },
+   "alternative_to": [
+    "Google Analytics"
+   ],
+   "category": [
+    "Website analytics"
+   ],
+   "description": "Easy web analytics. No tracking of personal data.",
+   "good_first": {
+    "capped": false,
+    "label": null,
+    "open": 0
+   },
+   "inactive": false,
+   "license": "NOASSERTION",
+   "measured_on": "2026-12-04",
+   "name": "GoatCounter",
+   "outside_prs": {
+    "closed_sample": 100,
+    "merged": 74,
+    "outside": 40,
+    "since": "2021-03-05T04:55:40Z"
+   },
+   "pushed_at": "2026-09-27T23:28:58Z",
+   "repo": "arp242/goatcounter",
+   "safe": "caution",
+   "seed_sources": [
+    "RunaCapital/awesome-oss-alternatives"
+   ],
+   "stars": 6215,
+   "url": "https://github.com/arp242/goatcounter"
+  },
+  {
+   "ai": {
+    "status": "unreviewed"
+   },
+   "alternative_to": [
+    "Roam Research"
+   ],
+   "category": [
+    "Notetaking"
+   ],
+   "description": "Athens is no longer maintainted. Athens was an open-source, collaborative knowledge graph, backed by YC W21",
+   "good_first": {
+    "capped": false,
+    "label": "good first issue",
+    "open": 0
+   },
+   "inactive": true,
+   "license": "NOASSERTION",
+   "measured_on": "2026-12-04",
+   "name": "Athens Research",
+   "outside_prs": {
+    "closed_sample": 100,
+    "merged": 93,
+    "outside": 2,
+    "since": "2022-08-24T15:39:35Z"
+   },
+   "pushed_at": "2023-02-03T12:32:15Z",
+   "repo": "athensresearch/athens",
+   "safe": "clear",
+   "seed_sources": [
+    "RunaCapital/awesome-oss-alternatives"
+   ],
+   "stars": 6298,
+   "url": "https://github.com/athensresearch/athens"
+  },
+  {
+   "ai": {
+    "status": "unreviewed"
+   },
+   "alternative_to": [
+    "Shopify",
+    "Ecwid"
+   ],
+   "category": [
+    "E-commerce"
+   ],
+   "description": "Open Source eCommerce & Multi-Vendor Marketplace Platform Built with Laravel for Enterprise-Scale Commerce, Supporting 10M+ SKUs",
+   "good_first": {
+    "capped": false,
+    "label": null,
+    "open": 0
+   },
+   "inactive": false,
+   "license": "MIT",
+   "measured_on": "2026-12-04",
+   "name": "Bagisto",
+   "outside_prs": {
+    "closed_sample": 100,
+    "merged": 73,
+    "outside": 29,
+    "since": "2026-08-12T05:20:30Z"
+   },
+   "pushed_at": "2026-12-03T12:31:16Z",
+   "repo": "bagisto/bagisto",
+   "safe": "clear",
+   "seed_sources": [
+    "RunaCapital/awesome-oss-alternatives"
+   ],
+   "stars": 28449,
+   "url": "https://github.com/bagisto/bagisto"
   },
   {
    "ai": {
@@ -116,6 +580,76 @@
     "status": "unreviewed"
    },
    "alternative_to": [
+    "Fivetran"
+   ],
+   "category": [
+    "ELT / ETL"
+   ],
+   "description": "Fancy stream processing made operationally mundane",
+   "good_first": {
+    "capped": false,
+    "label": "good first issue",
+    "open": 1
+   },
+   "inactive": false,
+   "license": null,
+   "measured_on": "2026-12-04",
+   "name": "Benthos",
+   "outside_prs": {
+    "closed_sample": 100,
+    "merged": 76,
+    "outside": 67,
+    "since": "2026-11-04T10:49:52Z"
+   },
+   "pushed_at": "2026-12-03T22:37:31Z",
+   "repo": "redpanda-data/connect",
+   "safe": "clear",
+   "seed_sources": [
+    "RunaCapital/awesome-oss-alternatives"
+   ],
+   "stars": 8821,
+   "url": "https://github.com/redpanda-data/connect"
+  },
+  {
+   "ai": {
+    "status": "unreviewed"
+   },
+   "alternative_to": [
+    "1Password"
+   ],
+   "category": [
+    "Password manager"
+   ],
+   "description": "Bitwarden infrastructure/backend (API, database, Docker, etc).",
+   "good_first": {
+    "capped": false,
+    "label": "good first issue",
+    "open": 4
+   },
+   "inactive": false,
+   "license": "NOASSERTION",
+   "measured_on": "2026-12-04",
+   "name": "BitWarden",
+   "outside_prs": {
+    "closed_sample": 100,
+    "merged": 85,
+    "outside": 63,
+    "since": "2026-11-17T14:29:02Z"
+   },
+   "pushed_at": "2026-12-03T22:35:46Z",
+   "repo": "bitwarden/server",
+   "safe": "danger",
+   "seed_sources": [
+    "RunaCapital/awesome-oss-alternatives"
+   ],
+   "stars": 20777,
+   "url": "https://github.com/bitwarden/server"
+  },
+  {
+   "ai": {
+    "status": "unreviewed"
+   },
+   "alternative_to": [
     "Notion"
    ],
    "category": [
@@ -145,6 +679,327 @@
    ],
    "stars": 4037,
    "url": "https://github.com/BoostIO/BoostNote-App"
+  },
+  {
+   "ai": {
+    "status": "unreviewed"
+   },
+   "alternative_to": [
+    "Auth0"
+   ],
+   "category": [
+    "Auth & SSO"
+   ],
+   "description": "Streamline your web application's authentication with Polis, an SSO service supporting SAML and OpenID Connect protocols. Beyond enterprise-grade Single Sign-On, it also supports Directory Sync via th",
+   "good_first": {
+    "capped": false,
+    "label": "good first issue",
+    "open": 3
+   },
+   "inactive": false,
+   "license": "Apache-2.0",
+   "measured_on": "2026-12-04",
+   "name": "BoxyHQ",
+   "outside_prs": {
+    "closed_sample": 100,
+    "merged": 18,
+    "outside": 0,
+    "since": "2025-05-28T21:52:30Z"
+   },
+   "pushed_at": "2026-07-27T21:17:28Z",
+   "repo": "ory/polis",
+   "safe": "clear",
+   "seed_sources": [
+    "RunaCapital/awesome-oss-alternatives"
+   ],
+   "stars": 2272,
+   "url": "https://github.com/ory/polis"
+  },
+  {
+   "ai": {
+    "status": "unreviewed"
+   },
+   "alternative_to": [
+    "Retool"
+   ],
+   "category": [
+    "Internal Tools"
+   ],
+   "description": "AI agents, automations and apps that run your operations. Model agnostic.",
+   "good_first": {
+    "capped": false,
+    "label": null,
+    "open": 0
+   },
+   "inactive": false,
+   "license": "NOASSERTION",
+   "measured_on": "2026-12-04",
+   "name": "Budibase",
+   "outside_prs": {
+    "closed_sample": 100,
+    "merged": 81,
+    "outside": 17,
+    "since": "2026-11-11T13:38:06Z"
+   },
+   "pushed_at": "2026-12-03T18:09:54Z",
+   "repo": "Budibase/budibase",
+   "safe": "caution",
+   "seed_sources": [
+    "RunaCapital/awesome-oss-alternatives"
+   ],
+   "stars": 28465,
+   "url": "https://github.com/Budibase/budibase"
+  },
+  {
+   "ai": {
+    "status": "unreviewed"
+   },
+   "alternative_to": [
+    "Contentful"
+   ],
+   "category": [
+    "CMS"
+   ],
+   "description": "Visual Development for React, Vue, Svelte, Qwik, and more",
+   "good_first": {
+    "capped": false,
+    "label": "good first issue",
+    "open": 0
+   },
+   "inactive": false,
+   "license": "MIT",
+   "measured_on": "2026-12-04",
+   "name": "Builder",
+   "outside_prs": {
+    "closed_sample": 100,
+    "merged": 92,
+    "outside": 60,
+    "since": "2026-08-18T11:47:50Z"
+   },
+   "pushed_at": "2026-12-03T19:35:37Z",
+   "repo": "BuilderIO/builder",
+   "safe": "clear",
+   "seed_sources": [
+    "RunaCapital/awesome-oss-alternatives"
+   ],
+   "stars": 8890,
+   "url": "https://github.com/BuilderIO/builder"
+  },
+  {
+   "ai": {
+    "status": "unreviewed"
+   },
+   "alternative_to": [
+    "Calendly"
+   ],
+   "category": [
+    "Scheduling"
+   ],
+   "description": "Scheduling infrastructure for absolutely everyone.",
+   "good_first": {
+    "capped": false,
+    "label": "good first issue",
+    "open": 0
+   },
+   "inactive": false,
+   "license": "MIT",
+   "measured_on": "2026-12-04",
+   "name": "Cal.com",
+   "outside_prs": {
+    "closed_sample": 100,
+    "merged": 19,
+    "outside": 15,
+    "since": "2026-09-20T07:25:28Z"
+   },
+   "pushed_at": "2026-11-13T19:35:07Z",
+   "repo": "calcom/cal.diy",
+   "safe": "clear",
+   "seed_sources": [
+    "RunaCapital/awesome-oss-alternatives"
+   ],
+   "stars": 50575,
+   "url": "https://github.com/calcom/cal.diy"
+  },
+  {
+   "ai": {
+    "status": "unreviewed"
+   },
+   "alternative_to": [
+    "Firebase"
+   ],
+   "category": [
+    "Backend as a service"
+   ],
+   "description": "Open Source LLM Gateway 🦚",
+   "good_first": {
+    "capped": false,
+    "label": "good first issue",
+    "open": 0
+   },
+   "inactive": false,
+   "license": "MIT",
+   "measured_on": "2026-12-04",
+   "name": "CASE",
+   "outside_prs": {
+    "closed_sample": 100,
+    "merged": 88,
+    "outside": 27,
+    "since": "2026-10-09T08:20:15Z"
+   },
+   "pushed_at": "2026-12-03T14:43:24Z",
+   "repo": "mnfst/llm-gateway",
+   "safe": "danger",
+   "seed_sources": [
+    "RunaCapital/awesome-oss-alternatives"
+   ],
+   "stars": 7674,
+   "url": "https://github.com/mnfst/llm-gateway"
+  },
+  {
+   "ai": {
+    "status": "unreviewed"
+   },
+   "alternative_to": [
+    "Okta",
+    "Auth0"
+   ],
+   "category": [
+    "Auth & SSO"
+   ],
+   "description": "Cerbos is an open-core authorization management platform for authorizing every identity and governing every action across applications, gateways, workloads, and AI agents.",
+   "good_first": {
+    "capped": false,
+    "label": "good first issue",
+    "open": 0
+   },
+   "inactive": false,
+   "license": "Apache-2.0",
+   "measured_on": "2026-12-04",
+   "name": "Cerbos",
+   "outside_prs": {
+    "closed_sample": 100,
+    "merged": 93,
+    "outside": 44,
+    "since": "2026-09-28T05:40:34Z"
+   },
+   "pushed_at": "2026-12-03T12:46:27Z",
+   "repo": "cerbos/cerbos",
+   "safe": "clear",
+   "seed_sources": [
+    "RunaCapital/awesome-oss-alternatives"
+   ],
+   "stars": 4679,
+   "url": "https://github.com/cerbos/cerbos"
+  },
+  {
+   "ai": {
+    "status": "unreviewed"
+   },
+   "alternative_to": [
+    "AWS Lookout",
+    "Anodot",
+    "Sisu Data",
+    "Outlier"
+   ],
+   "category": [
+    "Observability and monitoring"
+   ],
+   "description": "ML powered analytics engine for outlier detection and root cause analysis.",
+   "good_first": {
+    "capped": false,
+    "label": "good first issue",
+    "open": 6
+   },
+   "inactive": true,
+   "license": "MIT",
+   "measured_on": "2026-12-04",
+   "name": "Chaos Genius",
+   "outside_prs": {
+    "closed_sample": 100,
+    "merged": 3,
+    "outside": 1,
+    "since": "2022-10-17T17:39:45Z"
+   },
+   "pushed_at": "2024-09-12T07:46:44Z",
+   "repo": "chaos-genius/chaos_genius",
+   "safe": "clear",
+   "seed_sources": [
+    "RunaCapital/awesome-oss-alternatives"
+   ],
+   "stars": 776,
+   "url": "https://github.com/chaos-genius/chaos_genius"
+  },
+  {
+   "ai": {
+    "status": "unreviewed"
+   },
+   "alternative_to": [
+    "Intercom",
+    "Zendesk"
+   ],
+   "category": [
+    "Customer Engagement"
+   ],
+   "description": "A full featured Live Chat, Support & Marketing platform, alternative to Intercom, Drift, Crisp.",
+   "good_first": {
+    "capped": false,
+    "label": "good first issue",
+    "open": 0
+   },
+   "inactive": false,
+   "license": "NOASSERTION",
+   "measured_on": "2026-12-04",
+   "name": "Chaskiq",
+   "outside_prs": {
+    "closed_sample": 100,
+    "merged": 79,
+    "outside": 1,
+    "since": "2022-10-27T15:10:19Z"
+   },
+   "pushed_at": "2026-06-30T17:20:11Z",
+   "repo": "chaskiq/chaskiq",
+   "safe": "clear",
+   "seed_sources": [
+    "RunaCapital/awesome-oss-alternatives"
+   ],
+   "stars": 3584,
+   "url": "https://github.com/chaskiq/chaskiq"
+  },
+  {
+   "ai": {
+    "status": "unreviewed"
+   },
+   "alternative_to": [
+    "Intercom",
+    "Zendesk"
+   ],
+   "category": [
+    "Customer Engagement"
+   ],
+   "description": "Open-source live-chat, email support, omni-channel desk. An alternative to Intercom, Zendesk, Salesforce Service Cloud etc. 🔥💬",
+   "good_first": {
+    "capped": false,
+    "label": "Good first issue",
+    "open": 8
+   },
+   "inactive": false,
+   "license": "NOASSERTION",
+   "measured_on": "2026-12-04",
+   "name": "Chatwoot",
+   "outside_prs": {
+    "closed_sample": 100,
+    "merged": 93,
+    "outside": 11,
+    "since": "2026-11-18T17:57:43Z"
+   },
+   "pushed_at": "2026-12-03T19:07:22Z",
+   "repo": "chatwoot/chatwoot",
+   "safe": "clear",
+   "seed_sources": [
+    "RunaCapital/awesome-oss-alternatives"
+   ],
+   "stars": 40974,
+   "url": "https://github.com/chatwoot/chatwoot"
   },
   {
    "ai": {
@@ -181,6 +1036,1141 @@
    ],
    "stars": 915,
    "url": "https://github.com/churichard/notabase"
+  },
+  {
+   "ai": {
+    "status": "unreviewed"
+   },
+   "alternative_to": [
+    "AWS Config",
+    "GCP Cloud Asset Inventory",
+    "AWS GuardDuty"
+   ],
+   "category": [
+    "Cybersecurity"
+   ],
+   "description": "Data pipelines for cloud config and security data. Build cloud asset inventory, CSPM, FinOps, and vulnerability management solutions. Extract from AWS, Azure, GCP, and 70+ cloud and SaaS sources.",
+   "good_first": {
+    "capped": false,
+    "label": null,
+    "open": 0
+   },
+   "inactive": false,
+   "license": "MPL-2.0",
+   "measured_on": "2026-12-04",
+   "name": "CloudQuery",
+   "outside_prs": {
+    "closed_sample": 100,
+    "merged": 97,
+    "outside": 6,
+    "since": "2026-11-14T00:29:36Z"
+   },
+   "pushed_at": "2026-12-03T20:15:03Z",
+   "repo": "cloudquery/cloudquery",
+   "safe": "clear",
+   "seed_sources": [
+    "RunaCapital/awesome-oss-alternatives"
+   ],
+   "stars": 6571,
+   "url": "https://github.com/cloudquery/cloudquery"
+  },
+  {
+   "ai": {
+    "status": "unreviewed"
+   },
+   "alternative_to": [
+    "Contentful"
+   ],
+   "category": [
+    "CMS"
+   ],
+   "description": "Official repository for Concrete CMS development",
+   "good_first": {
+    "capped": false,
+    "label": "Good First Issue",
+    "open": 0
+   },
+   "inactive": false,
+   "license": "MIT",
+   "measured_on": "2026-12-04",
+   "name": "Concrete",
+   "outside_prs": {
+    "closed_sample": 100,
+    "merged": 86,
+    "outside": 50,
+    "since": "2026-09-30T15:44:13Z"
+   },
+   "pushed_at": "2026-12-03T23:15:57Z",
+   "repo": "concretecms/concretecms",
+   "safe": "clear",
+   "seed_sources": [
+    "RunaCapital/awesome-oss-alternatives"
+   ],
+   "stars": 854,
+   "url": "https://github.com/concretecms/concretecms"
+  },
+  {
+   "ai": {
+    "status": "unreviewed"
+   },
+   "alternative_to": [
+    "Heroku"
+   ],
+   "category": [
+    "Platform as a service"
+   ],
+   "description": "An open-source, self-hostable PaaS alternative to Vercel, Heroku & Netlify that lets you easily deploy static sites, databases, full-stack applications and 360+ one-click services on your own servers.",
+   "good_first": {
+    "capped": false,
+    "label": null,
+    "open": 0
+   },
+   "inactive": false,
+   "license": "Apache-2.0",
+   "measured_on": "2026-12-04",
+   "name": "Coolify",
+   "outside_prs": {
+    "closed_sample": 100,
+    "merged": 96,
+    "outside": 0,
+    "since": "2026-11-10T10:49:33Z"
+   },
+   "pushed_at": "2026-12-03T21:44:20Z",
+   "repo": "coollabsio/coolify",
+   "safe": "danger",
+   "seed_sources": [
+    "RunaCapital/awesome-oss-alternatives"
+   ],
+   "stars": 67635,
+   "url": "https://github.com/coollabsio/coolify"
+  },
+  {
+   "ai": {
+    "status": "unreviewed"
+   },
+   "alternative_to": [
+    "AWS SageMaker"
+   ],
+   "category": [
+    "ML Ops"
+   ],
+   "description": "Production infrastructure for machine learning at scale",
+   "good_first": {
+    "capped": false,
+    "label": "good first issue",
+    "open": 1
+   },
+   "inactive": true,
+   "license": "Apache-2.0",
+   "measured_on": "2026-12-04",
+   "name": "Cortex",
+   "outside_prs": {
+    "closed_sample": 100,
+    "merged": 95,
+    "outside": 17,
+    "since": "2021-06-23T14:29:25Z"
+   },
+   "pushed_at": "2024-06-12T19:34:23Z",
+   "repo": "cortexlabs/cortex",
+   "safe": "clear",
+   "seed_sources": [
+    "RunaCapital/awesome-oss-alternatives"
+   ],
+   "stars": 8003,
+   "url": "https://github.com/cortexlabs/cortex"
+  },
+  {
+   "ai": {
+    "status": "unreviewed"
+   },
+   "alternative_to": [
+    "Kdb+"
+   ],
+   "category": [
+    "Timeseries database"
+   ],
+   "description": "CrateDB is a distributed and scalable SQL database for storing and analyzing massive amounts of data in near real-time, even with complex queries. It is PostgreSQL-compatible, and based on Lucene.",
+   "good_first": {
+    "capped": false,
+    "label": "good first issue",
+    "open": 3
+   },
+   "inactive": false,
+   "license": "Apache-2.0",
+   "measured_on": "2026-12-04",
+   "name": "CrateDB",
+   "outside_prs": {
+    "closed_sample": 100,
+    "merged": 93,
+    "outside": 40,
+    "since": "2026-11-19T13:05:15Z"
+   },
+   "pushed_at": "2026-12-03T18:22:17Z",
+   "repo": "crate/crate",
+   "safe": "caution",
+   "seed_sources": [
+    "RunaCapital/awesome-oss-alternatives"
+   ],
+   "stars": 4460,
+   "url": "https://github.com/crate/crate"
+  },
+  {
+   "ai": {
+    "status": "unreviewed"
+   },
+   "alternative_to": [
+    "Orbit",
+    "Common Room",
+    "Commsor"
+   ],
+   "category": [
+    "Community Platform"
+   ],
+   "description": "LFX Community Data Platform (CDP)",
+   "good_first": {
+    "capped": false,
+    "label": "good first issue 🥂",
+    "open": 0
+   },
+   "inactive": false,
+   "license": "Apache-2.0",
+   "measured_on": "2026-12-04",
+   "name": "crowd.dev",
+   "outside_prs": {
+    "closed_sample": 100,
+    "merged": 98,
+    "outside": 83,
+    "since": "2026-11-20T15:23:13Z"
+   },
+   "pushed_at": "2026-12-03T22:52:04Z",
+   "repo": "linuxfoundation/crowd.dev",
+   "safe": "danger",
+   "seed_sources": [
+    "RunaCapital/awesome-oss-alternatives"
+   ],
+   "stars": 3379,
+   "url": "https://github.com/linuxfoundation/crowd.dev"
+  },
+  {
+   "ai": {
+    "status": "unreviewed"
+   },
+   "alternative_to": [
+    "GreyNoise"
+   ],
+   "category": [
+    "Cybersecurity"
+   ],
+   "description": "Open-source IDS/IPS, WAF and bot detection for Linux, Windows, Docker and Kubernetes, with a crowdsourced blocklist of malicious IPs.",
+   "good_first": {
+    "capped": false,
+    "label": "good first issue",
+    "open": 4
+   },
+   "inactive": false,
+   "license": "MIT",
+   "measured_on": "2026-12-04",
+   "name": "CrowdSec",
+   "outside_prs": {
+    "closed_sample": 100,
+    "merged": 81,
+    "outside": 31,
+    "since": "2026-09-23T12:08:15Z"
+   },
+   "pushed_at": "2026-12-02T16:34:37Z",
+   "repo": "crowdsecurity/crowdsec",
+   "safe": "clear",
+   "seed_sources": [
+    "RunaCapital/awesome-oss-alternatives"
+   ],
+   "stars": 15908,
+   "url": "https://github.com/crowdsecurity/crowdsec"
+  },
+  {
+   "ai": {
+    "status": "unreviewed"
+   },
+   "alternative_to": [
+    "Looker"
+   ],
+   "category": [
+    "Metrics store"
+   ],
+   "description": "📊 Cube Core is open-source semantic layer for AI, BI and embedded analytics",
+   "good_first": {
+    "capped": false,
+    "label": "good first issue",
+    "open": 7
+   },
+   "inactive": false,
+   "license": "NOASSERTION",
+   "measured_on": "2026-12-04",
+   "name": "Cube.js",
+   "outside_prs": {
+    "closed_sample": 100,
+    "merged": 96,
+    "outside": 5,
+    "since": "2026-11-30T18:25:49Z"
+   },
+   "pushed_at": "2026-12-04T01:14:00Z",
+   "repo": "cube-js/cube",
+   "safe": "caution",
+   "seed_sources": [
+    "RunaCapital/awesome-oss-alternatives"
+   ],
+   "stars": 21341,
+   "url": "https://github.com/cube-js/cube"
+  },
+  {
+   "ai": {
+    "status": "unreviewed"
+   },
+   "alternative_to": [
+    "Fivetran"
+   ],
+   "category": [
+    "ELT / ETL"
+   ],
+   "description": "An orchestration platform for the development, production, and observation of data assets.",
+   "good_first": {
+    "capped": false,
+    "label": null,
+    "open": 0
+   },
+   "inactive": false,
+   "license": "Apache-2.0",
+   "measured_on": "2026-12-04",
+   "name": "Dagster",
+   "outside_prs": {
+    "closed_sample": 100,
+    "merged": 31,
+    "outside": 29,
+    "since": "2026-07-27T18:22:59Z"
+   },
+   "pushed_at": "2026-12-03T20:31:52Z",
+   "repo": "dagster-io/dagster",
+   "safe": "caution",
+   "seed_sources": [
+    "RunaCapital/awesome-oss-alternatives"
+   ],
+   "stars": 16513,
+   "url": "https://github.com/dagster-io/dagster"
+  },
+  {
+   "ai": {
+    "status": "unreviewed"
+   },
+   "alternative_to": [
+    "Snowflake"
+   ],
+   "category": [
+    "Cloud Data Warehouse"
+   ],
+   "description": "Data Agent Ready Warehouse : One for  Analytics, Search, AI, Python Sandbox.  — rebuilt from scratch. Unified architecture on your S3.",
+   "good_first": {
+    "capped": false,
+    "label": "good first issue",
+    "open": 9
+   },
+   "inactive": false,
+   "license": "Apache-2.0",
+   "measured_on": "2026-12-04",
+   "name": "Databend",
+   "outside_prs": {
+    "closed_sample": 100,
+    "merged": 81,
+    "outside": 0,
+    "since": "2026-11-21T17:48:10Z"
+   },
+   "pushed_at": "2026-12-04T00:58:40Z",
+   "repo": "databendlabs/databend",
+   "safe": "clear",
+   "seed_sources": [
+    "RunaCapital/awesome-oss-alternatives"
+   ],
+   "stars": 9514,
+   "url": "https://github.com/databendlabs/databend"
+  },
+  {
+   "ai": {
+    "status": "unreviewed"
+   },
+   "alternative_to": [
+    "Contentful"
+   ],
+   "category": [
+    "CMS"
+   ],
+   "description": "A Git-based CMS for static site generators (formerly Netlify CMS)",
+   "good_first": {
+    "capped": false,
+    "label": "exp: beginner",
+    "open": 5
+   },
+   "inactive": false,
+   "license": "MIT",
+   "measured_on": "2026-12-04",
+   "name": "Decap CMS",
+   "outside_prs": {
+    "closed_sample": 100,
+    "merged": 88,
+    "outside": 50,
+    "since": "2026-07-23T06:39:31Z"
+   },
+   "pushed_at": "2026-12-03T10:50:06Z",
+   "repo": "decaporg/decap-cms",
+   "safe": "clear",
+   "seed_sources": [
+    "RunaCapital/awesome-oss-alternatives"
+   ],
+   "stars": 19513,
+   "url": "https://github.com/decaporg/decap-cms"
+  },
+  {
+   "ai": {
+    "status": "unreviewed"
+   },
+   "alternative_to": [
+    "Palo Alto Prisma"
+   ],
+   "category": [
+    "Cloud-Native Application Protection Platform"
+   ],
+   "description": "Open Source Cloud Native Application Protection Platform (CNAPP)",
+   "good_first": {
+    "capped": false,
+    "label": "good first issue",
+    "open": 1
+   },
+   "inactive": false,
+   "license": "Apache-2.0",
+   "measured_on": "2026-12-04",
+   "name": "Deepfence ThreatMapper",
+   "outside_prs": {
+    "closed_sample": 100,
+    "merged": 98,
+    "outside": 53,
+    "since": "2024-09-03T14:34:32Z"
+   },
+   "pushed_at": "2026-06-01T08:38:26Z",
+   "repo": "deepfence/ThreatMapper",
+   "safe": "clear",
+   "seed_sources": [
+    "RunaCapital/awesome-oss-alternatives"
+   ],
+   "stars": 5339,
+   "url": "https://github.com/deepfence/ThreatMapper"
+  },
+  {
+   "ai": {
+    "status": "unreviewed"
+   },
+   "alternative_to": [
+    "AWS Kendra",
+    "QnA Maker"
+   ],
+   "category": [
+    "Enterprise Search"
+   ],
+   "description": "Open-source AI orchestration framework for building context-engineered, production-ready LLM applications. Design modular pipelines and agent workflows with explicit control over retrieval, routing, m",
+   "good_first": {
+    "capped": false,
+    "label": "good first issue",
+    "open": 0
+   },
+   "inactive": false,
+   "license": "Apache-2.0",
+   "measured_on": "2026-12-04",
+   "name": "deepset",
+   "outside_prs": {
+    "closed_sample": 100,
+    "merged": 69,
+    "outside": 53,
+    "since": "2026-11-25T09:26:08Z"
+   },
+   "pushed_at": "2026-12-03T15:13:48Z",
+   "repo": "deepset-ai/haystack",
+   "safe": "clear",
+   "seed_sources": [
+    "RunaCapital/awesome-oss-alternatives"
+   ],
+   "stars": 27165,
+   "url": "https://github.com/deepset-ai/haystack"
+  },
+  {
+   "ai": {
+    "status": "unreviewed"
+   },
+   "alternative_to": [
+    "Roam Research"
+   ],
+   "category": [
+    "Notetaking"
+   ],
+   "description": "The personal knowledge management (PKM) tool that grows as you do!",
+   "good_first": {
+    "capped": false,
+    "label": "good first issue",
+    "open": 8
+   },
+   "inactive": true,
+   "license": "Apache-2.0",
+   "measured_on": "2026-12-04",
+   "name": "Dendron",
+   "outside_prs": {
+    "closed_sample": 100,
+    "merged": 87,
+    "outside": 57,
+    "since": "2022-11-04T05:09:47Z"
+   },
+   "pushed_at": "2025-11-13T05:31:19Z",
+   "repo": "dendronhq/dendron",
+   "safe": "clear",
+   "seed_sources": [
+    "RunaCapital/awesome-oss-alternatives"
+   ],
+   "stars": 7472,
+   "url": "https://github.com/dendronhq/dendron"
+  },
+  {
+   "ai": {
+    "status": "unreviewed"
+   },
+   "alternative_to": [
+    "Contentful"
+   ],
+   "category": [
+    "CMS"
+   ],
+   "description": "The flexible backend for all your projects 🐰 Turn your DB into a headless CMS, admin panels, or apps with a custom UI, instant APIs, auth & more.",
+   "good_first": {
+    "capped": false,
+    "label": "Good First Issue",
+    "open": 1
+   },
+   "inactive": false,
+   "license": "NOASSERTION",
+   "measured_on": "2026-12-04",
+   "name": "Directus",
+   "outside_prs": {
+    "closed_sample": 100,
+    "merged": 71,
+    "outside": 27,
+    "since": "2026-10-27T14:04:31Z"
+   },
+   "pushed_at": "2026-12-04T00:04:27Z",
+   "repo": "directus/directus",
+   "safe": "danger",
+   "seed_sources": [
+    "RunaCapital/awesome-oss-alternatives"
+   ],
+   "stars": 38832,
+   "url": "https://github.com/directus/directus"
+  },
+  {
+   "ai": {
+    "status": "unreviewed"
+   },
+   "alternative_to": [
+    "Tribe",
+    "Circle"
+   ],
+   "category": [
+    "Forum Software"
+   ],
+   "description": "A platform for community discussion. Free, open, simple.",
+   "good_first": {
+    "capped": false,
+    "label": null,
+    "open": 0
+   },
+   "inactive": false,
+   "license": "GPL-2.0",
+   "measured_on": "2026-12-04",
+   "name": "Discourse",
+   "outside_prs": {
+    "closed_sample": 100,
+    "merged": 86,
+    "outside": 56,
+    "since": "2026-12-01T20:29:55Z"
+   },
+   "pushed_at": "2026-12-04T00:40:57Z",
+   "repo": "discourse/discourse",
+   "safe": "danger",
+   "seed_sources": [
+    "RunaCapital/awesome-oss-alternatives"
+   ],
+   "stars": 48158,
+   "url": "https://github.com/discourse/discourse"
+  },
+  {
+   "ai": {
+    "status": "unreviewed"
+   },
+   "alternative_to": [
+    "DocuSign"
+   ],
+   "category": [
+    "Digital Signature"
+   ],
+   "description": "The Open Source DocuSign Alternative.",
+   "good_first": {
+    "capped": false,
+    "label": "good first issue",
+    "open": 0
+   },
+   "inactive": false,
+   "license": "AGPL-3.0",
+   "measured_on": "2026-12-04",
+   "name": "Documenso",
+   "outside_prs": {
+    "closed_sample": 100,
+    "merged": 78,
+    "outside": 19,
+    "since": "2026-09-10T11:01:18Z"
+   },
+   "pushed_at": "2026-12-03T12:53:01Z",
+   "repo": "documenso/documenso",
+   "safe": "danger",
+   "seed_sources": [
+    "RunaCapital/awesome-oss-alternatives"
+   ],
+   "stars": 15995,
+   "url": "https://github.com/documenso/documenso"
+  },
+  {
+   "ai": {
+    "status": "unreviewed"
+   },
+   "alternative_to": [
+    "DocuSign"
+   ],
+   "category": [
+    "Digital Signature"
+   ],
+   "description": "Open source DocuSign alternative. Create, fill, and sign digital documents ✍️",
+   "good_first": {
+    "capped": false,
+    "label": "good first issue",
+    "open": 0
+   },
+   "inactive": false,
+   "license": "AGPL-3.0",
+   "measured_on": "2026-12-04",
+   "name": "DocuSeal",
+   "outside_prs": {
+    "closed_sample": 82,
+    "merged": 3,
+    "outside": 3,
+    "since": "2023-09-13T22:25:47Z"
+   },
+   "pushed_at": "2026-11-30T13:07:30Z",
+   "repo": "docusealco/docuseal",
+   "safe": "clear",
+   "seed_sources": [
+    "RunaCapital/awesome-oss-alternatives"
+   ],
+   "stars": 19221,
+   "url": "https://github.com/docusealco/docuseal"
+  },
+  {
+   "ai": {
+    "status": "unreviewed"
+   },
+   "alternative_to": [
+    "Heroku"
+   ],
+   "category": [
+    "Platform as a service"
+   ],
+   "description": "A docker-powered PaaS that helps you build and manage the lifecycle of applications",
+   "good_first": {
+    "capped": false,
+    "label": null,
+    "open": 0
+   },
+   "inactive": false,
+   "license": "MIT",
+   "measured_on": "2026-12-04",
+   "name": "Dokku",
+   "outside_prs": {
+    "closed_sample": 100,
+    "merged": 92,
+    "outside": 14,
+    "since": "2026-11-10T20:47:21Z"
+   },
+   "pushed_at": "2026-12-04T00:52:06Z",
+   "repo": "dokku/dokku",
+   "safe": "danger",
+   "seed_sources": [
+    "RunaCapital/awesome-oss-alternatives"
+   ],
+   "stars": 32251,
+   "url": "https://github.com/dokku/dokku"
+  },
+  {
+   "ai": {
+    "status": "unreviewed"
+   },
+   "alternative_to": [
+    "Oracle Fusion ERP Cloud",
+    "Odoo",
+    "Microsoft Dynamics"
+   ],
+   "category": [
+    "ERP"
+   ],
+   "description": "Dolibarr ERP CRM is a modern software package to manage your company or foundation's activity (contacts, suppliers, invoices, orders, stocks, agenda, accounting, ...). it's an open source Web applicat",
+   "good_first": {
+    "capped": false,
+    "label": null,
+    "open": 0
+   },
+   "inactive": false,
+   "license": "GPL-3.0",
+   "measured_on": "2026-12-04",
+   "name": "DoliCloud",
+   "outside_prs": {
+    "closed_sample": 100,
+    "merged": 76,
+    "outside": 57,
+    "since": "2026-11-30T12:50:02Z"
+   },
+   "pushed_at": "2026-12-04T01:12:02Z",
+   "repo": "Dolibarr/dolibarr",
+   "safe": "danger",
+   "seed_sources": [
+    "RunaCapital/awesome-oss-alternatives"
+   ],
+   "stars": 7923,
+   "url": "https://github.com/Dolibarr/dolibarr"
+  },
+  {
+   "ai": {
+    "status": "unreviewed"
+   },
+   "alternative_to": [
+    "Heroku"
+   ],
+   "category": [
+    "Platform as a service"
+   ],
+   "description": "dyrector.io is a self-hosted continuous delivery & deployment platform with version management.",
+   "good_first": {
+    "capped": false,
+    "label": "issue:good first issue",
+    "open": 3
+   },
+   "inactive": false,
+   "license": "Apache-2.0",
+   "measured_on": "2026-12-04",
+   "name": "dyrector.io",
+   "outside_prs": {
+    "closed_sample": 100,
+    "merged": 97,
+    "outside": 61,
+    "since": "2025-01-31T08:51:23Z"
+   },
+   "pushed_at": "2026-10-13T13:00:36Z",
+   "repo": "dyrector-io/dyrectorio",
+   "safe": "clear",
+   "seed_sources": [
+    "RunaCapital/awesome-oss-alternatives"
+   ],
+   "stars": 1844,
+   "url": "https://github.com/dyrector-io/dyrectorio"
+  },
+  {
+   "ai": {
+    "status": "unreviewed"
+   },
+   "alternative_to": [
+    "Firebase"
+   ],
+   "category": [
+    "Backend as a service"
+   ],
+   "description": "Encore lets AI agents ship to production safely, at scale, in your own cloud.",
+   "good_first": {
+    "capped": false,
+    "label": "good first issue",
+    "open": 2
+   },
+   "inactive": false,
+   "license": "MPL-2.0",
+   "measured_on": "2026-12-04",
+   "name": "Encore",
+   "outside_prs": {
+    "closed_sample": 100,
+    "merged": 83,
+    "outside": 36,
+    "since": "2026-07-24T15:13:40Z"
+   },
+   "pushed_at": "2026-12-02T09:46:44Z",
+   "repo": "encoredev/encore",
+   "safe": "clear",
+   "seed_sources": [
+    "RunaCapital/awesome-oss-alternatives"
+   ],
+   "stars": 12774,
+   "url": "https://github.com/encoredev/encore"
+  },
+  {
+   "ai": {
+    "status": "unreviewed"
+   },
+   "alternative_to": [
+    "Looker"
+   ],
+   "category": [
+    "Metrics store"
+   ],
+   "description": "Business intelligence as code: build fast, interactive data visualizations in SQL and markdown",
+   "good_first": {
+    "capped": false,
+    "label": "good first issue",
+    "open": 0
+   },
+   "inactive": false,
+   "license": "MIT",
+   "measured_on": "2026-12-04",
+   "name": "Evidence",
+   "outside_prs": {
+    "closed_sample": 100,
+    "merged": 34,
+    "outside": 7,
+    "since": "2025-10-23T17:48:08Z"
+   },
+   "pushed_at": "2026-12-03T20:29:09Z",
+   "repo": "evidence-dev/evidence",
+   "safe": "clear",
+   "seed_sources": [
+    "RunaCapital/awesome-oss-alternatives"
+   ],
+   "stars": 7166,
+   "url": "https://github.com/evidence-dev/evidence"
+  },
+  {
+   "ai": {
+    "status": "unreviewed"
+   },
+   "alternative_to": [
+    "Postman"
+   ],
+   "category": [
+    "API Platform"
+   ],
+   "description": "Developer-first OpenSource API DevTool, Postman/Insomnia alternative.",
+   "good_first": {
+    "capped": false,
+    "label": "good first issue",
+    "open": 14
+   },
+   "inactive": false,
+   "license": "AGPL-3.0",
+   "measured_on": "2026-12-04",
+   "name": "Firecamp",
+   "outside_prs": {
+    "closed_sample": 100,
+    "merged": 32,
+    "outside": 29,
+    "since": "2023-08-18T07:45:20Z"
+   },
+   "pushed_at": "2026-03-04T06:06:17Z",
+   "repo": "firecamp-dev/firecamp",
+   "safe": "clear",
+   "seed_sources": [
+    "RunaCapital/awesome-oss-alternatives"
+   ],
+   "stars": 2622,
+   "url": "https://github.com/firecamp-dev/firecamp"
+  },
+  {
+   "ai": {
+    "status": "unreviewed"
+   },
+   "alternative_to": [
+    "OpenVPN Access Server"
+   ],
+   "category": [
+    "Cybersecurity"
+   ],
+   "description": "Blazing-fast remote access",
+   "good_first": {
+    "capped": false,
+    "label": "good first issue",
+    "open": 0
+   },
+   "inactive": false,
+   "license": "Apache-2.0",
+   "measured_on": "2026-12-04",
+   "name": "Firezone",
+   "outside_prs": {
+    "closed_sample": 100,
+    "merged": 93,
+    "outside": 0,
+    "since": "2026-11-29T16:22:47Z"
+   },
+   "pushed_at": "2026-12-04T00:41:34Z",
+   "repo": "firezone/firezone",
+   "safe": "caution",
+   "seed_sources": [
+    "RunaCapital/awesome-oss-alternatives"
+   ],
+   "stars": 9214,
+   "url": "https://github.com/firezone/firezone"
+  },
+  {
+   "ai": {
+    "status": "unreviewed"
+   },
+   "alternative_to": [
+    "LaunchDarkly"
+   ],
+   "category": [
+    "Feature flag and toggle management"
+   ],
+   "description": "Flagsmith is an open-source feature flag platform with remote config and experimentation. Choose from self-hosted or cloud deployment options.",
+   "good_first": {
+    "capped": false,
+    "label": "good first issue",
+    "open": 13
+   },
+   "inactive": false,
+   "license": "BSD-3-Clause",
+   "measured_on": "2026-12-04",
+   "name": "FlagSmith",
+   "outside_prs": {
+    "closed_sample": 100,
+    "merged": 82,
+    "outside": 46,
+    "since": "2026-11-20T20:21:39Z"
+   },
+   "pushed_at": "2026-12-03T22:20:48Z",
+   "repo": "Flagsmith/flagsmith",
+   "safe": "clear",
+   "seed_sources": [
+    "RunaCapital/awesome-oss-alternatives"
+   ],
+   "stars": 10613,
+   "url": "https://github.com/Flagsmith/flagsmith"
+  },
+  {
+   "ai": {
+    "status": "unreviewed"
+   },
+   "alternative_to": [
+    "Twilio"
+   ],
+   "category": [
+    "Communication"
+   ],
+   "description": "The AI that answers the phone.",
+   "good_first": {
+    "capped": false,
+    "label": "good first issue",
+    "open": 0
+   },
+   "inactive": false,
+   "license": "MIT",
+   "measured_on": "2026-12-04",
+   "name": "Fonoster",
+   "outside_prs": {
+    "closed_sample": 100,
+    "merged": 97,
+    "outside": 0,
+    "since": "2026-10-31T01:55:12Z"
+   },
+   "pushed_at": "2026-12-02T22:34:26Z",
+   "repo": "fonoster/fonoster",
+   "safe": "danger",
+   "seed_sources": [
+    "RunaCapital/awesome-oss-alternatives"
+   ],
+   "stars": 8184,
+   "url": "https://github.com/fonoster/fonoster"
+  },
+  {
+   "ai": {
+    "status": "unreviewed"
+   },
+   "alternative_to": [
+    "Typeform",
+    "Google Forms",
+    "React Hook Form"
+   ],
+   "category": [
+    "Form Building"
+   ],
+   "description": "The Open Source Qualtrics Alternative",
+   "good_first": {
+    "capped": false,
+    "label": "good first issue",
+    "open": 0
+   },
+   "inactive": false,
+   "license": "NOASSERTION",
+   "measured_on": "2026-12-04",
+   "name": "Formbricks",
+   "outside_prs": {
+    "closed_sample": 100,
+    "merged": 87,
+    "outside": 32,
+    "since": "2026-11-24T09:20:46Z"
+   },
+   "pushed_at": "2026-12-04T01:15:51Z",
+   "repo": "formbricks/formbricks",
+   "safe": "clear",
+   "seed_sources": [
+    "RunaCapital/awesome-oss-alternatives"
+   ],
+   "stars": 13335,
+   "url": "https://github.com/formbricks/formbricks"
+  },
+  {
+   "ai": {
+    "status": "unreviewed"
+   },
+   "alternative_to": [
+    "Vueform",
+    "Typeform"
+   ],
+   "category": [
+    "Form Building"
+   ],
+   "description": "A Form and Data Management Platform for Progressive Web Applications.",
+   "good_first": {
+    "capped": false,
+    "label": null,
+    "open": 0
+   },
+   "inactive": false,
+   "license": "OSL-3.0",
+   "measured_on": "2026-12-04",
+   "name": "Formio",
+   "outside_prs": {
+    "closed_sample": 100,
+    "merged": 59,
+    "outside": 56,
+    "since": "2025-06-06T17:57:56Z"
+   },
+   "pushed_at": "2026-11-18T18:59:37Z",
+   "repo": "formio/formio",
+   "safe": "clear",
+   "seed_sources": [
+    "RunaCapital/awesome-oss-alternatives"
+   ],
+   "stars": 2326,
+   "url": "https://github.com/formio/formio"
+  },
+  {
+   "ai": {
+    "status": "unreviewed"
+   },
+   "alternative_to": [
+    "Vueform",
+    "Typeform"
+   ],
+   "category": [
+    "Form Building"
+   ],
+   "description": "The form framework for coding agents",
+   "good_first": {
+    "capped": false,
+    "label": null,
+    "open": 0
+   },
+   "inactive": false,
+   "license": "MIT",
+   "measured_on": "2026-12-04",
+   "name": "FormKit",
+   "outside_prs": {
+    "closed_sample": 100,
+    "merged": 95,
+    "outside": 10,
+    "since": "2025-12-16T18:36:44Z"
+   },
+   "pushed_at": "2026-11-24T05:31:47Z",
+   "repo": "formkit/formkit",
+   "safe": "danger",
+   "seed_sources": [
+    "RunaCapital/awesome-oss-alternatives"
+   ],
+   "stars": 4786,
+   "url": "https://github.com/formkit/formkit"
+  },
+  {
+   "ai": {
+    "status": "unreviewed"
+   },
+   "alternative_to": [
+    "SAP Business One",
+    "Odoo"
+   ],
+   "category": [
+    "ERP"
+   ],
+   "description": "Free and Open Source Enterprise Resource Planning (ERP)",
+   "good_first": {
+    "capped": false,
+    "label": "good first issue",
+    "open": 3
+   },
+   "inactive": false,
+   "license": "GPL-3.0",
+   "measured_on": "2026-12-04",
+   "name": "ERPNext",
+   "outside_prs": {
+    "closed_sample": 100,
+    "merged": 28,
+    "outside": 7,
+    "since": "2026-12-03T06:06:49Z"
+   },
+   "pushed_at": "2026-12-03T22:05:58Z",
+   "repo": "frappe/erpnext",
+   "safe": "clear",
+   "seed_sources": [
+    "RunaCapital/awesome-oss-alternatives"
+   ],
+   "stars": 41846,
+   "url": "https://github.com/frappe/erpnext"
+  },
+  {
+   "ai": {
+    "status": "unreviewed"
+   },
+   "alternative_to": [
+    "Segment",
+    "Google Analytics",
+    "Amplitude"
+   ],
+   "category": [
+    "Product Analytics"
+   ],
+   "description": "Trench — Open-Source Analytics Infrastructure. A single production-ready Docker image built on ClickHouse, Kafka, and Node.js for tracking events. Easily build product analytics dashboards, LLM RAGs, ",
+   "good_first": {
+    "capped": false,
+    "label": "good first issue",
+    "open": 0
+   },
+   "inactive": false,
+   "license": "MIT",
+   "measured_on": "2026-12-04",
+   "name": "Trench",
+   "outside_prs": {
+    "closed_sample": 36,
+    "merged": 33,
+    "outside": 33,
+    "since": "2024-10-24T06:42:40Z"
+   },
+   "pushed_at": "2026-04-06T23:11:33Z",
+   "repo": "FrigadeHQ/trench",
+   "safe": "clear",
+   "seed_sources": [
+    "RunaCapital/awesome-oss-alternatives"
+   ],
+   "stars": 1679,
+   "url": "https://github.com/FrigadeHQ/trench"
   },
   {
    "ai": {

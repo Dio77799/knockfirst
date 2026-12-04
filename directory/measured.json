@@ -37,6 +37,211 @@
   "stars": 25849,
   "url": "https://github.com/activepieces/activepieces"
  },
+ "airbytehq/airbyte": {
+  "archived": false,
+  "description": "Open-source data movement for ELT pipelines and AI agents — from APIs, databases & files to warehouses, lakes, and AI applications. Both self-hosted and Cloud.",
+  "good_first": {
+   "capped": false,
+   "label": null,
+   "open": 0
+  },
+  "license": "NOASSERTION",
+  "measured_on": "2026-12-04",
+  "outside_prs": {
+   "closed_sample": 100,
+   "merged": 92,
+   "outside": 60,
+   "since": "2026-11-17T07:41:37Z"
+  },
+  "policy_files": {
+   ".github/pull_request_template.md": "14bbbdf7b43dcbb9f9e724b414b48d2e5207cef7",
+   "CODE_OF_CONDUCT.md": "f8a0700270e3a61155574c3fef476a9328469bef",
+   "CONTRIBUTING.md": "39fecef295d74da2bbeb4ff5f734b3f16f93a19e",
+   "README.md": "3c246a7744820fb2d420d310688ca69475b7ec87"
+  },
+  "pushed_at": "2026-12-04T00:11:17Z",
+  "ref": "master",
+  "repo": "airbytehq/airbyte",
+  "safe": {
+   "findings": 9,
+   "partial": true,
+   "verdict": "danger"
+  },
+  "seed": "airbytehq/airbyte",
+  "stars": 22478,
+  "url": "https://github.com/airbytehq/airbyte"
+ },
+ "amplication/amplication": {
+  "archived": false,
+  "description": "Amplication brings order to the chaos of large-scale software development by creating Golden Paths for developers - streamlined workflows that drive consistency, enable high-quality code practices, simplify onboarding, and accelerate standardized delivery across teams.",
+  "good_first": {
+   "capped": false,
+   "label": "good first issue",
+   "open": 20
+  },
+  "license": "NOASSERTION",
+  "measured_on": "2026-12-04",
+  "outside_prs": {
+   "closed_sample": 100,
+   "merged": 21,
+   "outside": 7,
+   "since": "2025-03-26T08:45:30Z"
+  },
+  "policy_files": {
+   ".github/PULL_REQUEST_TEMPLATE.md": "3636e0bfa71f66f40939b88a214420a28af42468",
+   "CODE_OF_CONDUCT.md": "590760d3028a0aeb0c9ec57ca2b465df5b393065",
+   "CONTRIBUTING.md": "233f705ff6fec5ec2a41470ec432a80a159c267d",
+   "README.md": "f5daa5cea69c9c024fd461361a72c7527faaba8b"
+  },
+  "pushed_at": "2026-06-30T13:46:55Z",
+  "ref": "master",
+  "repo": "amplication/amplication",
+  "safe": {
+   "findings": 2,
+   "partial": false,
+   "verdict": "clear"
+  },
+  "seed": "amplication/amplication",
+  "stars": 16002,
+  "url": "https://github.com/amplication/amplication"
+ },
+ "apache/apisix": {
+  "archived": false,
+  "description": "The Cloud-Native API Gateway and AI Gateway",
+  "good_first": {
+   "capped": false,
+   "label": "good first issue",
+   "open": 10
+  },
+  "license": "Apache-2.0",
+  "measured_on": "2026-12-04",
+  "outside_prs": {
+   "closed_sample": 100,
+   "merged": 90,
+   "outside": 44,
+   "since": "2026-10-27T12:22:14Z"
+  },
+  "policy_files": {
+   ".github/PULL_REQUEST_TEMPLATE.md": "5860ce40ca8ab6f4ec845962d500a9ef15802e23",
+   "AGENTS.md": "8311387254d2bf49afffd61f14aa3f356b3a2e92",
+   "CODE_OF_CONDUCT.md": "fe93188bc703f2feece40052bf8753419fb03c62",
+   "CONTRIBUTING.md": "f495f8a93d117742fc23229d598bb54e07062f5e",
+   "README.md": "278ebc905b87ce326fa099f575d28106f02912b1"
+  },
+  "pushed_at": "2026-12-03T13:17:13Z",
+  "ref": "master",
+  "repo": "apache/apisix",
+  "safe": {
+   "findings": 2,
+   "partial": false,
+   "verdict": "clear"
+  },
+  "seed": "apache/apisix",
+  "stars": 17398,
+  "url": "https://github.com/apache/apisix"
+ },
+ "apache/superset": {
+  "archived": false,
+  "description": "Apache Superset is a Data Visualization and Data Exploration Platform",
+  "good_first": {
+   "capped": false,
+   "label": null,
+   "open": 0
+  },
+  "license": "Apache-2.0",
+  "measured_on": "2026-12-04",
+  "outside_prs": {
+   "closed_sample": 100,
+   "merged": 87,
+   "outside": 42,
+   "since": "2026-11-26T09:26:53Z"
+  },
+  "policy_files": {
+   ".github/PULL_REQUEST_TEMPLATE.md": "02de720f752757ebbf5991b9feaff9a630725859",
+   "AGENTS.md": "d8e7e4a6510b9d675e9f4fc5ee4cfea4d5880405",
+   "CLAUDE.md": "47dc3e3d863cfb5727b87d785d09abf9743c0a72",
+   "CODE_OF_CONDUCT.md": "92849e9b2954a4259e3fec3bec67b4b24b20e7a2",
+   "CONTRIBUTING.md": "d715949be7177f3922faa22abb5197f1efe70624",
+   "README.md": "bf39ea8269505e7c64a9cb831ff64fb1638cade9",
+   "docs/README.md": "677ad3e2b527a32902f02ff9e3e0b70147205daa"
+  },
+  "pushed_at": "2026-12-04T01:12:27Z",
+  "ref": "master",
+  "repo": "apache/superset",
+  "safe": {
+   "findings": 9,
+   "partial": false,
+   "verdict": "danger"
+  },
+  "seed": "apache/superset",
+  "stars": 75789,
+  "url": "https://github.com/apache/superset"
+ },
+ "apioo/fusio": {
+  "archived": false,
+  "description": "Self-Hosted API Management for Builders",
+  "good_first": {
+   "capped": false,
+   "label": null,
+   "open": 0
+  },
+  "license": "Apache-2.0",
+  "measured_on": "2026-12-04",
+  "outside_prs": {
+   "closed_sample": 15,
+   "merged": 3,
+   "outside": 3,
+   "since": "2021-04-07T16:50:30Z"
+  },
+  "policy_files": {
+   "CONTRIBUTING.md": "9a6af2a66e9d0fe0cbacc0db572a4d2e6b3e8296",
+   "README.md": "d0e7d9783e4f76722c8e7c1c41709a576e0889f2"
+  },
+  "pushed_at": "2026-11-29T21:46:55Z",
+  "ref": "master",
+  "repo": "apioo/fusio",
+  "safe": {
+   "findings": 0,
+   "partial": false,
+   "verdict": "clear"
+  },
+  "seed": "apioo/fusio",
+  "stars": 2134,
+  "url": "https://github.com/apioo/fusio"
+ },
+ "appbaseio/reactivesearch": {
+  "archived": false,
+  "description": "Search UI components for React and Vue",
+  "good_first": {
+   "capped": false,
+   "label": "good first issue :wave:",
+   "open": 7
+  },
+  "license": "Apache-2.0",
+  "measured_on": "2026-12-04",
+  "outside_prs": {
+   "closed_sample": 100,
+   "merged": 73,
+   "outside": 16,
+   "since": "2023-06-22T15:10:14Z"
+  },
+  "policy_files": {
+   ".github/CONTRIBUTING.md": "3de2a2b968007ea86991e156344e41959cceb58e",
+   ".github/PULL_REQUEST_TEMPLATE.md": "4053557f2def943db23d634967af59b8b7f093b3",
+   "README.md": "f7e10160e722d5c9223e32d2772527e2da62dd35"
+  },
+  "pushed_at": "2026-12-03T03:55:47Z",
+  "ref": "next",
+  "repo": "appbaseio/reactivesearch",
+  "safe": {
+   "findings": 0,
+   "partial": false,
+   "verdict": "clear"
+  },
+  "seed": "appbaseio/reactivesearch",
+  "stars": 4923,
+  "url": "https://github.com/appbaseio/reactivesearch"
+ },
  "appflowy-io/appflowy": {
   "archived": false,
   "description": "Bring projects, wikis, and teams together with AI. AppFlowy is the AI collaborative workspace where you achieve more without losing control of your data. The leading open source Notion alternative.",
@@ -70,6 +275,241 @@
   "seed": "AppFlowy-IO/appflowy",
   "stars": 79894,
   "url": "https://github.com/AppFlowy-IO/AppFlowy"
+ },
+ "appsmithorg/appsmith": {
+  "archived": false,
+  "description": "Platform to build admin panels, internal tools, and dashboards. Integrates with 25+ databases and any API.",
+  "good_first": {
+   "capped": false,
+   "label": null,
+   "open": 0
+  },
+  "license": "Apache-2.0",
+  "measured_on": "2026-12-04",
+  "outside_prs": {
+   "closed_sample": 100,
+   "merged": 81,
+   "outside": 54,
+   "since": "2026-11-13T06:10:34Z"
+  },
+  "policy_files": {
+   ".github/pull_request_template.md": "a9b7a049c7e81d9fcd92928ca5849a9bcee9a7c9",
+   "CODE_OF_CONDUCT.md": "7193f3b5d3a552e490ba8aa8a90ac94cdc812784",
+   "CONTRIBUTING.md": "8252ed59e735f4b01baf31036f3262050821d3f1",
+   "README.md": "f41c75cb84fe8c96d806c370eed4d6589f29079d"
+  },
+  "pushed_at": "2026-12-03T23:25:05Z",
+  "ref": "release",
+  "repo": "appsmithorg/appsmith",
+  "safe": {
+   "findings": 0,
+   "partial": true,
+   "verdict": "clear"
+  },
+  "seed": "appsmithorg/appsmith",
+  "stars": 41342,
+  "url": "https://github.com/appsmithorg/appsmith"
+ },
+ "appwrite/appwrite": {
+  "archived": false,
+  "description": "The open-source cloud for agents & devs. Including Auth, Databases, Storage, Functions, Messaging, Hosting, Realtime, WAF and more",
+  "good_first": {
+   "capped": false,
+   "label": "good first issue",
+   "open": 0
+  },
+  "license": "BSD-3-Clause",
+  "measured_on": "2026-12-04",
+  "outside_prs": {
+   "closed_sample": 100,
+   "merged": 96,
+   "outside": 9,
+   "since": "2026-12-02T09:52:01Z"
+  },
+  "policy_files": {
+   ".github/PULL_REQUEST_TEMPLATE.md": "ab59c97ff7af7e4295163577ea1c27fd0c294d5a",
+   "AGENTS.md": "9cd5f246e721167e8afa3a65d356d04552ef36d1",
+   "CLAUDE.md": "43c994c2d3617f947bcb5adf1933e21dabe46bb5",
+   "CONTRIBUTING.md": "f222ca4fa082fc851001de9d0e60cc09af34079c",
+   "README.md": "39a96d254f1d23e622630e5004d54a9de331ef7d"
+  },
+  "pushed_at": "2026-12-04T01:10:21Z",
+  "ref": "main",
+  "repo": "appwrite/appwrite",
+  "safe": {
+   "findings": 1,
+   "partial": false,
+   "verdict": "clear"
+  },
+  "seed": "appwrite/appwrite",
+  "stars": 58817,
+  "url": "https://github.com/appwrite/appwrite"
+ },
+ "appy-one/acebase": {
+  "archived": false,
+  "description": "A fast, low memory, transactional, index & query enabled NoSQL database engine and server for node.js and browser with realtime data change notifications",
+  "good_first": {
+   "capped": false,
+   "label": "good first issue",
+   "open": 0
+  },
+  "license": "MIT",
+  "measured_on": "2026-12-04",
+  "outside_prs": {
+   "closed_sample": 94,
+   "merged": 81,
+   "outside": 8,
+   "since": "2021-04-19T15:34:53Z"
+  },
+  "policy_files": {
+   "README.md": "4333e7fee1edfdf3e2098f966605abf4ef610644",
+   "docs/README.md": "e0d238ff006782d450221019eeba06e8d17e1be2"
+  },
+  "pushed_at": "2026-12-03T11:51:48Z",
+  "ref": "master",
+  "repo": "appy-one/acebase",
+  "safe": {
+   "findings": 0,
+   "partial": false,
+   "verdict": "clear"
+  },
+  "seed": "appy-one/acebase",
+  "stars": 524,
+  "url": "https://github.com/appy-one/acebase"
+ },
+ "arangodb/arangodb": {
+  "archived": false,
+  "description": "🥑 ArangoDB is a native multi-model database with flexible data models for documents, graphs, and key-values. Build high performance applications using a convenient SQL-like query language or JavaScript extensions.",
+  "good_first": {
+   "capped": false,
+   "label": "3 Starter",
+   "open": 8
+  },
+  "license": "NOASSERTION",
+  "measured_on": "2026-12-04",
+  "outside_prs": {
+   "closed_sample": 100,
+   "merged": 82,
+   "outside": 73,
+   "since": "2026-11-16T08:33:38Z"
+  },
+  "policy_files": {
+   ".github/PULL_REQUEST_TEMPLATE.md": "67b0fc3d4311a82b313e7f93e1ca17e8a5923164",
+   "CONTRIBUTING.md": "daf2b42ce2dace4edc253db29bac858b570642ea",
+   "README": "94578d84625f73a7c003bd69abe1248f15ce9ac3",
+   "README.md": "bb885a6b9fdee90bdda9dbbb56026ac049c83627"
+  },
+  "pushed_at": "2026-12-03T22:16:36Z",
+  "ref": "devel",
+  "repo": "arangodb/arangodb",
+  "safe": {
+   "findings": 1,
+   "partial": false,
+   "verdict": "clear"
+  },
+  "seed": "arangodb/arangodb",
+  "stars": 14310,
+  "url": "https://github.com/arangodb/arangodb"
+ },
+ "arp242/goatcounter": {
+  "archived": false,
+  "description": "Easy web analytics. No tracking of personal data.",
+  "good_first": {
+   "capped": false,
+   "label": null,
+   "open": 0
+  },
+  "license": "NOASSERTION",
+  "measured_on": "2026-12-04",
+  "outside_prs": {
+   "closed_sample": 100,
+   "merged": 74,
+   "outside": 40,
+   "since": "2021-03-05T04:55:40Z"
+  },
+  "policy_files": {
+   "CONTRIBUTING.md": "3ed0432397482cb8781b389fb600d5083e2bc2f1",
+   "README.md": "64a5809e1dca2193420847ff7181cb5c9d039738"
+  },
+  "pushed_at": "2026-09-27T23:28:58Z",
+  "ref": "main",
+  "repo": "arp242/goatcounter",
+  "safe": {
+   "findings": 1,
+   "partial": false,
+   "verdict": "caution"
+  },
+  "seed": "arp242/goatcounter",
+  "stars": 6215,
+  "url": "https://github.com/arp242/goatcounter"
+ },
+ "athensresearch/athens": {
+  "archived": false,
+  "description": "Athens is no longer maintainted. Athens was an open-source, collaborative knowledge graph, backed by YC W21",
+  "good_first": {
+   "capped": false,
+   "label": "good first issue",
+   "open": 0
+  },
+  "license": "NOASSERTION",
+  "measured_on": "2026-12-04",
+  "outside_prs": {
+   "closed_sample": 100,
+   "merged": 93,
+   "outside": 2,
+   "since": "2022-08-24T15:39:35Z"
+  },
+  "policy_files": {
+   "CODE_OF_CONDUCT.md": "46cbea0a8380b629639e46f4bd3c267777cbb445",
+   "README.md": "e6f1178479c7ed02a45dfc3dbec3d56facdf6223"
+  },
+  "pushed_at": "2023-02-03T12:32:15Z",
+  "ref": "main",
+  "repo": "athensresearch/athens",
+  "safe": {
+   "findings": 0,
+   "partial": false,
+   "verdict": "clear"
+  },
+  "seed": "athensresearch/athens",
+  "stars": 6298,
+  "url": "https://github.com/athensresearch/athens"
+ },
+ "bagisto/bagisto": {
+  "archived": false,
+  "description": "Open Source eCommerce & Multi-Vendor Marketplace Platform Built with Laravel for Enterprise-Scale Commerce, Supporting 10M+ SKUs",
+  "good_first": {
+   "capped": false,
+   "label": null,
+   "open": 0
+  },
+  "license": "MIT",
+  "measured_on": "2026-12-04",
+  "outside_prs": {
+   "closed_sample": 100,
+   "merged": 73,
+   "outside": 29,
+   "since": "2026-08-12T05:20:30Z"
+  },
+  "policy_files": {
+   ".github/PULL_REQUEST_TEMPLATE.md": "0d3183c9345138daa61f7b6c69455207d36fc9c2",
+   "AGENTS.md": "cf70ff9cca32c8f3e7edcda8bb03045c54ba3a61",
+   "CLAUDE.md": "f309573b4d2d686118dfccf5347fd8222fe39daf",
+   "CODE_OF_CONDUCT.md": "84c98ac7630d915abc7e34772ecb41bee8026cd2",
+   "CONTRIBUTING.md": "a649133358a83faa75ed2f13b957a3ae3bb107b4",
+   "README.md": "cc385c4b5a7d5dbafc34b155d07341417630dccf"
+  },
+  "pushed_at": "2026-12-03T12:31:16Z",
+  "ref": "2.5",
+  "repo": "bagisto/bagisto",
+  "safe": {
+   "findings": 0,
+   "partial": false,
+   "verdict": "clear"
+  },
+  "seed": "bagisto/bagisto",
+  "stars": 28449,
+  "url": "https://github.com/bagisto/bagisto"
  },
  "bangle-io/bangle-io": {
   "archived": false,
@@ -105,6 +545,39 @@
   "stars": 1236,
   "url": "https://github.com/bangle-io/bangle-io"
  },
+ "bitwarden/server": {
+  "archived": false,
+  "description": "Bitwarden infrastructure/backend (API, database, Docker, etc).",
+  "good_first": {
+   "capped": false,
+   "label": "good first issue",
+   "open": 4
+  },
+  "license": "NOASSERTION",
+  "measured_on": "2026-12-04",
+  "outside_prs": {
+   "closed_sample": 100,
+   "merged": 85,
+   "outside": 63,
+   "since": "2026-11-17T14:29:02Z"
+  },
+  "policy_files": {
+   ".github/PULL_REQUEST_TEMPLATE.md": "224020991d16260d429fb7c397f5bca7cb27ce1a",
+   "CONTRIBUTING.md": "2833057bc9e9e8728d189c75c6e6d1ce9e758173",
+   "README.md": "34902c207bba3b0cfff6e37e7c695aaa095874a5"
+  },
+  "pushed_at": "2026-12-03T22:35:46Z",
+  "ref": "main",
+  "repo": "bitwarden/server",
+  "safe": {
+   "findings": 11,
+   "partial": true,
+   "verdict": "danger"
+  },
+  "seed": "bitwarden/server",
+  "stars": 20777,
+  "url": "https://github.com/bitwarden/server"
+ },
  "boostio/boostnote-app": {
   "archived": true,
   "description": "Boost Note is a document driven project management tool that maximizes remote DevOps team velocity.",
@@ -138,6 +611,246 @@
   "stars": 4037,
   "url": "https://github.com/BoostIO/BoostNote-App"
  },
+ "budibase/budibase": {
+  "archived": false,
+  "description": "AI agents, automations and apps that run your operations. Model agnostic.",
+  "good_first": {
+   "capped": false,
+   "label": null,
+   "open": 0
+  },
+  "license": "NOASSERTION",
+  "measured_on": "2026-12-04",
+  "outside_prs": {
+   "closed_sample": 100,
+   "merged": 81,
+   "outside": 17,
+   "since": "2026-11-11T13:38:06Z"
+  },
+  "policy_files": {
+   ".github/CODE_OF_CONDUCT.md": "d28e66efdc3572a56495d679d90b2c96fef3c093",
+   ".github/CONTRIBUTING.md": "c81d5e88a2d0940e6babe5f91cfae85714c3a0d8",
+   "AGENTS.md": "681311eb9cf453d0faddf3aacaec7357e97ba8e9",
+   "CLAUDE.md": "1b3009d0628ef017a7ad09bae50abce8039dd64d",
+   "README.md": "2363e3ee8e5e3ecd6dcd69fcd55255de3c9bd1e5",
+   "docs/CODE_OF_CONDUCT.md": "1be855e3fab2b8f14b66feb2ddfa7fd5e8f394c0",
+   "docs/CONTRIBUTING.md": "5371329ddcbb8ac516e5d82ac5b1409e4518c836",
+   "pull_request_template.md": "156d167616cfc24b38f3352b9195995c8a089c75"
+  },
+  "pushed_at": "2026-12-03T18:09:54Z",
+  "ref": "master",
+  "repo": "Budibase/budibase",
+  "safe": {
+   "findings": 7,
+   "partial": false,
+   "verdict": "caution"
+  },
+  "seed": "Budibase/budibase",
+  "stars": 28465,
+  "url": "https://github.com/Budibase/budibase"
+ },
+ "builderio/builder": {
+  "archived": false,
+  "description": "Visual Development for React, Vue, Svelte, Qwik, and more",
+  "good_first": {
+   "capped": false,
+   "label": "good first issue",
+   "open": 0
+  },
+  "license": "MIT",
+  "measured_on": "2026-12-04",
+  "outside_prs": {
+   "closed_sample": 100,
+   "merged": 92,
+   "outside": 60,
+   "since": "2026-08-18T11:47:50Z"
+  },
+  "policy_files": {
+   "README.md": "96d01422620df1578994f31ad990520290e61138",
+   "pull_request_template.md": "f5270a9cc801792ebe119f8da37ccbf2df9d26d9"
+  },
+  "pushed_at": "2026-12-03T19:35:37Z",
+  "ref": "main",
+  "repo": "BuilderIO/builder",
+  "safe": {
+   "findings": 1,
+   "partial": false,
+   "verdict": "clear"
+  },
+  "seed": "builderio/builder",
+  "stars": 8890,
+  "url": "https://github.com/BuilderIO/builder"
+ },
+ "calcom/cal.diy": {
+  "archived": false,
+  "description": "Scheduling infrastructure for absolutely everyone.",
+  "good_first": {
+   "capped": false,
+   "label": "good first issue",
+   "open": 0
+  },
+  "license": "MIT",
+  "measured_on": "2026-12-04",
+  "outside_prs": {
+   "closed_sample": 100,
+   "merged": 19,
+   "outside": 15,
+   "since": "2026-09-20T07:25:28Z"
+  },
+  "policy_files": {
+   ".github/PULL_REQUEST_TEMPLATE.md": "43f7554eed07e2f3617534f9a7a32d0f687af7f6",
+   "AGENTS.md": "064ffc3290b797854dd77ff621116fbcaf4f11a2",
+   "CLAUDE.md": "47dc3e3d863cfb5727b87d785d09abf9743c0a72",
+   "CODE_OF_CONDUCT.md": "eb7956c6ae47f85ceb2d3fca11089366ebcf63b1",
+   "CONTRIBUTING.md": "da3a67fedb387775929c38dafe1e18b0e192d2a1",
+   "README.md": "4bfd00c01597ecb1fbd76bcaff5d018c7b61b7bd"
+  },
+  "pushed_at": "2026-11-13T19:35:07Z",
+  "ref": "main",
+  "repo": "calcom/cal.diy",
+  "safe": {
+   "findings": 1,
+   "partial": false,
+   "verdict": "clear"
+  },
+  "seed": "calendso/calendso",
+  "stars": 50575,
+  "url": "https://github.com/calcom/cal.diy"
+ },
+ "cerbos/cerbos": {
+  "archived": false,
+  "description": "Cerbos is an open-core authorization management platform for authorizing every identity and governing every action across applications, gateways, workloads, and AI agents.",
+  "good_first": {
+   "capped": false,
+   "label": "good first issue",
+   "open": 0
+  },
+  "license": "Apache-2.0",
+  "measured_on": "2026-12-04",
+  "outside_prs": {
+   "closed_sample": 100,
+   "merged": 93,
+   "outside": 44,
+   "since": "2026-09-28T05:40:34Z"
+  },
+  "policy_files": {
+   ".github/PULL_REQUEST_TEMPLATE/pull_request_template.md": "2c656fa92fc2b98e07ff15b7b851daf74df942c9",
+   "CODE_OF_CONDUCT.md": "1c4e12675ab1208cec0dcea8ba8b60319d2c1b06",
+   "CONTRIBUTING.md": "07b6438d6adfca7bc67b2e40d8b1e01357e00301",
+   "README.md": "b8b5a5f52f0d263b2993c1205ea5469e4603db7d"
+  },
+  "pushed_at": "2026-12-03T12:46:27Z",
+  "ref": "main",
+  "repo": "cerbos/cerbos",
+  "safe": {
+   "findings": 0,
+   "partial": false,
+   "verdict": "clear"
+  },
+  "seed": "cerbos/cerbos",
+  "stars": 4679,
+  "url": "https://github.com/cerbos/cerbos"
+ },
+ "chaos-genius/chaos_genius": {
+  "archived": true,
+  "description": "ML powered analytics engine for outlier detection and root cause analysis.",
+  "good_first": {
+   "capped": false,
+   "label": "good first issue",
+   "open": 6
+  },
+  "license": "MIT",
+  "measured_on": "2026-12-04",
+  "outside_prs": {
+   "closed_sample": 100,
+   "merged": 3,
+   "outside": 1,
+   "since": "2022-10-17T17:39:45Z"
+  },
+  "policy_files": {
+   "CONTRIBUTING.md": "1423cf84b97867696ad105fa7fc8501217117e76",
+   "README.md": "52ff72d86947e0d36cc8e93dbf1fd0d22c959ec5"
+  },
+  "pushed_at": "2024-09-12T07:46:44Z",
+  "ref": "main",
+  "repo": "chaos-genius/chaos_genius",
+  "safe": {
+   "findings": 0,
+   "partial": false,
+   "verdict": "clear"
+  },
+  "seed": "chaos-genius/chaos_genius",
+  "stars": 776,
+  "url": "https://github.com/chaos-genius/chaos_genius"
+ },
+ "chaskiq/chaskiq": {
+  "archived": false,
+  "description": "A full featured Live Chat, Support & Marketing platform, alternative to Intercom, Drift, Crisp.",
+  "good_first": {
+   "capped": false,
+   "label": "good first issue",
+   "open": 0
+  },
+  "license": "NOASSERTION",
+  "measured_on": "2026-12-04",
+  "outside_prs": {
+   "closed_sample": 100,
+   "merged": 79,
+   "outside": 1,
+   "since": "2022-10-27T15:10:19Z"
+  },
+  "policy_files": {
+   "CODE_OF_CONDUCT.md": "f320e1de083e23dfea16963a56b64fb3d4a08a83",
+   "README.md": "e46cadb198d90f8339a8adb64b27b8b96d0f1ae4"
+  },
+  "pushed_at": "2026-06-30T17:20:11Z",
+  "ref": "main",
+  "repo": "chaskiq/chaskiq",
+  "safe": {
+   "findings": 0,
+   "partial": false,
+   "verdict": "clear"
+  },
+  "seed": "chaskiq/chaskiq",
+  "stars": 3584,
+  "url": "https://github.com/chaskiq/chaskiq"
+ },
+ "chatwoot/chatwoot": {
+  "archived": false,
+  "description": "Open-source live-chat, email support, omni-channel desk. An alternative to Intercom, Zendesk, Salesforce Service Cloud etc. 🔥💬",
+  "good_first": {
+   "capped": false,
+   "label": "Good first issue",
+   "open": 8
+  },
+  "license": "NOASSERTION",
+  "measured_on": "2026-12-04",
+  "outside_prs": {
+   "closed_sample": 100,
+   "merged": 93,
+   "outside": 11,
+   "since": "2026-11-18T17:57:43Z"
+  },
+  "policy_files": {
+   ".github/PULL_REQUEST_TEMPLATE.md": "cd4d83b387346f1136015bda1b7bf6f79f5636db",
+   "AGENTS.md": "299ddf9c4885554faa4b3b5b1671b2d5a9bb3ce0",
+   "CLAUDE.md": "47dc3e3d863cfb5727b87d785d09abf9743c0a72",
+   "CODE_OF_CONDUCT.md": "6f64656dd9f5f04be057f88d58a0c2a8fb2d58a4",
+   "CONTRIBUTING.md": "935bb293e2b9ce20ff5c1159f8dfa40aaefd71fb",
+   "README.md": "d8b8ae7a2331ba9eb4002ea7d2911a4ae36bf297"
+  },
+  "pushed_at": "2026-12-03T19:07:22Z",
+  "ref": "develop",
+  "repo": "chatwoot/chatwoot",
+  "safe": {
+   "findings": 2,
+   "partial": false,
+   "verdict": "clear"
+  },
+  "seed": "chatwoot/chatwoot",
+  "stars": 40974,
+  "url": "https://github.com/chatwoot/chatwoot"
+ },
  "churichard/notabase": {
   "archived": false,
   "description": "A second brain for your knowledge, thoughts, and ideas.",
@@ -168,6 +881,1106 @@
   "seed": "churichard/notabase",
   "stars": 915,
   "url": "https://github.com/churichard/notabase"
+ },
+ "cloudquery/cloudquery": {
+  "archived": false,
+  "description": "Data pipelines for cloud config and security data. Build cloud asset inventory, CSPM, FinOps, and vulnerability management solutions. Extract from AWS, Azure, GCP, and 70+ cloud and SaaS sources.",
+  "good_first": {
+   "capped": false,
+   "label": null,
+   "open": 0
+  },
+  "license": "MPL-2.0",
+  "measured_on": "2026-12-04",
+  "outside_prs": {
+   "closed_sample": 100,
+   "merged": 97,
+   "outside": 6,
+   "since": "2026-11-14T00:29:36Z"
+  },
+  "policy_files": {
+   ".github/PULL_REQUEST_TEMPLATE.md": "b4fcbeafad0bdc537c67ed78cb1ede34d8ed14e5",
+   "AGENTS.md": "035bda9ca0598d28a5f1b27728152fac652029f6",
+   "CLAUDE.md": "43c994c2d3617f947bcb5adf1933e21dabe46bb5",
+   "CODE_OF_CONDUCT.md": "7d24d530af019b8b9a07504beebddb386456f6ae",
+   "CONTRIBUTING.md": "6f2667f8b74cbc2dd04b657b42619931efa42db3",
+   "README.md": "db14416da4d69e130f595e90f501af7413415dd2"
+  },
+  "pushed_at": "2026-12-03T20:15:03Z",
+  "ref": "main",
+  "repo": "cloudquery/cloudquery",
+  "safe": {
+   "findings": 1,
+   "partial": false,
+   "verdict": "clear"
+  },
+  "seed": "cloudquery/cloudquery",
+  "stars": 6571,
+  "url": "https://github.com/cloudquery/cloudquery"
+ },
+ "concretecms/concretecms": {
+  "archived": false,
+  "description": "Official repository for Concrete CMS development",
+  "good_first": {
+   "capped": false,
+   "label": "Good First Issue",
+   "open": 0
+  },
+  "license": "MIT",
+  "measured_on": "2026-12-04",
+  "outside_prs": {
+   "closed_sample": 100,
+   "merged": 86,
+   "outside": 50,
+   "since": "2026-09-30T15:44:13Z"
+  },
+  "policy_files": {
+   ".github/PULL_REQUEST_TEMPLATE.md": "13f56825b005fd448aef77db761515837e80844c",
+   "AGENTS.md": "ac86876c28cf0d5f422ae8dde215f1c0cc1f6017",
+   "CLAUDE.md": "43c994c2d3617f947bcb5adf1933e21dabe46bb5",
+   "CONTRIBUTING.md": "aaab9d743be26a4450b4bab2940b8b94268e9c30",
+   "README.md": "d89ab8caec9adad2c515850c4a4df8a2cae4adb5"
+  },
+  "pushed_at": "2026-12-03T23:15:57Z",
+  "ref": "9.5.x",
+  "repo": "concretecms/concretecms",
+  "safe": {
+   "findings": 0,
+   "partial": false,
+   "verdict": "clear"
+  },
+  "seed": "concrete5/concrete5",
+  "stars": 854,
+  "url": "https://github.com/concretecms/concretecms"
+ },
+ "coollabsio/coolify": {
+  "archived": false,
+  "description": "An open-source, self-hostable PaaS alternative to Vercel, Heroku & Netlify that lets you easily deploy static sites, databases, full-stack applications and 360+ one-click services on your own servers.",
+  "good_first": {
+   "capped": false,
+   "label": null,
+   "open": 0
+  },
+  "license": "Apache-2.0",
+  "measured_on": "2026-12-04",
+  "outside_prs": {
+   "closed_sample": 100,
+   "merged": 96,
+   "outside": 0,
+   "since": "2026-11-10T10:49:33Z"
+  },
+  "policy_files": {
+   ".github/pull_request_template.md": "a27fdfd0663c36510e3b2e758081c7b5e7b7fbf6",
+   "AGENTS.md": "5aea048373c292131ce384ea30031245ab0a5bd1",
+   "CODE_OF_CONDUCT.md": "246e0dae548eee35614a8cc395f434fcd2d59a91",
+   "CONTRIBUTING.md": "bfa97207f6dad1e6f7d01233c79051003ccf7931",
+   "README.md": "d14ee0b18af8d14923cfb087814a2663e6e31720"
+  },
+  "pushed_at": "2026-12-03T21:44:20Z",
+  "ref": "main",
+  "repo": "coollabsio/coolify",
+  "safe": {
+   "findings": 6,
+   "partial": true,
+   "verdict": "danger"
+  },
+  "seed": "coollabsio/coolify",
+  "stars": 67635,
+  "url": "https://github.com/coollabsio/coolify"
+ },
+ "cortexlabs/cortex": {
+  "archived": false,
+  "description": "Production infrastructure for machine learning at scale",
+  "good_first": {
+   "capped": false,
+   "label": "good first issue",
+   "open": 1
+  },
+  "license": "Apache-2.0",
+  "measured_on": "2026-12-04",
+  "outside_prs": {
+   "closed_sample": 100,
+   "merged": 95,
+   "outside": 17,
+   "since": "2021-06-23T14:29:25Z"
+  },
+  "policy_files": {
+   ".github/pull_request_template.md": "0ed088d66b9ac52d1c994d837b275328d17331ea",
+   "CONTRIBUTING.md": "89c9c648153c22f1cf57c5b6942b303f0f774376",
+   "README.md": "e7ffd76fb95cd0db965cd7f5d39b2d40a5702755",
+   "docs/README.md": "1e0efe5f7dd9f59daa9308f48408c686f64d7c22"
+  },
+  "pushed_at": "2024-06-12T19:34:23Z",
+  "ref": "master",
+  "repo": "cortexlabs/cortex",
+  "safe": {
+   "findings": 0,
+   "partial": false,
+   "verdict": "clear"
+  },
+  "seed": "cortexlabs/cortex",
+  "stars": 8003,
+  "url": "https://github.com/cortexlabs/cortex"
+ },
+ "crate/crate": {
+  "archived": false,
+  "description": "CrateDB is a distributed and scalable SQL database for storing and analyzing massive amounts of data in near real-time, even with complex queries. It is PostgreSQL-compatible, and based on Lucene.",
+  "good_first": {
+   "capped": false,
+   "label": "good first issue",
+   "open": 3
+  },
+  "license": "Apache-2.0",
+  "measured_on": "2026-12-04",
+  "outside_prs": {
+   "closed_sample": 100,
+   "merged": 93,
+   "outside": 40,
+   "since": "2026-11-19T13:05:15Z"
+  },
+  "policy_files": {
+   ".github/PULL_REQUEST_TEMPLATE.md": "ab1641507776eb2c1d69cebe1eebe745b94a0a35",
+   "AGENTS.md": "26c25fa342512b5661f0e7f74607a09e4ff4a321",
+   "CODE_OF_CONDUCT.md": "02bed64265d4f8f7ce3cf70cd16fc65cdc661f08",
+   "CONTRIBUTING.rst": "b00271003abbc78fce72f24349e87a93982cf0db",
+   "README.rst": "a64c55e429ae5b87d07aca9f4781503e59ebda66",
+   "docs/README.rst": "92d8a53c062ed1a75ca606f0ade4a602c2abe42b"
+  },
+  "pushed_at": "2026-12-03T18:22:17Z",
+  "ref": "master",
+  "repo": "crate/crate",
+  "safe": {
+   "findings": 2,
+   "partial": false,
+   "verdict": "caution"
+  },
+  "seed": "crate/crate",
+  "stars": 4460,
+  "url": "https://github.com/crate/crate"
+ },
+ "crowdsecurity/crowdsec": {
+  "archived": false,
+  "description": "Open-source IDS/IPS, WAF and bot detection for Linux, Windows, Docker and Kubernetes, with a crowdsourced blocklist of malicious IPs.",
+  "good_first": {
+   "capped": false,
+   "label": "good first issue",
+   "open": 4
+  },
+  "license": "MIT",
+  "measured_on": "2026-12-04",
+  "outside_prs": {
+   "closed_sample": 100,
+   "merged": 81,
+   "outside": 31,
+   "since": "2026-09-23T12:08:15Z"
+  },
+  "policy_files": {
+   ".github/PULL_REQUEST_TEMPLATE.md": "73ec7721b4e6e42cc60823d845b02ee34044e499",
+   "AGENTS.md": "9c915d37916a19bc3bdeba78d33351f1959e4684",
+   "CLAUDE.md": "47dc3e3d863cfb5727b87d785d09abf9743c0a72",
+   "CONTRIBUTING.md": "29baa726583c9ce4d1c40ffdf57cfd7ad7daa675",
+   "README.md": "5a4bb31438a2f1c9d313db17550b6bd382d1dafd"
+  },
+  "pushed_at": "2026-12-02T16:34:37Z",
+  "ref": "master",
+  "repo": "crowdsecurity/crowdsec",
+  "safe": {
+   "findings": 0,
+   "partial": false,
+   "verdict": "clear"
+  },
+  "seed": "crowdsecurity/crowdsec",
+  "stars": 15908,
+  "url": "https://github.com/crowdsecurity/crowdsec"
+ },
+ "cube-js/cube": {
+  "archived": false,
+  "description": "📊 Cube Core is open-source semantic layer for AI, BI and embedded analytics",
+  "good_first": {
+   "capped": false,
+   "label": "good first issue",
+   "open": 7
+  },
+  "license": "NOASSERTION",
+  "measured_on": "2026-12-04",
+  "outside_prs": {
+   "closed_sample": 100,
+   "merged": 96,
+   "outside": 5,
+   "since": "2026-11-30T18:25:49Z"
+  },
+  "policy_files": {
+   ".github/pull_request_template.md": "fa759b0bbcbd1b3196b256f401870f4e18729090",
+   "CLAUDE.md": "e2411360484d8cdccd53d6aa3cd29dd41ba8cc76",
+   "CODE_OF_CONDUCT.md": "92e710f2eb7cc8a93b0aabf76f12ff1bcced0f80",
+   "CONTRIBUTING.md": "fa530abbd45ad24ac940c2e9ca2eaf6947503a4c",
+   "README.md": "2978a00455a31d3d4e7409fdb494557eb46f9013"
+  },
+  "pushed_at": "2026-12-04T01:14:00Z",
+  "ref": "master",
+  "repo": "cube-js/cube",
+  "safe": {
+   "findings": 2,
+   "partial": true,
+   "verdict": "caution"
+  },
+  "seed": "cube-js/cube.js",
+  "stars": 21341,
+  "url": "https://github.com/cube-js/cube"
+ },
+ "dagster-io/dagster": {
+  "archived": false,
+  "description": "An orchestration platform for the development, production, and observation of data assets.",
+  "good_first": {
+   "capped": false,
+   "label": null,
+   "open": 0
+  },
+  "license": "Apache-2.0",
+  "measured_on": "2026-12-04",
+  "outside_prs": {
+   "closed_sample": 100,
+   "merged": 31,
+   "outside": 29,
+   "since": "2026-07-27T18:22:59Z"
+  },
+  "policy_files": {
+   ".github/CODE_OF_CONDUCT.md": "c3c3c461d645d6ce785fc2987f6b57995fa3db19",
+   ".github/CONTRIBUTING.md": "acaaab08879f793d34ce7c09f0ba18a0fb5ddf64",
+   ".github/PULL_REQUEST_TEMPLATE.md": "7e79da68f6cccfc6f987c61670ba2480310deb22",
+   "CLAUDE.md": "b96ff79501a0a72ff85969c73523a81f550005cd",
+   "README.md": "cfde4bc11893d8569289ea95da725b27b804ae7e",
+   "docs/CLAUDE.md": "bcea8af333438a7ad4c3a1f83be16a94308e3c6f",
+   "docs/README.md": "936361b2635a0c0bada139247c79c7e5d79c7ee9"
+  },
+  "pushed_at": "2026-12-03T20:31:52Z",
+  "ref": "master",
+  "repo": "dagster-io/dagster",
+  "safe": {
+   "findings": 2,
+   "partial": true,
+   "verdict": "caution"
+  },
+  "seed": "dagster-io/dagster",
+  "stars": 16513,
+  "url": "https://github.com/dagster-io/dagster"
+ },
+ "databendlabs/databend": {
+  "archived": false,
+  "description": "Data Agent Ready Warehouse : One for  Analytics, Search, AI, Python Sandbox.  — rebuilt from scratch. Unified architecture on your S3.",
+  "good_first": {
+   "capped": false,
+   "label": "good first issue",
+   "open": 9
+  },
+  "license": "Apache-2.0",
+  "measured_on": "2026-12-04",
+  "outside_prs": {
+   "closed_sample": 100,
+   "merged": 81,
+   "outside": 0,
+   "since": "2026-11-21T17:48:10Z"
+  },
+  "policy_files": {
+   ".github/PULL_REQUEST_TEMPLATE.md": "d2d8c9d6f15d09a6f2cc2769f59bb27b556f8dde",
+   "AGENTS.md": "1b0937eaae45d409f89ac2779cd1393dea41b7d4",
+   "AI_POLICY.md": "529a3f61ef5012ec4ed1b5e09acdde4eabd9c003",
+   "README.md": "e00970bf27fa467973e5616a484b3bbbd7c90c7f"
+  },
+  "pushed_at": "2026-12-04T00:58:40Z",
+  "ref": "main",
+  "repo": "databendlabs/databend",
+  "safe": {
+   "findings": 1,
+   "partial": false,
+   "verdict": "clear"
+  },
+  "seed": "datafuselabs/databend",
+  "stars": 9514,
+  "url": "https://github.com/databendlabs/databend"
+ },
+ "decaporg/decap-cms": {
+  "archived": false,
+  "description": "A Git-based CMS for static site generators (formerly Netlify CMS)",
+  "good_first": {
+   "capped": false,
+   "label": "exp: beginner",
+   "open": 5
+  },
+  "license": "MIT",
+  "measured_on": "2026-12-04",
+  "outside_prs": {
+   "closed_sample": 100,
+   "merged": 88,
+   "outside": 50,
+   "since": "2026-07-23T06:39:31Z"
+  },
+  "policy_files": {
+   ".github/PULL_REQUEST_TEMPLATE.md": "2d8c3ef2a0a61fbeb8935c6b2e8deb18fec4491a",
+   "AGENTS.md": "bddb76762f3d0128097135b710f970df70e34913",
+   "CODE_OF_CONDUCT.md": "52e08949cdc9414d9179e1cbcc10b696755ac5d4",
+   "CONTRIBUTING.md": "ca3f3ee6b796281c831884e8dd5e46936a46e9f5",
+   "README.md": "5737f290b71c191aa9ab5560bf0418cbe758b967"
+  },
+  "pushed_at": "2026-12-03T10:50:06Z",
+  "ref": "main",
+  "repo": "decaporg/decap-cms",
+  "safe": {
+   "findings": 1,
+   "partial": false,
+   "verdict": "clear"
+  },
+  "seed": "decaporg/decap-cms",
+  "stars": 19513,
+  "url": "https://github.com/decaporg/decap-cms"
+ },
+ "deepfence/threatmapper": {
+  "archived": false,
+  "description": "Open Source Cloud Native Application Protection Platform (CNAPP)",
+  "good_first": {
+   "capped": false,
+   "label": "good first issue",
+   "open": 1
+  },
+  "license": "Apache-2.0",
+  "measured_on": "2026-12-04",
+  "outside_prs": {
+   "closed_sample": 100,
+   "merged": 98,
+   "outside": 53,
+   "since": "2024-09-03T14:34:32Z"
+  },
+  "policy_files": {
+   ".github/pull_request_template.md": "b498248f9d2f8fc83ac3aaa2836a57cbbd958a13",
+   "CODE_OF_CONDUCT.md": "04802c5ce674853486ea29399935f7324ea78b23",
+   "CONTRIBUTING.md": "bc21a77a7aed7ce8cdc2856bf2bc0d18a1bc06d0",
+   "README.md": "3b902e928d5c0cd41dca90985450859ffba0f4dd",
+   "docs/README.md": "d96a74444ef28b0130dd9f4306d596dcd195c37f"
+  },
+  "pushed_at": "2026-06-01T08:38:26Z",
+  "ref": "release-2.5",
+  "repo": "deepfence/ThreatMapper",
+  "safe": {
+   "findings": 0,
+   "partial": false,
+   "verdict": "clear"
+  },
+  "seed": "deepfence/ThreatMapper",
+  "stars": 5339,
+  "url": "https://github.com/deepfence/ThreatMapper"
+ },
+ "deepset-ai/haystack": {
+  "archived": false,
+  "description": "Open-source AI orchestration framework for building context-engineered, production-ready LLM applications. Design modular pipelines and agent workflows with explicit control over retrieval, routing, memory, and generation. Built for scalable agents, RAG, multimodal applications, semantic search, and conversational systems.",
+  "good_first": {
+   "capped": false,
+   "label": "good first issue",
+   "open": 0
+  },
+  "license": "Apache-2.0",
+  "measured_on": "2026-12-04",
+  "outside_prs": {
+   "closed_sample": 100,
+   "merged": 69,
+   "outside": 53,
+   "since": "2026-11-25T09:26:08Z"
+  },
+  "policy_files": {
+   ".github/pull_request_template.md": "a68f02571467792ee295d9b1b94ccc4965bd0054",
+   "AGENTS.md": "d3891e3a6e6929fb0dfd0c6e512e60d13e654c1f",
+   "CLAUDE.md": "43c994c2d3617f947bcb5adf1933e21dabe46bb5",
+   "CONTRIBUTING.md": "5eae8dc60448a0819e9b06416ecd7743b687749d",
+   "README.md": "afa079b2a7e90e815fdaf9b09edcd7ad010e3e91",
+   "code_of_conduct.txt": "f27fb51820741577c36bb30c88ef7eff68b66fe0"
+  },
+  "pushed_at": "2026-12-03T15:13:48Z",
+  "ref": "main",
+  "repo": "deepset-ai/haystack",
+  "safe": {
+   "findings": 0,
+   "partial": true,
+   "verdict": "clear"
+  },
+  "seed": "deepset-ai/haystack",
+  "stars": 27165,
+  "url": "https://github.com/deepset-ai/haystack"
+ },
+ "dendronhq/dendron": {
+  "archived": false,
+  "description": "The personal knowledge management (PKM) tool that grows as you do!",
+  "good_first": {
+   "capped": false,
+   "label": "good first issue",
+   "open": 8
+  },
+  "license": "Apache-2.0",
+  "measured_on": "2026-12-04",
+  "outside_prs": {
+   "closed_sample": 100,
+   "merged": 87,
+   "outside": 57,
+   "since": "2022-11-04T05:09:47Z"
+  },
+  "policy_files": {
+   "CONTRIBUTING.md": "9af159cecd683a9f4c321a539a6b2d756a363b97",
+   "README.md": "e00b4cc38471d46bbff8539245515c499b3582cc",
+   "docs/README.md": "d3d3cca129aba5f8d7f3f660acf8b19013194bc8",
+   "pull_request_template.md": "fcece67fecfc0f24955489d1b240086f12011e59"
+  },
+  "pushed_at": "2025-11-13T05:31:19Z",
+  "ref": "master",
+  "repo": "dendronhq/dendron",
+  "safe": {
+   "findings": 0,
+   "partial": false,
+   "verdict": "clear"
+  },
+  "seed": "dendronhq/dendron",
+  "stars": 7472,
+  "url": "https://github.com/dendronhq/dendron"
+ },
+ "directus/directus": {
+  "archived": false,
+  "description": "The flexible backend for all your projects 🐰 Turn your DB into a headless CMS, admin panels, or apps with a custom UI, instant APIs, auth & more.",
+  "good_first": {
+   "capped": false,
+   "label": "Good First Issue",
+   "open": 1
+  },
+  "license": "NOASSERTION",
+  "measured_on": "2026-12-04",
+  "outside_prs": {
+   "closed_sample": 100,
+   "merged": 71,
+   "outside": 27,
+   "since": "2026-10-27T14:04:31Z"
+  },
+  "policy_files": {
+   ".github/pull_request_template.md": "09a75da61c7283707b045dd62b1a7aa969637242",
+   "AGENTS.md": "65a5a8d2f4c33611c065f532c3467c7481366ad5",
+   "ai_policy.md": "7cf0235de042fe94b4e6706e3e25096faa37d754",
+   "code_of_conduct.md": "6315711bcd2ac3eb4a05fc60960c096ffd40a4a5",
+   "contributing.md": "a67d3013e65a0b457cf689aa8bc2a8f2c6737c7e",
+   "readme.md": "f3389ceb72c380982aa68c30140a1848fa5a309d"
+  },
+  "pushed_at": "2026-12-04T00:04:27Z",
+  "ref": "main",
+  "repo": "directus/directus",
+  "safe": {
+   "findings": 1,
+   "partial": false,
+   "verdict": "danger"
+  },
+  "seed": "directus/directus",
+  "stars": 38832,
+  "url": "https://github.com/directus/directus"
+ },
+ "discourse/discourse": {
+  "archived": false,
+  "description": "A platform for community discussion. Free, open, simple.",
+  "good_first": {
+   "capped": false,
+   "label": null,
+   "open": 0
+  },
+  "license": "GPL-2.0",
+  "measured_on": "2026-12-04",
+  "outside_prs": {
+   "closed_sample": 100,
+   "merged": 86,
+   "outside": 56,
+   "since": "2026-12-01T20:29:55Z"
+  },
+  "policy_files": {
+   "AGENTS.md": "ca3222aea6a311647d4eec155abdc627883f587d",
+   "CLAUDE.md": "ca3222aea6a311647d4eec155abdc627883f587d",
+   "CONTRIBUTING.md": "98aa05e4acc717952f6a7f4a5c7b00b53741280f",
+   "README.md": "c5cf0da0e91950a26da4ed4da5a2f68b59226f17"
+  },
+  "pushed_at": "2026-12-04T00:40:57Z",
+  "ref": "main",
+  "repo": "discourse/discourse",
+  "safe": {
+   "findings": 8,
+   "partial": false,
+   "verdict": "danger"
+  },
+  "seed": "discourse/discourse",
+  "stars": 48158,
+  "url": "https://github.com/discourse/discourse"
+ },
+ "documenso/documenso": {
+  "archived": false,
+  "description": "The Open Source DocuSign Alternative.",
+  "good_first": {
+   "capped": false,
+   "label": "good first issue",
+   "open": 0
+  },
+  "license": "AGPL-3.0",
+  "measured_on": "2026-12-04",
+  "outside_prs": {
+   "closed_sample": 100,
+   "merged": 78,
+   "outside": 19,
+   "since": "2026-09-10T11:01:18Z"
+  },
+  "policy_files": {
+   ".github/PULL_REQUEST_TEMPLATE.md": "4e6151b345b778aaeae924b1bdb35909a38f2204",
+   "AGENTS.md": "d37896604715c4a8a46374548e11137fe25eeb9a",
+   "CODE_OF_CONDUCT.md": "5cf6aad4ef36ba64f014357aaa95e07008f2e809",
+   "CONTRIBUTING.md": "7260cdfe28909f6de8d7f94bbd4523d7cd8a8c2f",
+   "README.md": "397a76f4ca44d7778d5f8bd2a208c75ff941fef7"
+  },
+  "pushed_at": "2026-12-03T12:53:01Z",
+  "ref": "main",
+  "repo": "documenso/documenso",
+  "safe": {
+   "findings": 9,
+   "partial": true,
+   "verdict": "danger"
+  },
+  "seed": "documenso/documenso",
+  "stars": 15995,
+  "url": "https://github.com/documenso/documenso"
+ },
+ "docusealco/docuseal": {
+  "archived": false,
+  "description": "Open source DocuSign alternative. Create, fill, and sign digital documents ✍️",
+  "good_first": {
+   "capped": false,
+   "label": "good first issue",
+   "open": 0
+  },
+  "license": "AGPL-3.0",
+  "measured_on": "2026-12-04",
+  "outside_prs": {
+   "closed_sample": 82,
+   "merged": 3,
+   "outside": 3,
+   "since": "2023-09-13T22:25:47Z"
+  },
+  "policy_files": {
+   "README.md": "48f84058240f00e2ea746d01a37b1375bf29711a"
+  },
+  "pushed_at": "2026-11-30T13:07:30Z",
+  "ref": "master",
+  "repo": "docusealco/docuseal",
+  "safe": {
+   "findings": 0,
+   "partial": false,
+   "verdict": "clear"
+  },
+  "seed": "docusealco/docuseal",
+  "stars": 19221,
+  "url": "https://github.com/docusealco/docuseal"
+ },
+ "dokku/dokku": {
+  "archived": false,
+  "description": "A docker-powered PaaS that helps you build and manage the lifecycle of applications",
+  "good_first": {
+   "capped": false,
+   "label": null,
+   "open": 0
+  },
+  "license": "MIT",
+  "measured_on": "2026-12-04",
+  "outside_prs": {
+   "closed_sample": 100,
+   "merged": 92,
+   "outside": 14,
+   "since": "2026-11-10T20:47:21Z"
+  },
+  "policy_files": {
+   "CONTRIBUTING.md": "2eff3cb8a3acad42f1203ec39a2ae4b568d4ff49",
+   "README.md": "c36ebf9bd2591fa2a945ab0aa134734b2d80925b",
+   "docs/README.md": "bd24e51fc2747bfedb98c330fb26936799d004bd"
+  },
+  "pushed_at": "2026-12-04T00:52:06Z",
+  "ref": "master",
+  "repo": "dokku/dokku",
+  "safe": {
+   "findings": 3,
+   "partial": false,
+   "verdict": "danger"
+  },
+  "seed": "dokku/dokku",
+  "stars": 32251,
+  "url": "https://github.com/dokku/dokku"
+ },
+ "dolibarr/dolibarr": {
+  "archived": false,
+  "description": "Dolibarr ERP CRM is a modern software package to manage your company or foundation's activity (contacts, suppliers, invoices, orders, stocks, agenda, accounting, ...). it's an open source Web application (written in PHP) designed for businesses of any sizes, foundations and freelancers.",
+  "good_first": {
+   "capped": false,
+   "label": null,
+   "open": 0
+  },
+  "license": "GPL-3.0",
+  "measured_on": "2026-12-04",
+  "outside_prs": {
+   "closed_sample": 100,
+   "merged": 76,
+   "outside": 57,
+   "since": "2026-11-30T12:50:02Z"
+  },
+  "policy_files": {
+   ".github/CODE_OF_CONDUCT.md": "0b344d8b085782cdff732651faf6880935a1cec7",
+   ".github/CONTRIBUTING.md": "62c7efedc8a57dc3c9151bd9678c834c1d0d8918",
+   ".github/PULL_REQUEST_TEMPLATE.md": "0bebcd2c6c2ee6b30d0131eb4068f22ca695c13d",
+   "README.md": "97017b6796ebe9e2b9e3c1f756c346ff7ad0a1c1"
+  },
+  "pushed_at": "2026-12-04T01:12:02Z",
+  "ref": "develop",
+  "repo": "Dolibarr/dolibarr",
+  "safe": {
+   "findings": 8,
+   "partial": true,
+   "verdict": "danger"
+  },
+  "seed": "Dolibarr/dolibarr",
+  "stars": 7923,
+  "url": "https://github.com/Dolibarr/dolibarr"
+ },
+ "dyrector-io/dyrectorio": {
+  "archived": false,
+  "description": "dyrector.io is a self-hosted continuous delivery & deployment platform with version management.",
+  "good_first": {
+   "capped": false,
+   "label": "issue:good first issue",
+   "open": 3
+  },
+  "license": "Apache-2.0",
+  "measured_on": "2026-12-04",
+  "outside_prs": {
+   "closed_sample": 100,
+   "merged": 97,
+   "outside": 61,
+   "since": "2025-01-31T08:51:23Z"
+  },
+  "policy_files": {
+   "CODE_OF_CONDUCT.md": "aa882b9d559599f9eba63732157ae3cd0acc45c9",
+   "CONTRIBUTING.md": "b047878cbc5ad15dccfa6affd06b5431860dafa6",
+   "README.md": "b45a2e9cbe5c1812d30a5101fc16d74cad00cbc6"
+  },
+  "pushed_at": "2026-10-13T13:00:36Z",
+  "ref": "develop",
+  "repo": "dyrector-io/dyrectorio",
+  "safe": {
+   "findings": 0,
+   "partial": false,
+   "verdict": "clear"
+  },
+  "seed": "dyrector-io/dyrectorio",
+  "stars": 1844,
+  "url": "https://github.com/dyrector-io/dyrectorio"
+ },
+ "encoredev/encore": {
+  "archived": false,
+  "description": "Encore lets AI agents ship to production safely, at scale, in your own cloud.",
+  "good_first": {
+   "capped": false,
+   "label": "good first issue",
+   "open": 2
+  },
+  "license": "MPL-2.0",
+  "measured_on": "2026-12-04",
+  "outside_prs": {
+   "closed_sample": 100,
+   "merged": 83,
+   "outside": 36,
+   "since": "2026-07-24T15:13:40Z"
+  },
+  "policy_files": {
+   "CODE_OF_CONDUCT.md": "7d73d30f313f556a266e90902773021d0f12ffec",
+   "CONTRIBUTING.md": "605b52c5431b5040aebf5be33465e3da5e1ebc85",
+   "README.md": "5202122551d221afadc7558e39bf2cfd3ca50f82",
+   "docs/README.md": "29f85791b51979f9680d31f1f0d4d7c5f92be594"
+  },
+  "pushed_at": "2026-12-02T09:46:44Z",
+  "ref": "main",
+  "repo": "encoredev/encore",
+  "safe": {
+   "findings": 2,
+   "partial": false,
+   "verdict": "clear"
+  },
+  "seed": "encoredev/encore",
+  "stars": 12774,
+  "url": "https://github.com/encoredev/encore"
+ },
+ "evidence-dev/evidence": {
+  "archived": false,
+  "description": "Business intelligence as code: build fast, interactive data visualizations in SQL and markdown",
+  "good_first": {
+   "capped": false,
+   "label": "good first issue",
+   "open": 0
+  },
+  "license": "MIT",
+  "measured_on": "2026-12-04",
+  "outside_prs": {
+   "closed_sample": 100,
+   "merged": 34,
+   "outside": 7,
+   "since": "2025-10-23T17:48:08Z"
+  },
+  "policy_files": {
+   "AGENTS.md": "5285434f9551c2b25f1f267522a87518e4bb8e85",
+   "CLAUDE.md": "43c994c2d3617f947bcb5adf1933e21dabe46bb5",
+   "CONTRIBUTING.md": "80d8163bfdfffe4358aacdf120570f6043cbe402",
+   "README.md": "22ef3a6534a4eb11382c718946cc7fc24cb42621",
+   "docs/README.md": "262f63afedab11e238194aadee2f5f2f60afddba"
+  },
+  "pushed_at": "2026-12-03T20:29:09Z",
+  "ref": "main",
+  "repo": "evidence-dev/evidence",
+  "safe": {
+   "findings": 0,
+   "partial": false,
+   "verdict": "clear"
+  },
+  "seed": "evidence-dev/evidence",
+  "stars": 7166,
+  "url": "https://github.com/evidence-dev/evidence"
+ },
+ "firecamp-dev/firecamp": {
+  "archived": false,
+  "description": "Developer-first OpenSource API DevTool, Postman/Insomnia alternative.",
+  "good_first": {
+   "capped": false,
+   "label": "good first issue",
+   "open": 14
+  },
+  "license": "AGPL-3.0",
+  "measured_on": "2026-12-04",
+  "outside_prs": {
+   "closed_sample": 100,
+   "merged": 32,
+   "outside": 29,
+   "since": "2023-08-18T07:45:20Z"
+  },
+  "policy_files": {
+   ".github/PULL_REQUEST_TEMPLATE/pull_request_template.md": "3c9046c1f2a8d4ecfd90512e779eebf1ed70e0a5",
+   "CONTRIBUTING.md": "83cf3151ce60781a8171526f603a9e4307ae8dc2",
+   "README.md": "a7641090813173e1a2a532a63e8c3e51f260f13b"
+  },
+  "pushed_at": "2026-03-04T06:06:17Z",
+  "ref": "main",
+  "repo": "firecamp-dev/firecamp",
+  "safe": {
+   "findings": 1,
+   "partial": false,
+   "verdict": "clear"
+  },
+  "seed": "firecamp-dev/firecamp",
+  "stars": 2622,
+  "url": "https://github.com/firecamp-dev/firecamp"
+ },
+ "firezone/firezone": {
+  "archived": false,
+  "description": "Blazing-fast remote access",
+  "good_first": {
+   "capped": false,
+   "label": "good first issue",
+   "open": 0
+  },
+  "license": "Apache-2.0",
+  "measured_on": "2026-12-04",
+  "outside_prs": {
+   "closed_sample": 100,
+   "merged": 93,
+   "outside": 0,
+   "since": "2026-11-29T16:22:47Z"
+  },
+  "policy_files": {
+   ".github/PULL_REQUEST_TEMPLATE.md": "2a5479f41c0c5253cd6fe4960ec72a6cdacddf3a",
+   "CLAUDE.md": "de25b7db270fef8a7c4daec04cc60f1b6962e32a",
+   "docs/CODE_OF_CONDUCT.md": "81b2a4bb81f111787eab8335481d9b31c07c68cc",
+   "docs/CONTRIBUTING.md": "ab262ebb0570c55074588a3b5c3daf306832e424",
+   "docs/README.md": "fb5ccb7c7460d114b7a1c4eca59e0f12102374ea"
+  },
+  "pushed_at": "2026-12-04T00:41:34Z",
+  "ref": "main",
+  "repo": "firezone/firezone",
+  "safe": {
+   "findings": 1,
+   "partial": false,
+   "verdict": "caution"
+  },
+  "seed": "firezone/firezone",
+  "stars": 9214,
+  "url": "https://github.com/firezone/firezone"
+ },
+ "flagsmith/flagsmith": {
+  "archived": false,
+  "description": "Flagsmith is an open-source feature flag platform with remote config and experimentation. Choose from self-hosted or cloud deployment options.",
+  "good_first": {
+   "capped": false,
+   "label": "good first issue",
+   "open": 13
+  },
+  "license": "BSD-3-Clause",
+  "measured_on": "2026-12-04",
+  "outside_prs": {
+   "closed_sample": 100,
+   "merged": 82,
+   "outside": 46,
+   "since": "2026-11-20T20:21:39Z"
+  },
+  "policy_files": {
+   ".github/pull_request_template.md": "ff7b76efc33cdfe1454a271ee9c7c031c740b105",
+   "AGENTS.md": "37aa348348b091ddf9b16edd5f5a84ce96e83277",
+   "CLAUDE.md": "23562a5fe3bc691bfb23f730863e58fff4b3f9ad",
+   "CONTRIBUTING.md": "9944b41199c76e7759b12d6d057bea6391a7f3f5",
+   "README.md": "af4c277e9b90f73aa186858b5604e8fd9461c93f",
+   "docs/README.md": "f31573f9417495317732f4e9c369acd82efa65e5"
+  },
+  "pushed_at": "2026-12-03T22:20:48Z",
+  "ref": "main",
+  "repo": "Flagsmith/flagsmith",
+  "safe": {
+   "findings": 0,
+   "partial": false,
+   "verdict": "clear"
+  },
+  "seed": "Flagsmith/flagsmith",
+  "stars": 10613,
+  "url": "https://github.com/Flagsmith/flagsmith"
+ },
+ "fonoster/fonoster": {
+  "archived": false,
+  "description": "The AI that answers the phone.",
+  "good_first": {
+   "capped": false,
+   "label": "good first issue",
+   "open": 0
+  },
+  "license": "MIT",
+  "measured_on": "2026-12-04",
+  "outside_prs": {
+   "closed_sample": 100,
+   "merged": 97,
+   "outside": 0,
+   "since": "2026-10-31T01:55:12Z"
+  },
+  "policy_files": {
+   "AGENTS.md": "ed3d7777d5fa3a9298fd867c53f6dd1deb6a7f25",
+   "CONTRIBUTING.md": "e3c703133a57ceb36aab6da33b6c2401830efab6",
+   "README.md": "fc22c07591e7ba703e1319f64259dabfaabcec81"
+  },
+  "pushed_at": "2026-12-02T22:34:26Z",
+  "ref": "main",
+  "repo": "fonoster/fonoster",
+  "safe": {
+   "findings": 5,
+   "partial": false,
+   "verdict": "danger"
+  },
+  "seed": "fonoster/fonoster",
+  "stars": 8184,
+  "url": "https://github.com/fonoster/fonoster"
+ },
+ "formbricks/formbricks": {
+  "archived": false,
+  "description": "The Open Source Qualtrics Alternative",
+  "good_first": {
+   "capped": false,
+   "label": "good first issue",
+   "open": 0
+  },
+  "license": "NOASSERTION",
+  "measured_on": "2026-12-04",
+  "outside_prs": {
+   "closed_sample": 100,
+   "merged": 87,
+   "outside": 32,
+   "since": "2026-11-24T09:20:46Z"
+  },
+  "policy_files": {
+   ".github/pull_request_template.md": "71aae5a11cfdf2a6aa5ac6c90a301cb8a351df8c",
+   "AGENTS.md": "380409fef7f7d4a195baa74b907b6d06c8d98a68",
+   "CLAUDE.md": "1b6ac66a4edca4f1a99ee8a3d2a3472622829382",
+   "CODE_OF_CONDUCT.md": "49d10baaace59e5946060feefe496ee7cef0bc79",
+   "CONTRIBUTING.md": "13e4eb4e5fdbfc438ee70fe16026befdcedf584c",
+   "README.md": "251685c7bff8f3325e9056b8ffdd7f824034ea7c",
+   "docs/README.md": "cf551ca52731b49de6acf3ec344b3c3c8cbd06ce"
+  },
+  "pushed_at": "2026-12-04T01:15:51Z",
+  "ref": "main",
+  "repo": "formbricks/formbricks",
+  "safe": {
+   "findings": 3,
+   "partial": true,
+   "verdict": "clear"
+  },
+  "seed": "formbricks/formbricks",
+  "stars": 13335,
+  "url": "https://github.com/formbricks/formbricks"
+ },
+ "formio/formio": {
+  "archived": false,
+  "description": "A Form and Data Management Platform for Progressive Web Applications.",
+  "good_first": {
+   "capped": false,
+   "label": null,
+   "open": 0
+  },
+  "license": "OSL-3.0",
+  "measured_on": "2026-12-04",
+  "outside_prs": {
+   "closed_sample": 100,
+   "merged": 59,
+   "outside": 56,
+   "since": "2025-06-06T17:57:56Z"
+  },
+  "policy_files": {
+   ".github/pull_request_template.md": "e2dcb99cd3dfd43204d1b30c9b33a0d6fb30918c",
+   "CLAUDE.md": "a1def2c5dea786b16a81d0d6459feadd4863147a",
+   "README.md": "f271d840799bd6204a5a613e51743d8cf8bc5e6d"
+  },
+  "pushed_at": "2026-11-18T18:59:37Z",
+  "ref": "main",
+  "repo": "formio/formio",
+  "safe": {
+   "findings": 0,
+   "partial": false,
+   "verdict": "clear"
+  },
+  "seed": "formio/formio",
+  "stars": 2326,
+  "url": "https://github.com/formio/formio"
+ },
+ "formkit/formkit": {
+  "archived": false,
+  "description": "The form framework for coding agents",
+  "good_first": {
+   "capped": false,
+   "label": null,
+   "open": 0
+  },
+  "license": "MIT",
+  "measured_on": "2026-12-04",
+  "outside_prs": {
+   "closed_sample": 100,
+   "merged": 95,
+   "outside": 10,
+   "since": "2025-12-16T18:36:44Z"
+  },
+  "policy_files": {
+   "CLAUDE.md": "fa904058a3877778b3b27785dc66762e979b3b3f",
+   "README.md": "ab078ab13a39b242d780652f6b3cb6eb8feee00c"
+  },
+  "pushed_at": "2026-11-24T05:31:47Z",
+  "ref": "master",
+  "repo": "formkit/formkit",
+  "safe": {
+   "findings": 8,
+   "partial": true,
+   "verdict": "danger"
+  },
+  "seed": "formkit/formkit",
+  "stars": 4786,
+  "url": "https://github.com/formkit/formkit"
+ },
+ "frappe/erpnext": {
+  "archived": false,
+  "description": "Free and Open Source Enterprise Resource Planning (ERP)",
+  "good_first": {
+   "capped": false,
+   "label": "good first issue",
+   "open": 3
+  },
+  "license": "GPL-3.0",
+  "measured_on": "2026-12-04",
+  "outside_prs": {
+   "closed_sample": 100,
+   "merged": 28,
+   "outside": 7,
+   "since": "2026-12-03T06:06:49Z"
+  },
+  "policy_files": {
+   ".github/CONTRIBUTING.md": "ba6aeff3028eb7d14dfb533c5f9020aeb7ca42e9",
+   ".github/PULL_REQUEST_TEMPLATE.md": "23727daaefc58d87afd3cf02f9e8f51571f5a3bc",
+   "CODE_OF_CONDUCT.md": "4a97d8bf976ff1c8cbbc223d4524a35632e59430",
+   "README.md": "bb7a8bc2c33033e506dc5c15469aaacfe31ceee5"
+  },
+  "pushed_at": "2026-12-03T22:05:58Z",
+  "ref": "develop",
+  "repo": "frappe/erpnext",
+  "safe": {
+   "findings": 1,
+   "partial": false,
+   "verdict": "clear"
+  },
+  "seed": "frappe/erpnext",
+  "stars": 41846,
+  "url": "https://github.com/frappe/erpnext"
+ },
+ "frigadehq/trench": {
+  "archived": false,
+  "description": "Trench — Open-Source Analytics Infrastructure. A single production-ready Docker image built on ClickHouse, Kafka, and Node.js for tracking events. Easily build product analytics dashboards, LLM RAGs, observability platforms, or any other analytics product.",
+  "good_first": {
+   "capped": false,
+   "label": "good first issue",
+   "open": 0
+  },
+  "license": "MIT",
+  "measured_on": "2026-12-04",
+  "outside_prs": {
+   "closed_sample": 36,
+   "merged": 33,
+   "outside": 33,
+   "since": "2024-10-24T06:42:40Z"
+  },
+  "policy_files": {
+   "README.md": "e9ff2434f9ea415357a2d4cbc51cca9eb6ef06ca"
+  },
+  "pushed_at": "2026-04-06T23:11:33Z",
+  "ref": "main",
+  "repo": "FrigadeHQ/trench",
+  "safe": {
+   "findings": 0,
+   "partial": false,
+   "verdict": "clear"
+  },
+  "seed": "FrigadeHQ/trench",
+  "stars": 1679,
+  "url": "https://github.com/FrigadeHQ/trench"
+ },
+ "linuxfoundation/crowd.dev": {
+  "archived": false,
+  "description": "LFX Community Data Platform (CDP)",
+  "good_first": {
+   "capped": false,
+   "label": "good first issue 🥂",
+   "open": 0
+  },
+  "license": "Apache-2.0",
+  "measured_on": "2026-12-04",
+  "outside_prs": {
+   "closed_sample": 100,
+   "merged": 98,
+   "outside": 83,
+   "since": "2026-11-20T15:23:13Z"
+  },
+  "policy_files": {
+   ".github/PULL_REQUEST_TEMPLATE.md": "87d4288ee99b088fd005734c4b4d74004f77161c",
+   "AGENTS.md": "9b7e2e304ad96f16ec4463f0e92139fe48ef905a",
+   "CONTRIBUTING.md": "05e93c5477e7b4d424324a47f3e36c9de2ff3987",
+   "README.md": "14cc1fd9ebf8d54078d995bb615fb32e5b8d98e7"
+  },
+  "pushed_at": "2026-12-03T22:52:04Z",
+  "ref": "main",
+  "repo": "linuxfoundation/crowd.dev",
+  "safe": {
+   "findings": 3,
+   "partial": true,
+   "verdict": "danger"
+  },
+  "seed": "CrowdDotDev/crowd.dev",
+  "stars": 3379,
+  "url": "https://github.com/linuxfoundation/crowd.dev"
  },
  "mattermost-community/focalboard": {
   "archived": false,
@@ -202,6 +2015,41 @@
   "seed": "mattermost/focalboard",
   "stars": 26582,
   "url": "https://github.com/mattermost-community/focalboard"
+ },
+ "mnfst/llm-gateway": {
+  "archived": false,
+  "description": "Open Source LLM Gateway 🦚",
+  "good_first": {
+   "capped": false,
+   "label": "good first issue",
+   "open": 0
+  },
+  "license": "MIT",
+  "measured_on": "2026-12-04",
+  "outside_prs": {
+   "closed_sample": 100,
+   "merged": 88,
+   "outside": 27,
+   "since": "2026-10-09T08:20:15Z"
+  },
+  "policy_files": {
+   "AGENTS.md": "9c0fac8aa20a2320cb6a3d7fb8ef499ad94dd252",
+   "CLAUDE.md": "128f71d55801431aec05457a80a1707d9fcdfa95",
+   "CODE_OF_CONDUCT.md": "e3f5796fff7859339bca529949952d68e5f494c2",
+   "CONTRIBUTING.md": "d5762ad97f50d1c5c40ccfddbac2194054525baa",
+   "README.md": "1216e2dd2703f452d53f8aa34bca2dd692774b7e"
+  },
+  "pushed_at": "2026-12-03T14:43:24Z",
+  "ref": "main",
+  "repo": "mnfst/llm-gateway",
+  "safe": {
+   "findings": 8,
+   "partial": false,
+   "verdict": "danger"
+  },
+  "seed": "casejs/case",
+  "stars": 7674,
+  "url": "https://github.com/mnfst/llm-gateway"
  },
  "n8n-io/n8n": {
   "archived": false,
@@ -239,6 +2087,40 @@
   "seed": "n8n-io/n8n",
   "stars": 212906,
   "url": "https://github.com/n8n-io/n8n"
+ },
+ "ory/polis": {
+  "archived": false,
+  "description": "Streamline your web application's authentication with Polis, an SSO service supporting SAML and OpenID Connect protocols. Beyond enterprise-grade Single Sign-On, it also supports Directory Sync via the SCIM 2.0 protocol for automatic user and group provisioning/de-provisioning.",
+  "good_first": {
+   "capped": false,
+   "label": "good first issue",
+   "open": 3
+  },
+  "license": "Apache-2.0",
+  "measured_on": "2026-12-04",
+  "outside_prs": {
+   "closed_sample": 100,
+   "merged": 18,
+   "outside": 0,
+   "since": "2025-05-28T21:52:30Z"
+  },
+  "policy_files": {
+   ".github/pull_request_template.md": "817d26a2eb7f3edbc489639e54486dfcff364da8",
+   "CODE_OF_CONDUCT.md": "fc7d9bc2a929e1ab7b3637e2f15a63287ebc32f3",
+   "CONTRIBUTING.md": "2e5f436639cbc24e4ae86f554e8f6b97b1216117",
+   "README.md": "17f7b26e0568cbb5cc31d13fca27bff8c472c76f"
+  },
+  "pushed_at": "2026-07-27T21:17:28Z",
+  "ref": "main",
+  "repo": "ory/polis",
+  "safe": {
+   "findings": 1,
+   "partial": false,
+   "verdict": "clear"
+  },
+  "seed": "boxyhq/jackson",
+  "stars": 2272,
+  "url": "https://github.com/ory/polis"
  },
  "outline/outline": {
   "archived": false,
@@ -305,6 +2187,40 @@
   "seed": "PipedreamHQ/pipedream",
   "stars": 11809,
   "url": "https://github.com/PipedreamHQ/pipedream"
+ },
+ "redpanda-data/connect": {
+  "archived": false,
+  "description": "Fancy stream processing made operationally mundane",
+  "good_first": {
+   "capped": false,
+   "label": "good first issue",
+   "open": 1
+  },
+  "license": null,
+  "measured_on": "2026-12-04",
+  "outside_prs": {
+   "closed_sample": 100,
+   "merged": 76,
+   "outside": 67,
+   "since": "2026-11-04T10:49:52Z"
+  },
+  "policy_files": {
+   "CLAUDE.md": "626a855219abdc0dab2849871f3376082e7da3e8",
+   "CONTRIBUTING.md": "64ab113937e28d3a9213940483977e0ce3bcfb68",
+   "README.md": "017e537df48775fd9bce0c7162d4256073e98f77",
+   "docs/README.md": "6a16a636bd26ed485c21505c70a67ae5f609a04d"
+  },
+  "pushed_at": "2026-12-03T22:37:31Z",
+  "ref": "main",
+  "repo": "redpanda-data/connect",
+  "safe": {
+   "findings": 0,
+   "partial": false,
+   "verdict": "clear"
+  },
+  "seed": "benthosdev/benthos",
+  "stars": 8821,
+  "url": "https://github.com/redpanda-data/connect"
  },
  "temporalio/temporal": {
   "archived": false,
