@@ -2,7 +2,7 @@
 
 Open source alternatives to the apps you know, and whether they welcome your AI assisted pull request.
 
-It starts small: 11 projects measured so far, and no AI rule is shown until a person has checked it. For each
+It starts small: more projects are measured each day, and no AI rule is shown until a person has checked it. For each
 project the directory shows:
 
 1. What it is an alternative to (Notion, Zapier, Firebase and the rest of a 213 project seed list).
@@ -15,7 +15,7 @@ The same checks run from your terminal and from your agent with the `knockfirst`
 
 ## The directory
 
-Live at https://dio77799.github.io/knockfirst/. It is updated every Monday.
+Live at https://dio77799.github.io/knockfirst/. It is updated every day.
 
 The site lives in [`site/`](site/) and reads `site/data.json`. To see it locally:
 

@@ -1,9 +1,9 @@
-# Weekly measurement of the directory. Reads public repos over the GitHub API with this repo's GITHUB_TOKEN
+# Daily measurement of the directory. Reads public repos over the GitHub API with this repo's GITHUB_TOKEN
 # (1,000 requests per hour per repo), one request at a time, with ETag. Writes only to this repo.
 name: directory
 on:
   schedule:
-    - cron: "17 6 * * 1"
+    - cron: "17 6 * * *"
   workflow_dispatch:
     inputs:
       part:
