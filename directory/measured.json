@@ -681,6 +681,39 @@
   "stars": 8890,
   "url": "https://github.com/BuilderIO/builder"
  },
+ "buildship-ai/rowy": {
+  "archived": false,
+  "description": "Low-code backend platform. Manage database on spreadsheet-like UI and build cloud functions workflows in JS/TS, all in your browser.",
+  "good_first": {
+   "capped": false,
+   "label": "good first issue",
+   "open": 7
+  },
+  "license": "NOASSERTION",
+  "measured_on": "2026-12-04",
+  "outside_prs": {
+   "closed_sample": 100,
+   "merged": 68,
+   "outside": 55,
+   "since": "2023-06-01T14:07:56Z"
+  },
+  "policy_files": {
+   "CODE_OF_CONDUCT.md": "ae8fde617338312791b9465dd3699b857b568926",
+   "CONTRIBUTING.md": "c5187a368acb9954acb34e4f78554c443026e331",
+   "README.md": "afd3e770cd9601fe0ddf9dfc66f9eecbb5b84188"
+  },
+  "pushed_at": "2024-11-23T19:46:34Z",
+  "ref": "main",
+  "repo": "buildship-ai/rowy",
+  "safe": {
+   "findings": 1,
+   "partial": false,
+   "verdict": "clear"
+  },
+  "seed": "rowyio/rowy",
+  "stars": 6843,
+  "url": "https://github.com/buildship-ai/rowy"
+ },
  "calcom/cal.diy": {
   "archived": false,
   "description": "Scheduling infrastructure for absolutely everyone.",
@@ -1541,6 +1574,37 @@
   "seed": "Dolibarr/dolibarr",
   "stars": 7923,
   "url": "https://github.com/Dolibarr/dolibarr"
+ },
+ "dubinc/dub.link": {
+  "archived": false,
+  "description": "The modern link attribution platform. Loved by world-class engineering teams at Twilio, Zillow, Jobber, Vercel, Raycast, and more.",
+  "good_first": {
+   "capped": false,
+   "label": "good first issue",
+   "open": 0
+  },
+  "license": "NOASSERTION",
+  "measured_on": "2026-12-04",
+  "outside_prs": {
+   "closed_sample": 100,
+   "merged": 82,
+   "outside": 0,
+   "since": "2026-10-12T22:27:42Z"
+  },
+  "policy_files": {
+   "README.md": "28d8342acee565712b50f3d5856dc584f7681992"
+  },
+  "pushed_at": "2026-12-03T20:32:59Z",
+  "ref": "main",
+  "repo": "dubinc/dub.link",
+  "safe": {
+   "findings": 0,
+   "partial": false,
+   "verdict": "clear"
+  },
+  "seed": "steven-tey/dub",
+  "stars": 25254,
+  "url": "https://github.com/dubinc/dub.link"
  },
  "dyrector-io/dyrectorio": {
   "archived": false,
@@ -2909,6 +2973,41 @@
   "stars": 3811,
   "url": "https://github.com/LimeSurvey/LimeSurvey"
  },
+ "linode/apl-core": {
+  "archived": false,
+  "description": "App Platform for Linode Kubernetes Engine",
+  "good_first": {
+   "capped": false,
+   "label": "good first issue",
+   "open": 0
+  },
+  "license": "Apache-2.0",
+  "measured_on": "2026-12-04",
+  "outside_prs": {
+   "closed_sample": 100,
+   "merged": 70,
+   "outside": 60,
+   "since": "2026-10-26T16:01:10Z"
+  },
+  "policy_files": {
+   ".github/pull_request_template.md": "bf957e4a5ca653804198e8ff9c4b75ed56c9589d",
+   "README.md": "ce13f85a893bf0f3645ae67885878448e7f7438d",
+   "docs/CODE_OF_CONDUCT.md": "a5833d79909891ec19b1e1eb32c961867cc8c9c3",
+   "docs/CONTRIBUTING.md": "f57189eb57233bf077a5c421f45efe23de0624b0",
+   "docs/README.md": "118a45b252e558049ece0d37c9c653a3f8c25f49"
+  },
+  "pushed_at": "2026-12-03T14:59:44Z",
+  "ref": "main",
+  "repo": "linode/apl-core",
+  "safe": {
+   "findings": 2,
+   "partial": false,
+   "verdict": "clear"
+  },
+  "seed": "redkubes/otomi-core",
+  "stars": 2253,
+  "url": "https://github.com/linode/apl-core"
+ },
  "linuxfoundation/crowd.dev": {
   "archived": false,
   "description": "LFX Community Data Platform (CDP)",
@@ -3972,6 +4071,211 @@
   "stars": 76028,
   "url": "https://github.com/openbq-org/OpenBB"
  },
+ "openreplay/openreplay": {
+  "archived": false,
+  "description": "Session replay, cobrowsing and product analytics you can self-host. Best for reproducing issues and iterating on your product.",
+  "good_first": {
+   "capped": false,
+   "label": "good-first-issue",
+   "open": 5
+  },
+  "license": "NOASSERTION",
+  "measured_on": "2026-12-04",
+  "outside_prs": {
+   "closed_sample": 100,
+   "merged": 85,
+   "outside": 75,
+   "since": "2026-11-20T11:34:14Z"
+  },
+  "policy_files": {
+   "CODE_OF_CONDUCT.md": "105f305c523d67902c70d81343a9e6cf83a8274b",
+   "CONTRIBUTING.md": "0ef04b9ad80f4454023846dcf93b26ed682778b9",
+   "README.md": "964d4d6182d2d6299cbc50e3f1a4dda418b2fe7b"
+  },
+  "pushed_at": "2026-12-04T03:29:39Z",
+  "ref": "main",
+  "repo": "openreplay/openreplay",
+  "safe": {
+   "findings": 1,
+   "partial": false,
+   "verdict": "clear"
+  },
+  "seed": "openreplay/openreplay",
+  "stars": 13228,
+  "url": "https://github.com/openreplay/openreplay"
+ },
+ "openstatushq/openstatus": {
+  "archived": false,
+  "description": "Open-source status page, incident response and uptime monitoring",
+  "good_first": {
+   "capped": false,
+   "label": "good first issue",
+   "open": 2
+  },
+  "license": "AGPL-3.0",
+  "measured_on": "2026-12-04",
+  "outside_prs": {
+   "closed_sample": 100,
+   "merged": 96,
+   "outside": 4,
+   "since": "2026-11-11T18:06:41Z"
+  },
+  "policy_files": {
+   "AGENTS.md": "64027c1f3c08b3e9b73ca7b72294911748f0f9b2",
+   "CLAUDE.md": "9adc9514580d708d883fe795b98bd1a4bc45078f",
+   "CONTRIBUTING.md": "df9eb12da5b39fa4f1487737a09264cf1e0c67c5",
+   "README.md": "c39167777d2b14a97c8ee29d711396524953bef4"
+  },
+  "pushed_at": "2026-12-03T20:39:16Z",
+  "ref": "main",
+  "repo": "openstatusHQ/openstatus",
+  "safe": {
+   "findings": 1,
+   "partial": true,
+   "verdict": "danger"
+  },
+  "seed": "openstatusHQ/openstatus",
+  "stars": 9296,
+  "url": "https://github.com/openstatusHQ/openstatus"
+ },
+ "openvidu/openvidu": {
+  "archived": false,
+  "description": "OpenVidu Platform: self-hosted real-time video and audio for your apps, built on LiveKit and mediasoup",
+  "good_first": {
+   "capped": false,
+   "label": null,
+   "open": 0
+  },
+  "license": "Apache-2.0",
+  "measured_on": "2026-12-04",
+  "outside_prs": {
+   "closed_sample": 100,
+   "merged": 88,
+   "outside": 24,
+   "since": "2026-09-07T14:58:47Z"
+  },
+  "policy_files": {
+   "CONTRIBUTING.md": "f8d68b77afb88df410a79c16c49e41707befb384",
+   "README.md": "be9665c8e59855ddc9a1290746c89bb8643e247d"
+  },
+  "pushed_at": "2026-12-03T23:54:31Z",
+  "ref": "master",
+  "repo": "OpenVidu/openvidu",
+  "safe": {
+   "findings": 1,
+   "partial": false,
+   "verdict": "clear"
+  },
+  "seed": "OpenVidu/openvidu",
+  "stars": 2150,
+  "url": "https://github.com/OpenVidu/openvidu"
+ },
+ "opf/openproject": {
+  "archived": false,
+  "description": "OpenProject is the leading open source project management software for product, project and portfolio management. A powerful Jira alternative with agile planning, issue tracking, roadmaps, Gantt charts, time tracking, collaboration features, and more. Available on premises or in the cloud. ⭐ Star us on GitHub",
+  "good_first": {
+   "capped": false,
+   "label": null,
+   "open": 0
+  },
+  "license": "GPL-3.0",
+  "measured_on": "2026-12-04",
+  "outside_prs": {
+   "closed_sample": 100,
+   "merged": 80,
+   "outside": 47,
+   "since": "2026-11-30T08:51:47Z"
+  },
+  "policy_files": {
+   ".github/pull_request_template.md": "cdb65a4cb92cf46e0da3eabd4dc1c682350e3ee7",
+   "AGENTS.md": "2534bd879b7b986613ae5a6fb73b36912434c440",
+   "CLAUDE.md": "47dc3e3d863cfb5727b87d785d09abf9743c0a72",
+   "CODE_OF_CONDUCT.md": "7f42a238b62c800906b712f469acc595de4e236f",
+   "CONTRIBUTING.md": "4776bc144fd3be5ce4367199367b2ef6288ef61f",
+   "README.md": "f077258f783efe3cb64272eb3bb526f240a49f15",
+   "docs/README.md": "9da7d79edfccc6dd68a271fc94c3d36746fd6e8d"
+  },
+  "pushed_at": "2026-12-04T03:39:20Z",
+  "ref": "dev",
+  "repo": "opf/openproject",
+  "safe": {
+   "findings": 7,
+   "partial": true,
+   "verdict": "clear"
+  },
+  "seed": "opf/openproject",
+  "stars": 17966,
+  "url": "https://github.com/opf/openproject"
+ },
+ "orchest/orchest": {
+  "archived": true,
+  "description": "Build data pipelines, the easy way 🛠️",
+  "good_first": {
+   "capped": false,
+   "label": "good first issue",
+   "open": 7
+  },
+  "license": "Apache-2.0",
+  "measured_on": "2026-12-04",
+  "outside_prs": {
+   "closed_sample": 100,
+   "merged": 95,
+   "outside": 14,
+   "since": "2022-11-07T13:44:29Z"
+  },
+  "policy_files": {
+   ".github/pull_request_template.md": "c48a08bd5027625c014d1287426e7052de6f9384",
+   "CODE_OF_CONDUCT.md": "263e73e59270f82ad70d3571d0a905cf6b94511e",
+   "CONTRIBUTING.md": "38a6881ef2f49fb14981c33162203109ee9a8079",
+   "README.md": "abb453646b4eac59b372faff0a15de4f8f065cfa"
+  },
+  "pushed_at": "2023-06-06T09:48:26Z",
+  "ref": "master",
+  "repo": "orchest/orchest",
+  "safe": {
+   "findings": 1,
+   "partial": false,
+   "verdict": "clear"
+  },
+  "seed": "orchest/orchest",
+  "stars": 4128,
+  "url": "https://github.com/orchest/orchest"
+ },
+ "ory/kratos": {
+  "archived": false,
+  "description": "Headless cloud-native authentication and identity management written in Go. Scales to a billion+ users. Replace Homegrown, Auth0, Okta, Firebase with better UX and DX. Passkeys, Social Sign In, OIDC, Magic Link, Multi-Factor Auth, SMS, SAML, TOTP, and more. Runs everywhere, runs best on Ory Network. ",
+  "good_first": {
+   "capped": false,
+   "label": "good first issue",
+   "open": 2
+  },
+  "license": "Apache-2.0",
+  "measured_on": "2026-12-04",
+  "outside_prs": {
+   "closed_sample": 100,
+   "merged": 46,
+   "outside": 4,
+   "since": "2025-03-06T10:33:04Z"
+  },
+  "policy_files": {
+   ".github/pull_request_template.md": "32c141fd6f3f8247b46efc48e84223c60cca60a2",
+   "CODE_OF_CONDUCT.md": "fc7d9bc2a929e1ab7b3637e2f15a63287ebc32f3",
+   "CONTRIBUTING.md": "6302de7fba83bce9454e8e5262f1181dc5c5c01c",
+   "README.md": "837e3c6f4c07b7b786139ffaba9e23dd19260649",
+   "docs/README.md": "4bb7caaa529adfb22f6c36f94ce760b19a411b64"
+  },
+  "pushed_at": "2026-07-29T09:30:37Z",
+  "ref": "master",
+  "repo": "ory/kratos",
+  "safe": {
+   "findings": 0,
+   "partial": false,
+   "verdict": "clear"
+  },
+  "seed": "ory/kratos",
+  "stars": 14024,
+  "url": "https://github.com/ory/kratos"
+ },
  "ory/polis": {
   "archived": false,
   "description": "Streamline your web application's authentication with Polis, an SSO service supporting SAML and OpenID Connect protocols. Beyond enterprise-grade Single Sign-On, it also supports Directory Sync via the SCIM 2.0 protocol for automatic user and group provisioning/de-provisioning.",
@@ -4006,6 +4310,41 @@
   "stars": 2272,
   "url": "https://github.com/ory/polis"
  },
+ "osohq/oso": {
+  "archived": true,
+  "description": "Legacy Oso open source library (archived)",
+  "good_first": {
+   "capped": false,
+   "label": "good first issue",
+   "open": 2
+  },
+  "license": "Apache-2.0",
+  "measured_on": "2026-12-04",
+  "outside_prs": {
+   "closed_sample": 100,
+   "merged": 75,
+   "outside": 55,
+   "since": "2022-06-13T15:24:38Z"
+  },
+  "policy_files": {
+   ".github/pull_request_template.md": "5c255c0cc3a25dd1a2d28f3034d6f3b571f442c3",
+   "CODE_OF_CONDUCT.md": "43127a86ec05c9b4e666819a38710ef2bdcd159e",
+   "CONTRIBUTING.md": "9ae02fc9aad018a7317ca2938db4bf206e1b17a0",
+   "README.md": "e9c89ab557b42df3538b22c7364dc41921da7d4d",
+   "docs/README.md": "86ba8ed20d8a25860eadca9d98302bc5f5944a5f"
+  },
+  "pushed_at": "2026-10-22T23:38:04Z",
+  "ref": "main",
+  "repo": "osohq/oso",
+  "safe": {
+   "findings": 0,
+   "partial": false,
+   "verdict": "clear"
+  },
+  "seed": "osohq/oso",
+  "stars": 3480,
+  "url": "https://github.com/osohq/oso"
+ },
  "outline/outline": {
   "archived": false,
   "description": "The fastest knowledge base for growing teams. Beautiful, realtime collaborative, feature packed, and markdown compatible.",
@@ -4038,6 +4377,312 @@
   "seed": "outline/outline",
   "stars": 41455,
   "url": "https://github.com/outline/outline"
+ },
+ "owncloud/core": {
+  "archived": false,
+  "description": ":cloud: ownCloud web server core (Files, DAV, etc.)",
+  "good_first": {
+   "capped": false,
+   "label": null,
+   "open": 0
+  },
+  "license": "AGPL-3.0",
+  "measured_on": "2026-12-04",
+  "outside_prs": {
+   "closed_sample": 100,
+   "merged": 94,
+   "outside": 38,
+   "since": "2026-10-05T02:40:59Z"
+  },
+  "policy_files": {
+   ".github/CONTRIBUTING.md": "a03d445c8a0b5c5729b247dae16cc439d1584379",
+   ".github/PULL_REQUEST_TEMPLATE.md": "06f843d945e357a9ee5c488413e82bffae5bda75",
+   "AGENTS.md": "809d0dc9de872429f2c665e541ca9ce7308cd549",
+   "CLAUDE.md": "47dc3e3d863cfb5727b87d785d09abf9743c0a72",
+   "CODE_OF_CONDUCT.md": "ce144bf1fa06e26d5b4f8c0fbb0eb9b22cda60bc",
+   "CONTRIBUTING.md": "65c99156de963c0be65436e3af8607bd8c98897c",
+   "README.md": "9ccf295e569452b33763fcb1911d47fde7d606d1"
+  },
+  "pushed_at": "2026-11-30T04:38:33Z",
+  "ref": "master",
+  "repo": "owncloud/core",
+  "safe": {
+   "findings": 0,
+   "partial": false,
+   "verdict": "clear"
+  },
+  "seed": "owncloud/core",
+  "stars": 8853,
+  "url": "https://github.com/owncloud/core"
+ },
+ "padloc/padloc": {
+  "archived": false,
+  "description": "A modern, open source password manager for individuals and teams.",
+  "good_first": {
+   "capped": false,
+   "label": null,
+   "open": 0
+  },
+  "license": "NOASSERTION",
+  "measured_on": "2026-12-04",
+  "outside_prs": {
+   "closed_sample": 100,
+   "merged": 66,
+   "outside": 33,
+   "since": "2022-09-20T13:56:16Z"
+  },
+  "policy_files": {
+   "AGENTS.md": "884796d71509d2322b89c2017749b294b8c6fb39",
+   "README.md": "becc6df6d0f845e7802ea0ea6ede92e787a4412b"
+  },
+  "pushed_at": "2026-12-03T15:37:14Z",
+  "ref": "main",
+  "repo": "padloc/padloc",
+  "safe": {
+   "findings": 1,
+   "partial": false,
+   "verdict": "clear"
+  },
+  "seed": "padloc/padloc",
+  "stars": 2949,
+  "url": "https://github.com/padloc/padloc"
+ },
+ "papercups-io/papercups": {
+  "archived": false,
+  "description": "Open-source live customer chat",
+  "good_first": {
+   "capped": false,
+   "label": "good first issue",
+   "open": 6
+  },
+  "license": "MIT",
+  "measured_on": "2026-12-04",
+  "outside_prs": {
+   "closed_sample": 100,
+   "merged": 90,
+   "outside": 12,
+   "since": "2021-05-12T12:48:44Z"
+  },
+  "policy_files": {
+   ".github/pull_request_template.md": "c494e2cd66ce86fd4710eab3802777bb98fd613f",
+   "CODE_OF_CONDUCT.md": "6e840cbc4dc0dfae24414aad381eb5d7d6152b68",
+   "CONTRIBUTING.md": "73f1274b5afdcee5edf64b4ca32d08ea47fc3793",
+   "README.md": "e09a73346d2263d1a0928a34b1b1082ff42a688d"
+  },
+  "pushed_at": "2024-02-15T05:21:47Z",
+  "ref": "master",
+  "repo": "papercups-io/papercups",
+  "safe": {
+   "findings": 0,
+   "partial": false,
+   "verdict": "clear"
+  },
+  "seed": "papercups-io/papercups",
+  "stars": 6120,
+  "url": "https://github.com/papercups-io/papercups"
+ },
+ "passbolt/passbolt_api": {
+  "archived": false,
+  "description": "Passbolt Community Edition (CE) API. The JSON API for the open source password manager for teams!",
+  "good_first": {
+   "capped": false,
+   "label": null,
+   "open": 0
+  },
+  "license": "AGPL-3.0",
+  "measured_on": "2026-12-04",
+  "outside_prs": {
+   "closed_sample": 100,
+   "merged": 18,
+   "outside": 17,
+   "since": "2017-08-14T17:07:09Z"
+  },
+  "policy_files": {
+   ".github/PULL_REQUEST_TEMPLATE.md": "2db605dd6f14b775a5294220a36d2b1ef9e40689",
+   "CLAUDE.md": "5d6d5c09e691bdaeee25e75fa7e3c365fb2b7a66",
+   "CONTRIBUTING.md": "ea65b3d534aab84ee064d3890ecea2f0c97f36aa",
+   "README.md": "05ecfc7ed8c512a4b2689a353a27601d38b38478"
+  },
+  "pushed_at": "2026-11-12T11:21:48Z",
+  "ref": "master",
+  "repo": "passbolt/passbolt_api",
+  "safe": {
+   "findings": 0,
+   "partial": false,
+   "verdict": "clear"
+  },
+  "seed": "passbolt/passbolt_api",
+  "stars": 6265,
+  "url": "https://github.com/passbolt/passbolt_api"
+ },
+ "penpot/penpot": {
+  "archived": false,
+  "description": "Penpot: The open-source design platform for Product teams that need scalable collaboration.",
+  "good_first": {
+   "capped": false,
+   "label": "good first issue",
+   "open": 2
+  },
+  "license": "MPL-2.0",
+  "measured_on": "2026-12-04",
+  "outside_prs": {
+   "closed_sample": 100,
+   "merged": 97,
+   "outside": 44,
+   "since": "2026-11-24T06:31:16Z"
+  },
+  "policy_files": {
+   ".github/PULL_REQUEST_TEMPLATE.md": "e18d04e87dfb23299bd7e61b87e04a1fe2e291e2",
+   "AGENTS.md": "7eb57ea4a7b937d96decc29b427e55748eb6ab31",
+   "CODE_OF_CONDUCT.md": "0ab00a3370322088c1689162c186ab73decb8ca9",
+   "CONTRIBUTING.md": "66e393892cb6604186880d85ae03e44851fc7437",
+   "README.md": "f8272e038088bb7a44ff0b77621a0ca037df725a",
+   "docs/README.md": "caf7b226d71e9b854a8decebc9931f08717517df"
+  },
+  "pushed_at": "2026-12-04T03:16:29Z",
+  "ref": "develop",
+  "repo": "penpot/penpot",
+  "safe": {
+   "findings": 3,
+   "partial": true,
+   "verdict": "caution"
+  },
+  "seed": "penpot/penpot",
+  "stars": 63127,
+  "url": "https://github.com/penpot/penpot"
+ },
+ "pentacent/keila": {
+  "archived": false,
+  "description": "Open Source Newsletter Tool.",
+  "good_first": {
+   "capped": false,
+   "label": "good first issue",
+   "open": 5
+  },
+  "license": "AGPL-3.0",
+  "measured_on": "2026-12-04",
+  "outside_prs": {
+   "closed_sample": 100,
+   "merged": 75,
+   "outside": 75,
+   "since": "2023-01-12T12:34:51Z"
+  },
+  "policy_files": {
+   "CONTRIBUTING.md": "c29150fd2d32df47f43f9382ca75fd3d7f9b90c3",
+   "README.md": "e5674e371b9b5dd4772c1a2ef12fbb5cb8b3937f"
+  },
+  "pushed_at": "2026-12-02T19:18:08Z",
+  "ref": "main",
+  "repo": "pentacent/keila",
+  "safe": {
+   "findings": 1,
+   "partial": false,
+   "verdict": "clear"
+  },
+  "seed": "pentacent/keila",
+  "stars": 2276,
+  "url": "https://github.com/pentacent/keila"
+ },
+ "peppermint-lab/peppermint": {
+  "archived": true,
+  "description": "An open source issue management & help desk solution. A zendesk & jira alternative",
+  "good_first": {
+   "capped": false,
+   "label": "good first issue",
+   "open": 2
+  },
+  "license": "NOASSERTION",
+  "measured_on": "2026-12-04",
+  "outside_prs": {
+   "closed_sample": 100,
+   "merged": 78,
+   "outside": 40,
+   "since": "2024-02-27T09:29:40Z"
+  },
+  "policy_files": {
+   "README.md": "da38e5ae6cb431cfc0dedc68ad6b0bebc25a22a1"
+  },
+  "pushed_at": "2025-09-21T10:59:09Z",
+  "ref": "main",
+  "repo": "Peppermint-Lab/peppermint",
+  "safe": {
+   "findings": 0,
+   "partial": false,
+   "verdict": "clear"
+  },
+  "seed": "Peppermint-Lab/peppermint",
+  "stars": 3157,
+  "url": "https://github.com/Peppermint-Lab/peppermint"
+ },
+ "permitio/opal": {
+  "archived": false,
+  "description": "Policy and data administration, distribution, and real-time updates on top of Policy Agents (OPA, Cedar, ...)",
+  "good_first": {
+   "capped": false,
+   "label": "good first issue",
+   "open": 2
+  },
+  "license": "Apache-2.0",
+  "measured_on": "2026-12-04",
+  "outside_prs": {
+   "closed_sample": 100,
+   "merged": 50,
+   "outside": 41,
+   "since": "2026-03-31T08:49:20Z"
+  },
+  "policy_files": {
+   ".github/pull_request_template.md": "7ac9d1490be5db18b217033be2316e7a0f877bd5",
+   "CODE_OF_CONDUCT.md": "9368594f6bff8a0ed13abc37622f3e4598111aae",
+   "CONTRIBUTING.md": "66624a6ddc5c721a9661d5d1461d27688ee4a6c8",
+   "README.md": "b0cd1f38d74c5726f5ec02c7e39f5f11468614a4"
+  },
+  "pushed_at": "2026-11-30T18:18:03Z",
+  "ref": "master",
+  "repo": "permitio/opal",
+  "safe": {
+   "findings": 0,
+   "partial": false,
+   "verdict": "clear"
+  },
+  "seed": "permitio/opal",
+  "stars": 5530,
+  "url": "https://github.com/permitio/opal"
+ },
+ "pingcap/tidb": {
+  "archived": false,
+  "description": "TiDB is built for agentic workloads that grow unpredictably, with ACID guarantees and native support for transactions, analytics, and vector search. No data silos. No noisy neighbors. No infrastructure ceiling.",
+  "good_first": {
+   "capped": false,
+   "label": null,
+   "open": 0
+  },
+  "license": "Apache-2.0",
+  "measured_on": "2026-12-04",
+  "outside_prs": {
+   "closed_sample": 100,
+   "merged": 87,
+   "outside": 58,
+   "since": "2026-11-24T08:26:50Z"
+  },
+  "policy_files": {
+   ".github/pull_request_template.md": "251b45f4aa5f3c3543a571069dfd7e6a44d16ad5",
+   "AGENTS.md": "7d8324ee28fbd0a7c9b300d3170b145ba1030aac",
+   "CLAUDE.md": "43c994c2d3617f947bcb5adf1933e21dabe46bb5",
+   "CODE_OF_CONDUCT.md": "80faad044a2596c76808d30a575a72198997b88e",
+   "CONTRIBUTING.md": "ceec155ecbe96be50be88cbf3ac932122e6376e4",
+   "README.md": "11b967a80bf823b4f28a5b11167102de50185156"
+  },
+  "pushed_at": "2026-12-04T03:47:14Z",
+  "ref": "master",
+  "repo": "pingcap/tidb",
+  "safe": {
+   "findings": 0,
+   "partial": true,
+   "verdict": "clear"
+  },
+  "seed": "pingcap/tidb",
+  "stars": 40804,
+  "url": "https://github.com/pingcap/tidb"
  },
  "pipedreamhq/pipedream": {
   "archived": false,
@@ -4072,6 +4717,457 @@
   "stars": 11809,
   "url": "https://github.com/PipedreamHQ/pipedream"
  },
+ "plasmicapp/plasmic": {
+  "archived": false,
+  "description": "Visual builder for React. Build apps, websites, and content. Integrate with your codebase.",
+  "good_first": {
+   "capped": false,
+   "label": "good first issue",
+   "open": 0
+  },
+  "license": "MIT",
+  "measured_on": "2026-12-04",
+  "outside_prs": {
+   "closed_sample": 79,
+   "merged": 4,
+   "outside": 4,
+   "since": "2021-02-18T23:38:25Z"
+  },
+  "policy_files": {
+   "AGENTS.md": "b3e7dab52761f1656ead70274a731e00821e67cd",
+   "CONTRIBUTING.md": "079e5464e0f4954436658788290d56590c80307c",
+   "README.md": "b18970ab9e93ee839b6504789d8e0be77bec666b"
+  },
+  "pushed_at": "2026-12-03T23:00:20Z",
+  "ref": "master",
+  "repo": "plasmicapp/plasmic",
+  "safe": {
+   "findings": 1,
+   "partial": false,
+   "verdict": "clear"
+  },
+  "seed": "plasmicapp/plasmic",
+  "stars": 7190,
+  "url": "https://github.com/plasmicapp/plasmic"
+ },
+ "plausible/analytics": {
+  "archived": false,
+  "description": "Open source, privacy-first web analytics. Lightweight, cookie-free Google Analytics alternative. Self-hosted or cloud.",
+  "good_first": {
+   "capped": false,
+   "label": "good first issue",
+   "open": 0
+  },
+  "license": "AGPL-3.0",
+  "measured_on": "2026-12-04",
+  "outside_prs": {
+   "closed_sample": 100,
+   "merged": 90,
+   "outside": 50,
+   "since": "2026-11-04T09:17:41Z"
+  },
+  "policy_files": {
+   ".github/PULL_REQUEST_TEMPLATE.md": "47ded27aa24e7bd82eff493c0dc5dc2421f6737b",
+   "CODE_OF_CONDUCT.md": "6d726e4f024f70412646b28008490973c553f7c3",
+   "CONTRIBUTING.md": "dca7a3974d1f3cd16a32322aacf494b0ad839dff",
+   "README.md": "6320d91e4b69b40da0c6a5433a258bf23e0f51ce"
+  },
+  "pushed_at": "2026-12-03T23:42:17Z",
+  "ref": "master",
+  "repo": "plausible/analytics",
+  "safe": {
+   "findings": 0,
+   "partial": false,
+   "verdict": "clear"
+  },
+  "seed": "plausible/analytics",
+  "stars": 29998,
+  "url": "https://github.com/plausible/analytics"
+ },
+ "ploomber/ploomber": {
+  "archived": true,
+  "description": "The fastest ⚡️ way to build data pipelines. Develop iteratively, deploy anywhere. ☁️",
+  "good_first": {
+   "capped": false,
+   "label": "good first issue",
+   "open": 9
+  },
+  "license": "Apache-2.0",
+  "measured_on": "2026-12-04",
+  "outside_prs": {
+   "closed_sample": 100,
+   "merged": 72,
+   "outside": 71,
+   "since": "2022-08-23T20:34:24Z"
+  },
+  "policy_files": {
+   ".github/pull_request_template.md": "e32dc1efe6b5dbd43acb8b124ca9cab09e8828d2",
+   "CONTRIBUTING.md": "2f02f428b017a62c03d72ea1d5d9ffb48717fdcf",
+   "README.md": "bbb1470f2640917989a17963540e63038eebc052",
+   "doc/CONTRIBUTING.md": "44733219262b97c7d2e6385ece5b4eb019b83133"
+  },
+  "pushed_at": "2025-05-29T22:02:03Z",
+  "ref": "master",
+  "repo": "ploomber/ploomber",
+  "safe": {
+   "findings": 0,
+   "partial": false,
+   "verdict": "clear"
+  },
+  "seed": "ploomber/ploomber",
+  "stars": 3617,
+  "url": "https://github.com/ploomber/ploomber"
+ },
+ "pocketbase/pocketbase": {
+  "archived": true,
+  "description": "Open Source realtime backend in 1 file",
+  "good_first": {
+   "capped": false,
+   "label": "good first issue",
+   "open": 0
+  },
+  "license": "MIT",
+  "measured_on": "2026-12-04",
+  "outside_prs": {
+   "closed_sample": 100,
+   "merged": 6,
+   "outside": 6,
+   "since": "2025-04-08T02:33:52Z"
+  },
+  "policy_files": {
+   "CONTRIBUTING.md": "fa7ac61e9d5a307400c1f8b33c18007250d0532c",
+   "README.md": "6c276835c05b51adde51bb3286526e79e4755bf4"
+  },
+  "pushed_at": "2026-10-26T18:07:11Z",
+  "ref": "master",
+  "repo": "pocketbase/pocketbase",
+  "safe": {
+   "findings": 0,
+   "partial": false,
+   "verdict": "clear"
+  },
+  "seed": "pocketbase/pocketbase",
+  "stars": 61630,
+  "url": "https://github.com/pocketbase/pocketbase"
+ },
+ "posthog/posthog": {
+  "archived": false,
+  "description": ":hedgehog: PostHog is the leading platform for building self-driving products. Our developer tools – AI observability, analytics, session replay, flags, experiments, error tracking, logs, and more – capture all the context agents need to diagnose problems, uncover opportunities, and ship fixes. Steer it all from Slack, web, desktop, or the MCP.",
+  "good_first": {
+   "capped": false,
+   "label": null,
+   "open": 0
+  },
+  "license": "NOASSERTION",
+  "measured_on": "2026-12-04",
+  "outside_prs": {
+   "closed_sample": 100,
+   "merged": 16,
+   "outside": 6,
+   "since": "2026-12-03T21:42:50Z"
+  },
+  "policy_files": {
+   ".github/pull_request_template.md": "ac630570a3361e17339a738ef61bfc7cdcf05254",
+   "AGENTS.md": "84406a88a4223d577d24d39180282347393eb3d1",
+   "AI_POLICY.md": "692dde219fb30be9f05d83c4ac7814c4d4917584",
+   "CLAUDE.md": "47dc3e3d863cfb5727b87d785d09abf9743c0a72",
+   "CONTRIBUTING.md": "0f278744810948ca025978195dee30d0588212e2",
+   "README.md": "baef35a797df2299679d939c7bc07b754389f745",
+   "docs/README.md": "5352019226b5d960dbf38010dcbafe3f407d58b0"
+  },
+  "pushed_at": "2026-12-04T03:53:05Z",
+  "ref": "master",
+  "repo": "PostHog/posthog",
+  "safe": {
+   "findings": 13,
+   "partial": true,
+   "verdict": "danger"
+  },
+  "seed": "PostHog/posthog",
+  "stars": 41356,
+  "url": "https://github.com/PostHog/posthog"
+ },
+ "prefecthq/prefect": {
+  "archived": false,
+  "description": "Prefect is a workflow orchestration framework for building resilient data pipelines in Python.",
+  "good_first": {
+   "capped": false,
+   "label": "good first issue",
+   "open": 0
+  },
+  "license": "Apache-2.0",
+  "measured_on": "2026-12-04",
+  "outside_prs": {
+   "closed_sample": 100,
+   "merged": 88,
+   "outside": 12,
+   "since": "2026-11-21T23:56:52Z"
+  },
+  "policy_files": {
+   ".github/CONTRIBUTING.md": "f00d7fdafaf1e1602c374138b3933cd2d93feadd",
+   ".github/pull_request_template.md": "5e4bc1744e240512daf28d87813b4cbd4918a49f",
+   "AGENTS.md": "33be8d775e500b8c3c858b8c755f38c8ac0afd1f",
+   "CODE_OF_CONDUCT.md": "61d46c9e5edd651389024afec17f4fef0bcc1449",
+   "README.md": "8db638e3a225f8ab758c35ee72c055393e56a405",
+   "docs/AGENTS.md": "7f8acf43c5ec08c46e0a74b0ba78d45ff6951515"
+  },
+  "pushed_at": "2026-12-04T00:02:58Z",
+  "ref": "main",
+  "repo": "PrefectHQ/prefect",
+  "safe": {
+   "findings": 2,
+   "partial": true,
+   "verdict": "danger"
+  },
+  "seed": "prefecthq/prefect",
+  "stars": 24281,
+  "url": "https://github.com/PrefectHQ/prefect"
+ },
+ "projectdiscovery/nuclei": {
+  "archived": false,
+  "description": "Nuclei is a fast, customizable vulnerability scanner powered by the global security community and built on a simple YAML-based DSL, enabling collaboration to tackle trending vulnerabilities on the internet. It helps you find vulnerabilities in your applications, APIs, networks, DNS, and cloud configurations.",
+  "good_first": {
+   "capped": false,
+   "label": "good first issue",
+   "open": 0
+  },
+  "license": "MIT",
+  "measured_on": "2026-12-04",
+  "outside_prs": {
+   "closed_sample": 100,
+   "merged": 92,
+   "outside": 51,
+   "since": "2026-11-21T16:42:12Z"
+  },
+  "policy_files": {
+   ".github/PULL_REQUEST_TEMPLATE.md": "dbadf5869bf39a224e6c862760613a6cb96da385",
+   "CLAUDE.md": "5c136fdb7a83610165db32245d56b1e59f4ab5e7",
+   "CONTRIBUTING.md": "633f8076b2beaba4da5b0a332747b2a7e626fa86",
+   "README.md": "8106395b3bf5d50c9e562e9182cd2bad1503e1ac"
+  },
+  "pushed_at": "2026-12-03T22:42:11Z",
+  "ref": "dev",
+  "repo": "projectdiscovery/nuclei",
+  "safe": {
+   "findings": 0,
+   "partial": false,
+   "verdict": "clear"
+  },
+  "seed": "projectdiscovery/nuclei",
+  "stars": 33545,
+  "url": "https://github.com/projectdiscovery/nuclei"
+ },
+ "pulumi/pulumi": {
+  "archived": false,
+  "description": "Pulumi - Infrastructure as Code in any programming language 🚀",
+  "good_first": {
+   "capped": false,
+   "label": "good-first-issue",
+   "open": 1
+  },
+  "license": "Apache-2.0",
+  "measured_on": "2026-12-04",
+  "outside_prs": {
+   "closed_sample": 100,
+   "merged": 91,
+   "outside": 42,
+   "since": "2026-11-20T13:32:33Z"
+  },
+  "policy_files": {
+   ".github/PULL_REQUEST_TEMPLATE.md": "2950f4d0089b30b84ca4337dad6f4944f222fcbd",
+   "AGENTS.md": "5557649d592328730c520b8d2d973c0033b2aea9",
+   "CLAUDE.md": "47dc3e3d863cfb5727b87d785d09abf9743c0a72",
+   "CONTRIBUTING.md": "1bc46a69d2321529e8c2622a93caab700fb87ef0",
+   "README.md": "468c97ae8d2e545e14f6bfa84f93f87684cd934b",
+   "docs/README.md": "7864fe7c887b7d3996f01cdb7152ab5c65d6d694",
+   "docs/contributing/README.md": "2c9ac898f7974b1b5340e9413003e614a363a374"
+  },
+  "pushed_at": "2026-12-04T02:10:55Z",
+  "ref": "master",
+  "repo": "pulumi/pulumi",
+  "safe": {
+   "findings": 2,
+   "partial": true,
+   "verdict": "clear"
+  },
+  "seed": "pulumi/pulumi",
+  "stars": 25982,
+  "url": "https://github.com/pulumi/pulumi"
+ },
+ "qdrant/qdrant": {
+  "archived": false,
+  "description": "Qdrant - High-performance, massive-scale Vector Database and Vector Search Engine for the next generation of AI. Also available in the cloud https://cloud.qdrant.io/",
+  "good_first": {
+   "capped": false,
+   "label": "good first issue",
+   "open": 1
+  },
+  "license": "Apache-2.0",
+  "measured_on": "2026-12-04",
+  "outside_prs": {
+   "closed_sample": 100,
+   "merged": 90,
+   "outside": 29,
+   "since": "2026-11-24T09:52:03Z"
+  },
+  "policy_files": {
+   ".github/PULL_REQUEST_TEMPLATE.md": "f2078a87310067a62690d72f02edc8ef8c050589",
+   "CLAUDE.md": "83d3e26d44b9d20eed6c7e1773be079ca9c66339",
+   "README.md": "cf4c1c5213148ed9d6388654f9d3e75b06504bc9",
+   "docs/CODE_OF_CONDUCT.md": "0925c8ae23a7b57fa36ae9c8157f688e4c6fda5c",
+   "docs/CONTRIBUTING.md": "f2aceb9e31d371836769eb13e3eed1b1bb42db6a"
+  },
+  "pushed_at": "2026-12-03T20:39:07Z",
+  "ref": "master",
+  "repo": "qdrant/qdrant",
+  "safe": {
+   "findings": 0,
+   "partial": false,
+   "verdict": "clear"
+  },
+  "seed": "qdrant/qdrant",
+  "stars": 35880,
+  "url": "https://github.com/qdrant/qdrant"
+ },
+ "qovery/engine": {
+  "archived": false,
+  "description": "The Orchestration Engine To Deliver Self-Service Infrastructure ⚡️",
+  "good_first": {
+   "capped": false,
+   "label": "good first issue",
+   "open": 0
+  },
+  "license": "GPL-3.0",
+  "measured_on": "2026-12-04",
+  "outside_prs": {
+   "closed_sample": 100,
+   "merged": 68,
+   "outside": 15,
+   "since": "2022-03-17T09:44:57Z"
+  },
+  "policy_files": {
+   "CONTRIBUTING.md": "b28b04f643122b019e912540f228c8ed20be9eeb",
+   "README.md": "ba1b4374fe3f2aea5666eac959c67376b57318d4"
+  },
+  "pushed_at": "2026-10-28T09:51:38Z",
+  "ref": "engine-public",
+  "repo": "Qovery/engine",
+  "safe": {
+   "findings": 0,
+   "partial": false,
+   "verdict": "clear"
+  },
+  "seed": "Qovery/engine",
+  "stars": 2483,
+  "url": "https://github.com/Qovery/engine"
+ },
+ "questdb/questdb": {
+  "archived": false,
+  "description": "QuestDB is a high performance, open-source, time-series database",
+  "good_first": {
+   "capped": false,
+   "label": "Good first issue",
+   "open": 19
+  },
+  "license": "Apache-2.0",
+  "measured_on": "2026-12-04",
+  "outside_prs": {
+   "closed_sample": 100,
+   "merged": 87,
+   "outside": 63,
+   "since": "2026-11-04T10:53:33Z"
+  },
+  "policy_files": {
+   "AGENTS.md": "681311eb9cf453d0faddf3aacaec7357e97ba8e9",
+   "CLAUDE.md": "b85a01e34d23ca2849f01ab53eb15203696122d3",
+   "CODE_OF_CONDUCT.md": "4f340f065796834f7641f5481fadf8624a5753f0",
+   "CONTRIBUTING.md": "9df274057788d52ccedb34ee8d936ef53067a0f1",
+   "README.md": "12f63ee62deae18334471d44bcd00d0b7d9c2a18"
+  },
+  "pushed_at": "2026-12-04T03:16:24Z",
+  "ref": "master",
+  "repo": "questdb/questdb",
+  "safe": {
+   "findings": 6,
+   "partial": true,
+   "verdict": "caution"
+  },
+  "seed": "questdb/questdb",
+  "stars": 17575,
+  "url": "https://github.com/questdb/questdb"
+ },
+ "quickwit-oss/quickwit": {
+  "archived": false,
+  "description": "Cloud-native OSS search engine for observability",
+  "good_first": {
+   "capped": false,
+   "label": "good first issue",
+   "open": 25
+  },
+  "license": "Apache-2.0",
+  "measured_on": "2026-12-04",
+  "outside_prs": {
+   "closed_sample": 100,
+   "merged": 75,
+   "outside": 13,
+   "since": "2026-10-23T18:58:24Z"
+  },
+  "policy_files": {
+   ".github/PULL_REQUEST_TEMPLATE.md": "f2eb77e2b5a87ae10096b94543ad2603ef3a66e1",
+   "AGENTS.md": "a92db39e62bb7631e0b5b0925bf5e7b0a962e71b",
+   "AI_POLICY.md": "b07196c7701cdce7484007f0c5e05cdd25ad9ac0",
+   "CLAUDE.md": "43c994c2d3617f947bcb5adf1933e21dabe46bb5",
+   "CODE_OF_CONDUCT.md": "f61f061bb7c070ae3d11bb45a99bf2d77541dbdb",
+   "CONTRIBUTING.md": "dbb59c8693888a4d22797323d370a235c09da669",
+   "README.md": "4c63f4a78866f9174e1c759ec41b814b2e6540ff"
+  },
+  "pushed_at": "2026-12-04T00:07:38Z",
+  "ref": "main",
+  "repo": "quickwit-oss/quickwit",
+  "safe": {
+   "findings": 2,
+   "partial": false,
+   "verdict": "clear"
+  },
+  "seed": "quickwit-oss/quickwit",
+  "stars": 11836,
+  "url": "https://github.com/quickwit-oss/quickwit"
+ },
+ "radix-ui/primitives": {
+  "archived": false,
+  "description": "Radix Primitives is an open-source UI component library for building high-quality, accessible design systems and web apps. Maintained by @workos.",
+  "good_first": {
+   "capped": false,
+   "label": "Difficulty: Good First Issue",
+   "open": 0
+  },
+  "license": "MIT",
+  "measured_on": "2026-12-04",
+  "outside_prs": {
+   "closed_sample": 100,
+   "merged": 53,
+   "outside": 11,
+   "since": "2026-07-19T22:16:33Z"
+  },
+  "policy_files": {
+   ".github/CONTRIBUTING.md": "64694e58ebfa78bc5e4544c810e0423c50d48ebf",
+   ".github/PULL_REQUEST_TEMPLATE.md": "faf034eb9be4b24597661b9f15f2535c727590da",
+   "AGENTS.md": "9d7d5d00053cd995fb682231b140fa6b686a70f3",
+   "CODE_OF_CONDUCT.md": "6c9681821eed2dab95643afb1bd5914ee2a93f9b",
+   "README.md": "1c9ac6cbfea839808d9bd0390389b09ffafb82d2"
+  },
+  "pushed_at": "2026-12-03T23:07:57Z",
+  "ref": "main",
+  "repo": "radix-ui/primitives",
+  "safe": {
+   "findings": 0,
+   "partial": false,
+   "verdict": "clear"
+  },
+  "seed": "radix-ui/primitives",
+  "stars": 19782,
+  "url": "https://github.com/radix-ui/primitives"
+ },
  "redpanda-data/connect": {
   "archived": false,
   "description": "Fancy stream processing made operationally mundane",
@@ -4105,6 +5201,787 @@
   "seed": "benthosdev/benthos",
   "stars": 8821,
   "url": "https://github.com/redpanda-data/connect"
+ },
+ "robbie-cahill/tunnelmole-client": {
+  "archived": false,
+  "description": "Tunnelmole - Connect to local servers from anywhere",
+  "good_first": {
+   "capped": false,
+   "label": "good first issue",
+   "open": 0
+  },
+  "license": "MIT",
+  "measured_on": "2026-12-04",
+  "outside_prs": {
+   "closed_sample": 6,
+   "merged": 6,
+   "outside": 3,
+   "since": "2023-06-13T09:57:17Z"
+  },
+  "policy_files": {
+   ".github/README.md": "a1e4d5b10bdb05ba38af6ca92063155587b5946a",
+   "CODE_OF_CONDUCT.md": "fbe6a6d3479160df5e07448cce925d052764c553",
+   "CONTRIBUTING.md": "cc417fb3069d249ccd3137f8e68139966efc57b0",
+   "README.md": "7f83e710b3eef59781b6f144d4fbecc79843b966"
+  },
+  "pushed_at": "2026-11-23T07:52:29Z",
+  "ref": "main",
+  "repo": "robbie-cahill/tunnelmole-client",
+  "safe": {
+   "findings": 1,
+   "partial": false,
+   "verdict": "clear"
+  },
+  "seed": "robbie-cahill/tunnelmole-client",
+  "stars": 1900,
+  "url": "https://github.com/robbie-cahill/tunnelmole-client"
+ },
+ "robocorp/rcc": {
+  "archived": false,
+  "description": "Repeatable, movable and isolated Python environments for your automation. 🚀",
+  "good_first": {
+   "capped": false,
+   "label": "good first issue",
+   "open": 0
+  },
+  "license": "NOASSERTION",
+  "measured_on": "2026-12-04",
+  "outside_prs": {
+   "closed_sample": 0,
+   "merged": 0,
+   "outside": 0,
+   "since": null
+  },
+  "policy_files": {
+   "README.md": "07b757fc6d5b813f45f388e2e28d51fa490f0077",
+   "docs/README.md": "b871113a816c39b8507a48dd0c913a3710e992f2"
+  },
+  "pushed_at": "2024-11-18T07:42:16Z",
+  "ref": "master",
+  "repo": "robocorp/rcc",
+  "safe": {
+   "findings": 0,
+   "partial": false,
+   "verdict": "clear"
+  },
+  "seed": "robocorp/rcc",
+  "stars": 26,
+  "url": "https://github.com/robocorp/rcc"
+ },
+ "rocketchat/rocket.chat": {
+  "archived": false,
+  "description": "Interoperable by design. Governed by you. Open-source, secure platform for messaging, voice, video and governed AI, built for defense and government.",
+  "good_first": {
+   "capped": false,
+   "label": "good first issue",
+   "open": 7
+  },
+  "license": "NOASSERTION",
+  "measured_on": "2026-12-04",
+  "outside_prs": {
+   "closed_sample": 100,
+   "merged": 87,
+   "outside": 17,
+   "since": "2026-11-25T16:44:01Z"
+  },
+  "policy_files": {
+   ".github/CONTRIBUTING.md": "0c60c3d45df7bad2e4e06bcd963fd5e890c2f7dc",
+   ".github/PULL_REQUEST_TEMPLATE.md": "692e8cb5ebe605758f0d945413b817d83ed317c3",
+   "CLAUDE.md": "9cb84c57fe01011ff23747b76b69f46360d921be",
+   "CODE_OF_CONDUCT.md": "8b863ff5d4a18ffd7bd0f66163476f1145103a4a",
+   "README.md": "84109f3b1b39bb78f0574bda1763139c4f9a415e"
+  },
+  "pushed_at": "2026-12-04T03:12:16Z",
+  "ref": "develop",
+  "repo": "RocketChat/Rocket.Chat",
+  "safe": {
+   "findings": 0,
+   "partial": false,
+   "verdict": "clear"
+  },
+  "seed": "RocketChat/Rocket.Chat",
+  "stars": 46600,
+  "url": "https://github.com/RocketChat/Rocket.Chat"
+ },
+ "rudderlabs/rudder-server": {
+  "archived": false,
+  "description": "Privacy and Security focused Segment-alternative, in Golang and React  ",
+  "good_first": {
+   "capped": false,
+   "label": "good first issue",
+   "open": 0
+  },
+  "license": "NOASSERTION",
+  "measured_on": "2026-12-04",
+  "outside_prs": {
+   "closed_sample": 100,
+   "merged": 67,
+   "outside": 25,
+   "since": "2026-11-04T06:33:54Z"
+  },
+  "policy_files": {
+   ".github/pull_request_template.md": "5b9406ee544be78e2aad55aaa3d26d0a02880fe6",
+   "AGENTS.md": "28a98e4d5e614165f57956ca6dd88204c60103b2",
+   "CLAUDE.md": "47dc3e3d863cfb5727b87d785d09abf9743c0a72",
+   "CODE_OF_CONDUCT.md": "e01c50a06deb18b398d019b388debbf109cfce61",
+   "CONTRIBUTING.md": "747f5928a1b5380c92dedf1bf137e86691fc7487",
+   "README.md": "c913bcbf116a5cf4212e4dd598d3bb7cae6d868c"
+  },
+  "pushed_at": "2026-12-03T17:38:42Z",
+  "ref": "master",
+  "repo": "rudderlabs/rudder-server",
+  "safe": {
+   "findings": 0,
+   "partial": false,
+   "verdict": "clear"
+  },
+  "seed": "rudderlabs/rudder-server",
+  "stars": 4521,
+  "url": "https://github.com/rudderlabs/rudder-server"
+ },
+ "rustdesk/rustdesk": {
+  "archived": false,
+  "description": "An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer.",
+  "good_first": {
+   "capped": false,
+   "label": "good first issue",
+   "open": 1
+  },
+  "license": "AGPL-3.0",
+  "measured_on": "2026-12-04",
+  "outside_prs": {
+   "closed_sample": 100,
+   "merged": 43,
+   "outside": 19,
+   "since": "2026-11-19T12:35:50Z"
+  },
+  "policy_files": {
+   ".github/pull_request_template.md": "9a827bcd3d62fc9f9532a27ffaabc7e485d34d68",
+   "AGENTS.md": "f05ee611cf0a1f93dad06820646897842328f994",
+   "README.md": "34a307596c0c346c73ff918e3e0d6b0711231275",
+   "docs/CODE_OF_CONDUCT.md": "2a5cfe0892ec65231784dac23028ee664ae1d706",
+   "docs/CONTRIBUTING.md": "9bb6b0c68e77b06eb423e0baea92c0db18b3a3b5"
+  },
+  "pushed_at": "2026-12-04T03:53:38Z",
+  "ref": "master",
+  "repo": "rustdesk/rustdesk",
+  "safe": {
+   "findings": 0,
+   "partial": false,
+   "verdict": "clear"
+  },
+  "seed": "rustdesk/rustdesk",
+  "stars": 133074,
+  "url": "https://github.com/rustdesk/rustdesk"
+ },
+ "saleor/saleor": {
+  "archived": false,
+  "description": "Saleor Core: the high performance, composable, headless commerce API.",
+  "good_first": {
+   "capped": false,
+   "label": "good first issue",
+   "open": 8
+  },
+  "license": "BSD-3-Clause",
+  "measured_on": "2026-12-04",
+  "outside_prs": {
+   "closed_sample": 100,
+   "merged": 82,
+   "outside": 7,
+   "since": "2026-10-16T06:43:35Z"
+  },
+  "policy_files": {
+   ".github/PULL_REQUEST_TEMPLATE.md": "e314a7399bc6ff93a257589f1f21be165386507b",
+   "AGENTS.md": "e1ea8766b197ff372669c737c50cdc305a67de91",
+   "CLAUDE.md": "47dc3e3d863cfb5727b87d785d09abf9743c0a72",
+   "CONTRIBUTING.md": "217d5a0e9b997896f9d5f2855d215724ece1cab1",
+   "README.md": "c713c69282671a8cd254fe3607e647e7a1b9a463"
+  },
+  "pushed_at": "2026-12-03T11:43:34Z",
+  "ref": "main",
+  "repo": "saleor/saleor",
+  "safe": {
+   "findings": 1,
+   "partial": false,
+   "verdict": "clear"
+  },
+  "seed": "saleor/saleor",
+  "stars": 23632,
+  "url": "https://github.com/saleor/saleor"
+ },
+ "seldonio/seldon-core": {
+  "archived": false,
+  "description": "An MLOps framework to package, deploy, monitor and manage thousands of production machine learning models",
+  "good_first": {
+   "capped": false,
+   "label": "good first issue",
+   "open": 1
+  },
+  "license": "NOASSERTION",
+  "measured_on": "2026-12-04",
+  "outside_prs": {
+   "closed_sample": 100,
+   "merged": 85,
+   "outside": 85,
+   "since": "2025-11-25T10:43:03Z"
+  },
+  "policy_files": {
+   ".github/pull_request_template.md": "d98213f083431de0fa8cb99a6808b5f6e098d563",
+   "CONTRIBUTING.md": "663b7495e4d43b2b42e92c683efccf6b92fe29d0",
+   "README.md": "08cc2f5fb84edd132e609d30af20c2c22a782ae6"
+  },
+  "pushed_at": "2026-03-23T11:39:54Z",
+  "ref": "v2",
+  "repo": "SeldonIO/seldon-core",
+  "safe": {
+   "findings": 1,
+   "partial": false,
+   "verdict": "clear"
+  },
+  "seed": "SeldonIO/seldon-core",
+  "stars": 4786,
+  "url": "https://github.com/SeldonIO/seldon-core"
+ },
+ "selefra/selefra": {
+  "archived": false,
+  "description": "The open-source policy-as-code software that provides analysis for Multi-Cloud and SaaS environments, you can get insight with natural language (powered by OpenAI).",
+  "good_first": {
+   "capped": false,
+   "label": "good first issue",
+   "open": 0
+  },
+  "license": "MPL-2.0",
+  "measured_on": "2026-12-04",
+  "outside_prs": {
+   "closed_sample": 30,
+   "merged": 28,
+   "outside": 28,
+   "since": "2023-03-27T10:35:22Z"
+  },
+  "policy_files": {
+   ".github/pull_request_template.md": "18f4cfcf088f0d5621db9a192c2a7f2f97134cf2",
+   "CODE_OF_CONDUCT.md": "c5393d1403283e8ee4399d366216f7b2463a8bca",
+   "CONTRIBUTING.md": "16cfc77334fe6377f5c780301e9ba8214ade3995",
+   "README.md": "d124f4b5ff0e2e8ee936594107efaca7b2d2a7b5"
+  },
+  "pushed_at": "2023-08-30T04:35:10Z",
+  "ref": "main",
+  "repo": "selefra/selefra",
+  "safe": {
+   "findings": 0,
+   "partial": false,
+   "verdict": "clear"
+  },
+  "seed": "selefra/selefra",
+  "stars": 544,
+  "url": "https://github.com/selefra/selefra"
+ },
+ "serafimcloud/21st": {
+  "archived": false,
+  "description": "npm for design engineers: largest marketplace of shadcn/ui-based React Tailwind components, blocks and hooks",
+  "good_first": {
+   "capped": false,
+   "label": "good first issue",
+   "open": 0
+  },
+  "license": "MIT",
+  "measured_on": "2026-12-04",
+  "outside_prs": {
+   "closed_sample": 100,
+   "merged": 91,
+   "outside": 14,
+   "since": "2024-10-23T16:54:02Z"
+  },
+  "policy_files": {
+   "README.md": "62f6c9b52e45b9fc4fff3d0b7f9f1f0ac69681a0"
+  },
+  "pushed_at": "2025-05-28T15:55:24Z",
+  "ref": "main",
+  "repo": "serafimcloud/21st",
+  "safe": {
+   "findings": 0,
+   "partial": false,
+   "verdict": "clear"
+  },
+  "seed": "rorkai/21st",
+  "stars": 5612,
+  "url": "https://github.com/serafimcloud/21st"
+ },
+ "shuup/shuup": {
+  "archived": false,
+  "description": "E-Commerce Platform",
+  "good_first": {
+   "capped": false,
+   "label": null,
+   "open": 0
+  },
+  "license": "NOASSERTION",
+  "measured_on": "2026-12-04",
+  "outside_prs": {
+   "closed_sample": 100,
+   "merged": 56,
+   "outside": 56,
+   "since": "2021-05-19T17:54:39Z"
+  },
+  "policy_files": {
+   "README.rst": "7404e33c45da2ca4403180d2ac7648becc11d8be"
+  },
+  "pushed_at": "2024-03-13T23:45:42Z",
+  "ref": "master",
+  "repo": "shuup/shuup",
+  "safe": {
+   "findings": 0,
+   "partial": false,
+   "verdict": "clear"
+  },
+  "seed": "shuup/shuup",
+  "stars": 2411,
+  "url": "https://github.com/shuup/shuup"
+ },
+ "signoz/signoz": {
+  "archived": false,
+  "description": "SigNoz is an open-source, OpenTelemetry-native observability platform for your team and their AI agents. Get logs, metrics, and traces in one tool with features like APM, distributed tracing, log management, infra monitoring, etc. Combined with SigNoz MCP and a native AI teammate (in SigNoz Cloud) it helps you build more resilient apps.",
+  "good_first": {
+   "capped": false,
+   "label": null,
+   "open": 0
+  },
+  "license": "NOASSERTION",
+  "measured_on": "2026-12-04",
+  "outside_prs": {
+   "closed_sample": 100,
+   "merged": 91,
+   "outside": 78,
+   "since": "2026-11-19T13:58:32Z"
+  },
+  "policy_files": {
+   ".github/pull_request_template.md": "a1a3ada28fee96aa68bae33d91fed661b779e717",
+   "CODE_OF_CONDUCT.md": "245ad5f72a3d458f097d051f6a5bc7e0f0c8c308",
+   "CONTRIBUTING.md": "8f49cccf60632e37f2c95f1e7126537942fa99ac",
+   "README.md": "58f20d809ffe8fe507b17a1edbba889f4d7da35b"
+  },
+  "pushed_at": "2026-12-03T21:36:57Z",
+  "ref": "main",
+  "repo": "SigNoz/signoz",
+  "safe": {
+   "findings": 0,
+   "partial": true,
+   "verdict": "clear"
+  },
+  "seed": "signoz/signoz",
+  "stars": 32786,
+  "url": "https://github.com/SigNoz/signoz"
+ },
+ "spacecloud-io/space-cloud": {
+  "archived": false,
+  "description": "Open source Firebase + Heroku to develop, scale and secure serverless apps on Kubernetes",
+  "good_first": {
+   "capped": false,
+   "label": "good first issue",
+   "open": 17
+  },
+  "license": "Apache-2.0",
+  "measured_on": "2026-12-04",
+  "outside_prs": {
+   "closed_sample": 100,
+   "merged": 71,
+   "outside": 57,
+   "since": "2021-02-02T09:52:47Z"
+  },
+  "policy_files": {
+   "CODE_OF_CONDUCT.md": "85cac30b985cc9559b9934a2c45004fb784c689b",
+   "CONTRIBUTING.md": "d5536798006fe69763f761ba7c29e7d6777d3681",
+   "README.md": "40dd539928c4c71f8f742da8aff86fab241122a4"
+  },
+  "pushed_at": "2024-07-04T10:03:27Z",
+  "ref": "master",
+  "repo": "spacecloud-io/space-cloud",
+  "safe": {
+   "findings": 0,
+   "partial": false,
+   "verdict": "clear"
+  },
+  "seed": "spacecloud-io/space-cloud",
+  "stars": 3997,
+  "url": "https://github.com/spacecloud-io/space-cloud"
+ },
+ "spacedriveapp/spacedrive": {
+  "archived": false,
+  "description": "Spacedrive is an open source cross-platform file explorer, powered by a virtual distributed filesystem written in Rust.",
+  "good_first": {
+   "capped": false,
+   "label": "good first issue",
+   "open": 0
+  },
+  "license": "Apache-2.0",
+  "measured_on": "2026-12-04",
+  "outside_prs": {
+   "closed_sample": 100,
+   "merged": 93,
+   "outside": 0,
+   "since": "2026-11-27T20:39:42Z"
+  },
+  "policy_files": {
+   ".github/pull_request_template.md": "b87b20af03ddaf2e39edc2e11058b707d91c0356",
+   "AGENTS.md": "afce6790448dbb46dbcc68cff5bafc01d84ef92f",
+   "CLAUDE.md": "5220a383718cbe0d9f23626005e41291efd0bfb9",
+   "CODE_OF_CONDUCT.md": "cf9526384a6c9e1f52f9943cf09915ba2546d634",
+   "CONTRIBUTING.md": "fa1442c3dc216c79460be9929f58b340463e28b7",
+   "README.md": "f2c5d514c79a70bdd13248b7422edd943cda1bcc",
+   "docs/README.md": "5f2345b5bbf0dec534d97cfeeb5796ed9cddfaf7"
+  },
+  "pushed_at": "2026-12-03T23:32:40Z",
+  "ref": "main",
+  "repo": "spacedriveapp/spacedrive",
+  "safe": {
+   "findings": 2,
+   "partial": false,
+   "verdict": "clear"
+  },
+  "seed": "spacedriveapp/spacedrive",
+  "stars": 39684,
+  "url": "https://github.com/spacedriveapp/spacedrive"
+ },
+ "stepci/stepci": {
+  "archived": false,
+  "description": "Automated API Testing and Quality Assurance",
+  "good_first": {
+   "capped": false,
+   "label": "good first issue",
+   "open": 0
+  },
+  "license": "MPL-2.0",
+  "measured_on": "2026-12-04",
+  "outside_prs": {
+   "closed_sample": 37,
+   "merged": 24,
+   "outside": 19,
+   "since": "2022-10-03T13:40:27Z"
+  },
+  "policy_files": {
+   "README.md": "dd8463cf1c9e81e4c7825e4e6f74da1ca906f414"
+  },
+  "pushed_at": "2024-08-03T09:44:52Z",
+  "ref": "main",
+  "repo": "stepci/stepci",
+  "safe": {
+   "findings": 0,
+   "partial": false,
+   "verdict": "clear"
+  },
+  "seed": "stepci/stepci",
+  "stars": 1876,
+  "url": "https://github.com/stepci/stepci"
+ },
+ "storj/storj": {
+  "archived": false,
+  "description": "Ongoing Storj v3 development. Decentralized cloud object storage that is affordable, easy to use, private, and secure.",
+  "good_first": {
+   "capped": false,
+   "label": "Good First Issue",
+   "open": 4
+  },
+  "license": "AGPL-3.0",
+  "measured_on": "2026-12-04",
+  "outside_prs": {
+   "closed_sample": 100,
+   "merged": 82,
+   "outside": 79,
+   "since": "2025-10-16T08:51:58Z"
+  },
+  "policy_files": {
+   ".github/pull_request_template.md": "b7beffdde3cdc2637063642a65b57f0ee6de1779",
+   "CLAUDE.md": "78f61d1fb607b4b2087d9b88cb711232130c0255",
+   "CODE_OF_CONDUCT.md": "ef2f1b5b89f63e8e1cf75dbf34f6be27ff1ea1e5",
+   "CONTRIBUTING.md": "e60e2fcdf9438271ad53b153000522e03c5f6228",
+   "README.md": "e2233b49917d79d1c58a142d6d7fe60612e7c75a"
+  },
+  "pushed_at": "2026-12-03T11:11:30Z",
+  "ref": "main",
+  "repo": "storj/storj",
+  "safe": {
+   "findings": 1,
+   "partial": false,
+   "verdict": "caution"
+  },
+  "seed": "storj/storj",
+  "stars": 3286,
+  "url": "https://github.com/storj/storj"
+ },
+ "strapi/strapi": {
+  "archived": false,
+  "description": "🚀 Strapi is the leading open-source headless CMS. It’s 100% JavaScript/TypeScript, fully customizable, and developer-first.",
+  "good_first": {
+   "capped": false,
+   "label": "good first issue",
+   "open": 0
+  },
+  "license": "NOASSERTION",
+  "measured_on": "2026-12-04",
+  "outside_prs": {
+   "closed_sample": 100,
+   "merged": 88,
+   "outside": 73,
+   "since": "2026-11-24T16:02:59Z"
+  },
+  "policy_files": {
+   ".github/PULL_REQUEST_TEMPLATE.md": "7c91f51dcf4f74b5f3130809f79ae6664f6ceec6",
+   "AGENTS.md": "8f0cb12a5d41dbb7197cfa207770cd9ef2f9ca6c",
+   "CLAUDE.md": "43c994c2d3617f947bcb5adf1933e21dabe46bb5",
+   "CODE_OF_CONDUCT.md": "4748c9d57c11d8923c33a45e6b70eb00be4639a6",
+   "CONTRIBUTING.md": "648e9147314f3a277347adaf855ebe9eca09c333",
+   "README.md": "421efc02367efeb7ca69fd5dc7afece91cbe9433",
+   "docs/AGENTS.md": "4fc66cf7f2885c95d2cf686002b563393ace00f1",
+   "docs/CLAUDE.md": "43c994c2d3617f947bcb5adf1933e21dabe46bb5",
+   "docs/README.md": "98013a083c65bf8225026e966a57c3db27c9659d"
+  },
+  "pushed_at": "2026-12-03T20:35:57Z",
+  "ref": "develop",
+  "repo": "strapi/strapi",
+  "safe": {
+   "findings": 2,
+   "partial": false,
+   "verdict": "caution"
+  },
+  "seed": "strapi/strapi",
+  "stars": 73654,
+  "url": "https://github.com/strapi/strapi"
+ },
+ "streetwriters/notesnook": {
+  "archived": false,
+  "description": "A fully open source & end-to-end encrypted note taking alternative to Evernote.",
+  "good_first": {
+   "capped": false,
+   "label": "good first issue",
+   "open": 3
+  },
+  "license": "GPL-3.0",
+  "measured_on": "2026-12-04",
+  "outside_prs": {
+   "closed_sample": 100,
+   "merged": 95,
+   "outside": 37,
+   "since": "2026-10-13T05:13:10Z"
+  },
+  "policy_files": {
+   ".github/pull_request_template.md": "d7124cd281c6bf029619d6a0d2cfd597c8e839fa",
+   "CODE_OF_CONDUCT.md": "bb8e6da12dd63d81d2cdfddc423497c5b7ebc2c3",
+   "CONTRIBUTING.md": "d3b88a5349fb971f732f1d46271f7501fc99b64f",
+   "README.md": "a2f119c03522cd08e1f3da3930dc178e48621593"
+  },
+  "pushed_at": "2026-12-03T14:19:39Z",
+  "ref": "master",
+  "repo": "streetwriters/notesnook",
+  "safe": {
+   "findings": 2,
+   "partial": false,
+   "verdict": "clear"
+  },
+  "seed": "streetwriters/notesnook",
+  "stars": 14998,
+  "url": "https://github.com/streetwriters/notesnook"
+ },
+ "sulu/sulu": {
+  "archived": false,
+  "description": "Core framework that implements the functionality of the Sulu content management system",
+  "good_first": {
+   "capped": false,
+   "label": null,
+   "open": 0
+  },
+  "license": "MIT",
+  "measured_on": "2026-12-04",
+  "outside_prs": {
+   "closed_sample": 100,
+   "merged": 94,
+   "outside": 5,
+   "since": "2026-09-30T22:21:30Z"
+  },
+  "policy_files": {
+   ".github/PULL_REQUEST_TEMPLATE.md": "b138e4eb9b4ce1270e83875e97e047f393fc671b",
+   "CONTRIBUTING.md": "80f5f881c85a9a01af562b54366807b0e143f2ae",
+   "README.md": "34fdf8e5a5d4387c250a2dcd81e2b89cb05a8629"
+  },
+  "pushed_at": "2026-12-03T15:50:06Z",
+  "ref": "3.0",
+  "repo": "sulu/sulu",
+  "safe": {
+   "findings": 1,
+   "partial": false,
+   "verdict": "clear"
+  },
+  "seed": "sulu/sulu",
+  "stars": 1360,
+  "url": "https://github.com/sulu/sulu"
+ },
+ "supabase/supabase": {
+  "archived": false,
+  "description": "The Postgres development platform. Supabase gives you a dedicated Postgres database to build your web, mobile, and AI applications.",
+  "good_first": {
+   "capped": false,
+   "label": "good first issue",
+   "open": 2
+  },
+  "license": "Apache-2.0",
+  "measured_on": "2026-12-04",
+  "outside_prs": {
+   "closed_sample": 100,
+   "merged": 93,
+   "outside": 63,
+   "since": "2026-11-30T15:05:49Z"
+  },
+  "policy_files": {
+   ".github/pull_request_template.md": "951045901b0ef4cc6a53bafdbb4d7837246fed3a",
+   "AGENTS.md": "780b1b20d0e8f8d4e2d31846081776b2db4ef129",
+   "CLAUDE.md": "43c994c2d3617f947bcb5adf1933e21dabe46bb5",
+   "CONTRIBUTING.md": "069e0bd001e886b5673858f631b507eed3f10c02",
+   "README.md": "a6621fcf8bda498cf9ac5bf965dbe2cc7ed14291"
+  },
+  "pushed_at": "2026-12-04T03:25:25Z",
+  "ref": "master",
+  "repo": "supabase/supabase",
+  "safe": {
+   "findings": 5,
+   "partial": true,
+   "verdict": "danger"
+  },
+  "seed": "supabase/supabase",
+  "stars": 115834,
+  "url": "https://github.com/supabase/supabase"
+ },
+ "supertokens/supertokens-core": {
+  "archived": false,
+  "description": "Open source alternative to Auth0 / Firebase Auth / AWS Cognito ",
+  "good_first": {
+   "capped": false,
+   "label": "good first issue",
+   "open": 1
+  },
+  "license": "NOASSERTION",
+  "measured_on": "2026-12-04",
+  "outside_prs": {
+   "closed_sample": 100,
+   "merged": 89,
+   "outside": 8,
+   "since": "2026-08-24T12:46:10Z"
+  },
+  "policy_files": {
+   ".github/PULL_REQUEST_TEMPLATE.md": "edc898ed272fddee4f7712b07392dc03477c1cda",
+   "CODE_OF_CONDUCT.md": "9f87f5cd2207415b762aeed3da8c2becf6563c78",
+   "CONTRIBUTING.md": "44c9d1ba11280928f9a47d69ed16f39e5a2ac87d",
+   "README.md": "77cb129b7de04248a2777b4f52146e2f1ab5f3f0"
+  },
+  "pushed_at": "2026-12-03T13:57:40Z",
+  "ref": "master",
+  "repo": "supertokens/supertokens-core",
+  "safe": {
+   "findings": 1,
+   "partial": false,
+   "verdict": "clear"
+  },
+  "seed": "supertokens/supertokens-core",
+  "stars": 15349,
+  "url": "https://github.com/supertokens/supertokens-core"
+ },
+ "svix/svix-webhooks": {
+  "archived": false,
+  "description": "The open source and enterprise-ready webhooks service 🦀",
+  "good_first": {
+   "capped": false,
+   "label": null,
+   "open": 0
+  },
+  "license": "MIT",
+  "measured_on": "2026-12-04",
+  "outside_prs": {
+   "closed_sample": 100,
+   "merged": 92,
+   "outside": 63,
+   "since": "2026-10-28T12:00:15Z"
+  },
+  "policy_files": {
+   ".github/PULL_REQUEST_TEMPLATE.md": "de874928dd94d1021217bdeda0c7a2541f4e4a22",
+   "CODE_OF_CONDUCT.md": "c728beadb887f103dc139c22e8b9e393b1898513",
+   "CONTRIBUTING.md": "004770da6e7db801443d1169ad9ef680ccaad9e0",
+   "README.md": "81a60911ecf27734d23683af59806a831ee3e294"
+  },
+  "pushed_at": "2026-12-04T01:44:48Z",
+  "ref": "main",
+  "repo": "svix/svix-webhooks",
+  "safe": {
+   "findings": 1,
+   "partial": false,
+   "verdict": "clear"
+  },
+  "seed": "svix/svix-webhooks",
+  "stars": 3512,
+  "url": "https://github.com/svix/svix-webhooks"
+ },
+ "swetrix/swetrix-js": {
+  "archived": true,
+  "description": "⚡️ Lightweight JavaScript tracking script for Swetrix - privacy-first and open source Google Analytics alternative ",
+  "good_first": {
+   "capped": false,
+   "label": "good first issue",
+   "open": 0
+  },
+  "license": "MIT",
+  "measured_on": "2026-12-04",
+  "outside_prs": {
+   "closed_sample": 19,
+   "merged": 18,
+   "outside": 4,
+   "since": "2022-12-31T04:43:29Z"
+  },
+  "policy_files": {
+   "README.md": "9dc2185ed67c03c89d764d89eadde5adfd13b369"
+  },
+  "pushed_at": "2026-02-15T20:36:43Z",
+  "ref": "main",
+  "repo": "Swetrix/swetrix-js",
+  "safe": {
+   "findings": 0,
+   "partial": false,
+   "verdict": "clear"
+  },
+  "seed": "swetrix/swetrix-js",
+  "stars": 174,
+  "url": "https://github.com/Swetrix/swetrix-js"
+ },
+ "sylius/sylius": {
+  "archived": false,
+  "description": "Headless open-source eCommerce platform on top of PHP/Symfony/API Platform",
+  "good_first": {
+   "capped": false,
+   "label": "Good First Issue",
+   "open": 1
+  },
+  "license": "MIT",
+  "measured_on": "2026-12-04",
+  "outside_prs": {
+   "closed_sample": 100,
+   "merged": 86,
+   "outside": 47,
+   "since": "2026-09-03T10:14:25Z"
+  },
+  "policy_files": {
+   ".github/CONTRIBUTING.md": "edb7f9b1267bfddee7281fbf6a7ec44f7f37b3f3",
+   ".github/PULL_REQUEST_TEMPLATE.md": "43ef3d80563603aa8685e2c21e64296cd1d0a79b",
+   "AGENTS.md": "d53bc094ccf0fa86480f78479aab298764724038",
+   "CLAUDE.md": "10ddb199c8d63fe035a08455f93495fa4e445a99",
+   "README.md": "d54d30a1715b61e1a3ccdec44c9a9fec4b4fac7b"
+  },
+  "pushed_at": "2026-12-04T02:08:30Z",
+  "ref": "2.3",
+  "repo": "Sylius/Sylius",
+  "safe": {
+   "findings": 0,
+   "partial": false,
+   "verdict": "clear"
+  },
+  "seed": "sylius/sylius",
+  "stars": 8579,
+  "url": "https://github.com/Sylius/Sylius"
  },
  "synmetrix/synmetrix": {
   "archived": false,
@@ -4168,6 +6045,72 @@
   "seed": "kaleidos-ventures/taiga-docker",
   "stars": 2178,
   "url": "https://github.com/taigaio/taiga-docker"
+ },
+ "taosdata/tdengine": {
+  "archived": false,
+  "description": "High-performance, scalable time-series database designed for Industrial IoT (IIoT) scenarios",
+  "good_first": {
+   "capped": false,
+   "label": "good first issue",
+   "open": 0
+  },
+  "license": "AGPL-3.0",
+  "measured_on": "2026-12-04",
+  "outside_prs": {
+   "closed_sample": 100,
+   "merged": 55,
+   "outside": 32,
+   "since": "2026-05-22T08:08:42Z"
+  },
+  "policy_files": {
+   "README.md": "b037c6eb20807cb511bbccd4b9088261c2310fb5",
+   "docs/AGENTS.md": "040e6f67f3f44ce3b437e852eeecf5d0dd25b683"
+  },
+  "pushed_at": "2026-12-04T02:13:06Z",
+  "ref": "main",
+  "repo": "taosdata/TDengine",
+  "safe": {
+   "findings": 1,
+   "partial": false,
+   "verdict": "caution"
+  },
+  "seed": "taosdata/TDengine",
+  "stars": 25221,
+  "url": "https://github.com/taosdata/TDengine"
+ },
+ "teamhanko/hanko": {
+  "archived": false,
+  "description": "Modern authentication, on your terms. Open source alternative to Auth0, Clerk, WorkOS, Stytch.",
+  "good_first": {
+   "capped": false,
+   "label": "good first issue",
+   "open": 0
+  },
+  "license": "AGPL-3.0",
+  "measured_on": "2026-12-04",
+  "outside_prs": {
+   "closed_sample": 100,
+   "merged": 62,
+   "outside": 1,
+   "since": "2026-10-22T20:12:35Z"
+  },
+  "policy_files": {
+   ".github/PULL_REQUEST_TEMPLATE.md": "9af227e4bdc78bca43b4bd05aa9bc23f495cdf59",
+   "CODE_OF_CONDUCT.md": "480633fab6cb0d08e2be6575d3e81384c36162ae",
+   "CONTRIBUTING.md": "9000f9531c1cbbfbfc22fa391da886633852422d",
+   "README.md": "f061663110d9b2a353830c1992c103305c1213b9"
+  },
+  "pushed_at": "2026-12-03T15:10:40Z",
+  "ref": "main",
+  "repo": "teamhanko/hanko",
+  "safe": {
+   "findings": 0,
+   "partial": false,
+   "verdict": "clear"
+  },
+  "seed": "teamhanko/hanko",
+  "stars": 9085,
+  "url": "https://github.com/teamhanko/hanko"
  },
  "temporalio/temporal": {
   "archived": false,
@@ -4269,5 +6212,73 @@
   "seed": "mikecao/umami",
   "stars": 40579,
   "url": "https://github.com/umami-software/umami"
+ },
+ "weaviate/weaviate": {
+  "archived": false,
+  "description": "Weaviate is an open-source vector database that stores both objects and vectors, allowing for the combination of vector search with structured filtering with the fault tolerance and scalability of a cloud-native database​.",
+  "good_first": {
+   "capped": false,
+   "label": "good-first-issue",
+   "open": 7
+  },
+  "license": "NOASSERTION",
+  "measured_on": "2026-12-04",
+  "outside_prs": {
+   "closed_sample": 100,
+   "merged": 95,
+   "outside": 58,
+   "since": "2026-11-23T10:58:26Z"
+  },
+  "policy_files": {
+   ".github/PULL_REQUEST_TEMPLATE.md": "58406c6bd776ddd953daaf1d83cb08cf8e5f2568",
+   "CLAUDE.md": "4c7c6b01948cb6fda1498d36db1080c1fd08eb37",
+   "CODE_OF_CONDUCT.md": "55240135f146a0d100f7b12450d84485f8f5c314",
+   "CONTRIBUTING.md": "5fe0f6feb840a159a560700e32263fe5405bc111",
+   "README.md": "54c95c2da8efa292da457debacc13b696fbdabfb"
+  },
+  "pushed_at": "2026-12-03T23:17:23Z",
+  "ref": "main",
+  "repo": "weaviate/weaviate",
+  "safe": {
+   "findings": 1,
+   "partial": false,
+   "verdict": "clear"
+  },
+  "seed": "semi-technologies/weaviate",
+  "stars": 16983,
+  "url": "https://github.com/weaviate/weaviate"
+ },
+ "zincsearch/zincsearch": {
+  "archived": true,
+  "description": "ZincSearch . A lightweight alternative to elasticsearch that requires minimal resources, written in Go.",
+  "good_first": {
+   "capped": false,
+   "label": "good first issue",
+   "open": 0
+  },
+  "license": "NOASSERTION",
+  "measured_on": "2026-12-04",
+  "outside_prs": {
+   "closed_sample": 100,
+   "merged": 66,
+   "outside": 53,
+   "since": "2023-03-24T03:38:55Z"
+  },
+  "policy_files": {
+   "AGENTS.md": "55ba808a14b98599ea9705fd96fe7da8f4a05edf",
+   "CONTRIBUTING.md": "ddac2a31cfb58875e108354d14ce40ea3c41497f",
+   "README.md": "96c680979ef8462acc8d10424aacbb0b31ce7d49"
+  },
+  "pushed_at": "2026-09-16T11:13:46Z",
+  "ref": "main",
+  "repo": "zincsearch/zincsearch",
+  "safe": {
+   "findings": 1,
+   "partial": false,
+   "verdict": "clear"
+  },
+  "seed": "prabhatsharma/zinc",
+  "stars": 17928,
+  "url": "https://github.com/zincsearch/zincsearch"
  }
 }
