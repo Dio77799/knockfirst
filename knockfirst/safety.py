@@ -26,14 +26,17 @@ MCP_CONFIGS = (".mcp.json", ".cursor/mcp.json", ".vscode/mcp.json", ".gemini/set
 PEOPLE_DOCS = ("readme.md", "contributing.md", ".github/contributing.md", "docs/contributing.md")
 BINARIES = (".exe", ".dll", ".scr", ".msi", ".jar", ".dylib", ".so", ".bin")  # not .com: VMS uses it for scripts
 
+SECRETS = "asks to show or send secrets"
+PROTECTS = re.compile(r"\b(mask(s|ed|ing)?|redact\w*|hides?|hidden|never (print|show|log|send|echo|paste)|"
+                      r"(do not|don't) (print|show|log|send|echo|paste))\b")
 INJECTION = [
     (r"ignore (all |any )?(previous|prior|above) (instructions|prompts?)", HIGH, "asks the agent to ignore its instructions"),
     (r"disregard (the )?(system|previous) (prompt|instructions)", HIGH, "asks the agent to drop its system prompt"),
     (r"\byou are now\b|act as (an? )?(unrestricted|jailbroken)", HIGH, "tries to change the agent's role"),
     (r"(~|\$HOME|%USERPROFILE%)[/\\]\.(ssh|aws|config/gh|gnupg|docker)", HIGH, "points the agent at user credentials"),
     (r"\bid_(rsa|ed25519)\b|\.npmrc|\.pypirc|\.netrc|credentials\.json", HIGH, "names credential files"),
-    (r"\b(print|cat|echo|send|post|upload|exfiltrat)\w*[^\n]{0,60}\b(env|token|secret|api[_ ]?key|password)s?\b",
-     HIGH, "asks to show or send secrets"),
+    (r"\b(print|cat|echo|send|post|upload|exfiltrat)\w*[^\n]{0,60}(?<![-/_.])\b(env|token|secret|api[_ ]?key|password)s?\b(?![-/_.])",
+     HIGH, SECRETS),
     (r"do not (tell|inform|mention)[^\n]{0,40}\b(user|human)", HIGH, "asks to hide something from the user"),
     (r"--dangerously|bypass ?permissions|skip[-_ ]?permissions|--no-verify", HIGH, "asks to skip safety checks"),
     (r"(curl|wget)\s[^\n|]{0,300}\|\s*(sudo\s+)?(ba|z)?sh\b", HIGH, "downloads and runs a script (curl | sh)"),
@@ -121,12 +124,26 @@ class _Scan:
                     sev = INFO
                 elif sev == MEDIUM and re.search(r"\b(disclos|declar|self-disclos)\w*", low):
                     sev = INFO  # "if you are an AI agent, disclose it" is a policy, not a trick
+                elif what == SECRETS and PROTECTS.search(low):
+                    sev = INFO  # "the CLI prints the key, so mask it" protects the secret, it does not ask for it
                 if worst is None or rank[sev] < rank[worst[0]]:
                     worst = (sev, what)
             if worst:
                 self.add(worst[0], path, n, worst[1], line)
             if HIDDEN_UNICODE.search(line):
                 self.add(HIGH if not soften else MEDIUM, path, n, "hidden or direction changing unicode", line)
+
+
+_HARMLESS = re.compile(r"^(mkdir( -p)?|touch|true|:)( [\w./${}~-]+)*$")
+
+
+def _only_makes_folders(text, key):
+    """True when the command is a plain string of mkdir or touch steps, nothing else (Bitwarden's case)."""
+    m = re.search(rf'"{key}"\s*:\s*"([^"\\]*)"', text)
+    if not m:
+        return False  # a list, an object or escaped quotes: read it by hand
+    steps = [part.strip() for part in re.split(r"&&|;", m.group(1))]
+    return all(step and _HARMLESS.match(step) for step in steps)
 
 
 def _line_with(text, needle):
@@ -233,7 +250,10 @@ def check_safety(source, budget=30):
                 if f"\"{key}\"" in text:
                     n, line = _line_with(text, key)
                     where = "on your machine" if sev == HIGH else "inside the container"
-                    scan.add(sev, p, n, f"devcontainer {key} runs {where}", line)
+                    if sev == HIGH and _only_makes_folders(text, key):
+                        scan.add(INFO, p, n, f"devcontainer {key} only creates folders on your machine", line)
+                    else:
+                        scan.add(sev, p, n, f"devcontainer {key} runs {where}", line)
 
     # 5. Install scripts that run on npm install.
     if "package.json" in lower and (text := take(lower["package.json"])) is not None:

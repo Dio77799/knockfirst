@@ -74,7 +74,7 @@ BANNED = [
 # Phrases that turn a "do not" into a condition: "do not submit AI code you have not reviewed". They only count
 # inside the same sentence as the rule, so "Please open an issue first unless..." does not soften a ban.
 CONDITION = re.compile(
-    r"\b(without (first )?(a )?(human |careful |manual |your own )?(review|reviewing|understanding|testing|checking|"
+    r"\b(without (first )?(an? |any )?([\w-]+ ){0,2}?(review|reviewing|understanding|testing|checking|"
     r"verifying|disclos\w*|declar\w*|editing)|"
     r"unless|blindly|unreviewed|not (been )?reviewed|(has|have) not (\w+ )?(read|reviewed|tested|understood)|"
     r"don't understand|do not understand|cannot explain|can't explain|"

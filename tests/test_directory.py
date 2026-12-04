@@ -245,7 +245,7 @@ class ClassifierSets(unittest.TestCase):
         return sum(g == e for g, (e, _) in zip(got, cases)), len(cases)
 
     def test_review_set(self):
-        self.assertEqual(self.score("review23.json"), (23, 23))
+        self.assertEqual(self.score("review23.json"), (25, 25))
 
     def test_holdout_set(self):
         self.assertEqual(self.score("holdout.json"), (27, 27))
