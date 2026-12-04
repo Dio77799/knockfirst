@@ -1,5 +1,5 @@
 {
- "count": 184,
+ "count": 207,
  "credits": "Seed list adapted from RunaCapital/awesome-oss-alternatives (MIT). See CREDITS.md.",
  "failed": [
   {
@@ -17,6 +17,14 @@
   {
    "error": "repo porter-dev/porter not found (or it is private)",
    "repo": "porter-dev/porter"
+  },
+  {
+   "error": "repo totumonline/totum-mit not found (or it is private)",
+   "repo": "totumonline/totum-mit"
+  },
+  {
+   "error": "repo vanilla/vanilla not found (or it is private)",
+   "repo": "vanilla/vanilla"
   }
  ],
  "generated": "2026-12-04",
@@ -41,21 +49,21 @@
    },
    "inactive": false,
    "license": "NOASSERTION",
-   "measured_on": "2026-12-03",
+   "measured_on": "2026-12-04",
    "name": "Activepieces",
    "outside_prs": {
     "closed_sample": 100,
-    "merged": 75,
+    "merged": 76,
     "outside": 0,
-    "since": "2026-11-25T11:57:44Z"
+    "since": "2026-11-26T19:34:20Z"
    },
-   "pushed_at": "2026-12-03T02:32:39Z",
+   "pushed_at": "2026-12-03T20:54:13Z",
    "repo": "activepieces/activepieces",
    "safe": "caution",
    "seed_sources": [
     "RunaCapital/awesome-oss-alternatives"
    ],
-   "stars": 25849,
+   "stars": 25872,
    "url": "https://github.com/activepieces/activepieces"
   },
   {
@@ -84,13 +92,13 @@
     "outside": 60,
     "since": "2026-11-17T07:41:37Z"
    },
-   "pushed_at": "2026-12-04T00:11:17Z",
+   "pushed_at": "2026-12-04T11:35:20Z",
    "repo": "airbytehq/airbyte",
    "safe": "danger",
    "seed_sources": [
     "RunaCapital/awesome-oss-alternatives"
    ],
-   "stars": 22478,
+   "stars": 22479,
    "url": "https://github.com/airbytehq/airbyte"
   },
   {
@@ -125,7 +133,7 @@
    "seed_sources": [
     "RunaCapital/awesome-oss-alternatives"
    ],
-   "stars": 16002,
+   "stars": 16003,
    "url": "https://github.com/amplication/amplication"
   },
   {
@@ -150,17 +158,17 @@
    "name": "Apache APISIX",
    "outside_prs": {
     "closed_sample": 100,
-    "merged": 90,
-    "outside": 44,
+    "merged": 89,
+    "outside": 46,
     "since": "2026-10-27T12:22:14Z"
    },
-   "pushed_at": "2026-12-03T13:17:13Z",
+   "pushed_at": "2026-12-04T10:20:36Z",
    "repo": "apache/apisix",
    "safe": "clear",
    "seed_sources": [
     "RunaCapital/awesome-oss-alternatives"
    ],
-   "stars": 17398,
+   "stars": 17400,
    "url": "https://github.com/apache/apisix"
   },
   {
@@ -187,17 +195,17 @@
    "name": "Preset",
    "outside_prs": {
     "closed_sample": 100,
-    "merged": 87,
-    "outside": 42,
-    "since": "2026-11-26T09:26:53Z"
+    "merged": 88,
+    "outside": 40,
+    "since": "2026-11-27T21:33:17Z"
    },
-   "pushed_at": "2026-12-04T01:12:27Z",
+   "pushed_at": "2026-12-04T14:01:49Z",
    "repo": "apache/superset",
    "safe": "danger",
    "seed_sources": [
     "RunaCapital/awesome-oss-alternatives"
    ],
-   "stars": 75789,
+   "stars": 75793,
    "url": "https://github.com/apache/superset"
   },
   {
@@ -288,7 +296,7 @@
    },
    "inactive": false,
    "license": "AGPL-3.0",
-   "measured_on": "2026-12-03",
+   "measured_on": "2026-12-04",
    "name": "AppFlowy",
    "outside_prs": {
     "closed_sample": 100,
@@ -302,7 +310,7 @@
    "seed_sources": [
     "RunaCapital/awesome-oss-alternatives"
    ],
-   "stars": 79894,
+   "stars": 79949,
    "url": "https://github.com/AppFlowy-IO/AppFlowy"
   },
   {
@@ -331,13 +339,13 @@
     "outside": 54,
     "since": "2026-11-13T06:10:34Z"
    },
-   "pushed_at": "2026-12-03T23:25:05Z",
+   "pushed_at": "2026-12-04T06:26:46Z",
    "repo": "appsmithorg/appsmith",
    "safe": "clear",
    "seed_sources": [
     "RunaCapital/awesome-oss-alternatives"
    ],
-   "stars": 41342,
+   "stars": 41344,
    "url": "https://github.com/appsmithorg/appsmith"
   },
   {
@@ -362,17 +370,17 @@
    "name": "Appwrite",
    "outside_prs": {
     "closed_sample": 100,
-    "merged": 96,
-    "outside": 9,
-    "since": "2026-12-02T09:52:01Z"
+    "merged": 97,
+    "outside": 7,
+    "since": "2026-12-02T12:33:10Z"
    },
-   "pushed_at": "2026-12-04T01:10:21Z",
+   "pushed_at": "2026-12-04T15:03:54Z",
    "repo": "appwrite/appwrite",
    "safe": "clear",
    "seed_sources": [
     "RunaCapital/awesome-oss-alternatives"
    ],
-   "stars": 58817,
+   "stars": 58847,
    "url": "https://github.com/appwrite/appwrite"
   },
   {
@@ -396,12 +404,12 @@
    "measured_on": "2026-12-04",
    "name": "AceBase",
    "outside_prs": {
-    "closed_sample": 94,
-    "merged": 81,
+    "closed_sample": 97,
+    "merged": 82,
     "outside": 8,
     "since": "2021-04-19T15:34:53Z"
    },
-   "pushed_at": "2026-12-03T11:51:48Z",
+   "pushed_at": "2026-12-04T15:05:06Z",
    "repo": "appy-one/acebase",
    "safe": "clear",
    "seed_sources": [
@@ -434,16 +442,16 @@
    "outside_prs": {
     "closed_sample": 100,
     "merged": 82,
-    "outside": 73,
-    "since": "2026-11-16T08:33:38Z"
+    "outside": 72,
+    "since": "2026-11-16T12:10:09Z"
    },
-   "pushed_at": "2026-12-03T22:16:36Z",
+   "pushed_at": "2026-12-04T14:28:28Z",
    "repo": "arangodb/arangodb",
    "safe": "clear",
    "seed_sources": [
     "RunaCapital/awesome-oss-alternatives"
    ],
-   "stars": 14310,
+   "stars": 14311,
    "url": "https://github.com/arangodb/arangodb"
   },
   {
@@ -539,17 +547,17 @@
    "name": "Bagisto",
    "outside_prs": {
     "closed_sample": 100,
-    "merged": 73,
-    "outside": 29,
+    "merged": 74,
+    "outside": 30,
     "since": "2026-08-12T05:20:30Z"
    },
-   "pushed_at": "2026-12-03T12:31:16Z",
+   "pushed_at": "2026-12-04T14:11:05Z",
    "repo": "bagisto/bagisto",
    "safe": "clear",
    "seed_sources": [
     "RunaCapital/awesome-oss-alternatives"
    ],
-   "stars": 28449,
+   "stars": 28456,
    "url": "https://github.com/bagisto/bagisto"
   },
   {
@@ -570,7 +578,7 @@
    },
    "inactive": false,
    "license": "AGPL-3.0",
-   "measured_on": "2026-12-03",
+   "measured_on": "2026-12-04",
    "name": "Bangle.io",
    "outside_prs": {
     "closed_sample": 100,
@@ -609,11 +617,11 @@
    "name": "Benthos",
    "outside_prs": {
     "closed_sample": 100,
-    "merged": 76,
+    "merged": 77,
     "outside": 67,
-    "since": "2026-11-04T10:49:52Z"
+    "since": "2026-11-04T18:51:44Z"
    },
-   "pushed_at": "2026-12-03T22:37:31Z",
+   "pushed_at": "2026-12-04T14:58:20Z",
    "repo": "redpanda-data/connect",
    "safe": "clear",
    "seed_sources": [
@@ -644,17 +652,17 @@
    "name": "BitWarden",
    "outside_prs": {
     "closed_sample": 100,
-    "merged": 85,
-    "outside": 63,
-    "since": "2026-11-17T14:29:02Z"
+    "merged": 88,
+    "outside": 62,
+    "since": "2026-11-18T14:43:26Z"
    },
-   "pushed_at": "2026-12-03T22:35:46Z",
+   "pushed_at": "2026-12-04T15:01:36Z",
    "repo": "bitwarden/server",
    "safe": "danger",
    "seed_sources": [
     "RunaCapital/awesome-oss-alternatives"
    ],
-   "stars": 20777,
+   "stars": 20780,
    "url": "https://github.com/bitwarden/server"
   },
   {
@@ -675,7 +683,7 @@
    },
    "inactive": true,
    "license": "NOASSERTION",
-   "measured_on": "2026-12-03",
+   "measured_on": "2026-12-04",
    "name": "Boost Note",
    "outside_prs": {
     "closed_sample": 100,
@@ -749,11 +757,11 @@
    "name": "Budibase",
    "outside_prs": {
     "closed_sample": 100,
-    "merged": 81,
-    "outside": 17,
+    "merged": 79,
+    "outside": 16,
     "since": "2026-11-11T13:38:06Z"
    },
-   "pushed_at": "2026-12-03T18:09:54Z",
+   "pushed_at": "2026-12-04T14:59:06Z",
    "repo": "Budibase/budibase",
    "safe": "caution",
    "seed_sources": [
@@ -784,11 +792,11 @@
    "name": "Builder",
    "outside_prs": {
     "closed_sample": 100,
-    "merged": 92,
-    "outside": 60,
-    "since": "2026-08-18T11:47:50Z"
+    "merged": 93,
+    "outside": 63,
+    "since": "2026-08-24T07:32:45Z"
    },
-   "pushed_at": "2026-12-03T19:35:37Z",
+   "pushed_at": "2026-12-04T14:42:01Z",
    "repo": "BuilderIO/builder",
    "safe": "clear",
    "seed_sources": [
@@ -819,9 +827,9 @@
    "name": "Cal.com",
    "outside_prs": {
     "closed_sample": 100,
-    "merged": 19,
-    "outside": 15,
-    "since": "2026-09-20T07:25:28Z"
+    "merged": 18,
+    "outside": 14,
+    "since": "2026-10-18T07:14:50Z"
    },
    "pushed_at": "2026-11-13T19:35:07Z",
    "repo": "calcom/cal.diy",
@@ -829,7 +837,7 @@
    "seed_sources": [
     "RunaCapital/awesome-oss-alternatives"
    ],
-   "stars": 50575,
+   "stars": 50582,
    "url": "https://github.com/calcom/cal.diy"
   },
   {
@@ -864,7 +872,7 @@
    "seed_sources": [
     "RunaCapital/awesome-oss-alternatives"
    ],
-   "stars": 7674,
+   "stars": 7676,
    "url": "https://github.com/mnfst/llm-gateway"
   },
   {
@@ -1032,7 +1040,7 @@
    },
    "inactive": false,
    "license": "AGPL-3.0",
-   "measured_on": "2026-12-03",
+   "measured_on": "2026-12-04",
    "name": "Notabase",
    "outside_prs": {
     "closed_sample": 100,
@@ -3560,7 +3568,7 @@
    },
    "inactive": false,
    "license": "NOASSERTION",
-   "measured_on": "2026-12-03",
+   "measured_on": "2026-12-04",
    "name": "Focalboard",
    "outside_prs": {
     "closed_sample": 100,
@@ -3574,7 +3582,7 @@
    "seed_sources": [
     "RunaCapital/awesome-oss-alternatives"
    ],
-   "stars": 26582,
+   "stars": 26583,
    "url": "https://github.com/mattermost-community/focalboard"
   },
   {
@@ -4056,21 +4064,21 @@
    },
    "inactive": false,
    "license": "NOASSERTION",
-   "measured_on": "2026-12-03",
+   "measured_on": "2026-12-04",
    "name": "N8N",
    "outside_prs": {
     "closed_sample": 100,
-    "merged": 92,
-    "outside": 53,
-    "since": "2026-12-01T14:10:02Z"
+    "merged": 94,
+    "outside": 40,
+    "since": "2026-12-03T11:06:47Z"
    },
-   "pushed_at": "2026-12-03T03:13:39Z",
+   "pushed_at": "2026-12-04T15:03:15Z",
    "repo": "n8n-io/n8n",
    "safe": "caution",
    "seed_sources": [
     "RunaCapital/awesome-oss-alternatives"
    ],
-   "stars": 212906,
+   "stars": 213104,
    "url": "https://github.com/n8n-io/n8n"
   },
   {
@@ -4592,21 +4600,21 @@
    },
    "inactive": false,
    "license": "NOASSERTION",
-   "measured_on": "2026-12-03",
+   "measured_on": "2026-12-04",
    "name": "Outline",
    "outside_prs": {
     "closed_sample": 100,
     "merged": 100,
     "outside": 0,
-    "since": "2026-11-26T23:59:09Z"
+    "since": "2026-11-27T00:38:30Z"
    },
-   "pushed_at": "2026-12-03T03:12:59Z",
+   "pushed_at": "2026-12-04T13:51:39Z",
    "repo": "outline/outline",
    "safe": "clear",
    "seed_sources": [
     "RunaCapital/awesome-oss-alternatives"
    ],
-   "stars": 41455,
+   "stars": 41476,
    "url": "https://github.com/outline/outline"
   },
   {
@@ -4948,21 +4956,21 @@
    },
    "inactive": false,
    "license": "NOASSERTION",
-   "measured_on": "2026-12-03",
+   "measured_on": "2026-12-04",
    "name": "Pipedream",
    "outside_prs": {
     "closed_sample": 100,
-    "merged": 73,
+    "merged": 75,
     "outside": 34,
     "since": "2026-10-27T19:14:15Z"
    },
-   "pushed_at": "2026-12-02T21:49:07Z",
+   "pushed_at": "2026-12-04T14:35:47Z",
    "repo": "PipedreamHQ/pipedream",
    "safe": "clear",
    "seed_sources": [
     "RunaCapital/awesome-oss-alternatives"
    ],
-   "stars": 11809,
+   "stars": 11810,
    "url": "https://github.com/PipedreamHQ/pipedream"
   },
   {
@@ -6501,22 +6509,272 @@
    },
    "inactive": false,
    "license": "MIT",
-   "measured_on": "2026-12-03",
+   "measured_on": "2026-12-04",
    "name": "Temporal",
    "outside_prs": {
     "closed_sample": 100,
-    "merged": 64,
-    "outside": 44,
-    "since": "2026-11-21T11:28:07Z"
+    "merged": 65,
+    "outside": 49,
+    "since": "2026-11-25T02:51:04Z"
    },
-   "pushed_at": "2026-12-03T03:14:37Z",
+   "pushed_at": "2026-12-04T14:45:14Z",
    "repo": "temporalio/temporal",
    "safe": "clear",
    "seed_sources": [
     "RunaCapital/awesome-oss-alternatives"
    ],
-   "stars": 24848,
+   "stars": 24878,
    "url": "https://github.com/temporalio/temporal"
+  },
+  {
+   "ai": {
+    "status": "unreviewed"
+   },
+   "alternative_to": [
+    "TigerGraph",
+    "Amazon Neptune"
+   ],
+   "category": [
+    "Graph database"
+   ],
+   "description": "TerminusDB is a Knowledge Graph Database with Version Control. Time-travel, reason, collaborate, branch, merge, diff, and query your data with Datalog.",
+   "good_first": {
+    "capped": false,
+    "label": "good first issue",
+    "open": 1
+   },
+   "inactive": false,
+   "license": "Apache-2.0",
+   "measured_on": "2026-12-04",
+   "name": "TerminusDB",
+   "outside_prs": {
+    "closed_sample": 100,
+    "merged": 88,
+    "outside": 0,
+    "since": "2026-10-28T14:12:36Z"
+   },
+   "pushed_at": "2026-12-04T13:41:42Z",
+   "repo": "terminusdb/terminusdb",
+   "safe": "clear",
+   "seed_sources": [
+    "RunaCapital/awesome-oss-alternatives"
+   ],
+   "stars": 3502,
+   "url": "https://github.com/terminusdb/terminusdb"
+  },
+  {
+   "ai": {
+    "status": "unreviewed"
+   },
+   "alternative_to": [
+    "Kdb+"
+   ],
+   "category": [
+    "Timeseries database"
+   ],
+   "description": "A time-series database for high-performance real-time analytics packaged as a Postgres extension",
+   "good_first": {
+    "capped": false,
+    "label": "Good first issue",
+    "open": 1
+   },
+   "inactive": false,
+   "license": "NOASSERTION",
+   "measured_on": "2026-12-04",
+   "name": "TimescaleDB",
+   "outside_prs": {
+    "closed_sample": 100,
+    "merged": 96,
+    "outside": 0,
+    "since": "2026-11-20T14:20:32Z"
+   },
+   "pushed_at": "2026-12-04T14:57:27Z",
+   "repo": "timescale/timescaledb",
+   "safe": "clear",
+   "seed_sources": [
+    "RunaCapital/awesome-oss-alternatives"
+   ],
+   "stars": 23924,
+   "url": "https://github.com/timescale/timescaledb"
+  },
+  {
+   "ai": {
+    "status": "unreviewed"
+   },
+   "alternative_to": [
+    "Contentful"
+   ],
+   "category": [
+    "CMS"
+   ],
+   "description": "TinaCMS is the leading open-source headless CMS that supports Markdown and Visual Editing. Your content is stored in your own GitHub repo 🦙 ❤️",
+   "good_first": {
+    "capped": false,
+    "label": "starter-template",
+    "open": 4
+   },
+   "inactive": false,
+   "license": "Apache-2.0",
+   "measured_on": "2026-12-04",
+   "name": "Tina",
+   "outside_prs": {
+    "closed_sample": 100,
+    "merged": 80,
+    "outside": 13,
+    "since": "2026-10-27T01:53:24Z"
+   },
+   "pushed_at": "2026-12-04T14:56:13Z",
+   "repo": "tinacms/tinacms",
+   "safe": "clear",
+   "seed_sources": [
+    "RunaCapital/awesome-oss-alternatives"
+   ],
+   "stars": 13902,
+   "url": "https://github.com/tinacms/tinacms"
+  },
+  {
+   "ai": {
+    "status": "unreviewed"
+   },
+   "alternative_to": [
+    "WhatsApp",
+    "Telegram"
+   ],
+   "category": [
+    "Messaging"
+   ],
+   "description": "Instant messaging platform. Backend in Go. Clients: Swift iOS, Java Android, JS webapp, scriptable command line; chatbots",
+   "good_first": {
+    "capped": false,
+    "label": null,
+    "open": 0
+   },
+   "inactive": false,
+   "license": "GPL-3.0",
+   "measured_on": "2026-12-04",
+   "name": "Tinode",
+   "outside_prs": {
+    "closed_sample": 100,
+    "merged": 70,
+    "outside": 50,
+    "since": "2022-11-22T00:30:12Z"
+   },
+   "pushed_at": "2026-11-22T14:15:32Z",
+   "repo": "tinode/chat",
+   "safe": "clear",
+   "seed_sources": [
+    "RunaCapital/awesome-oss-alternatives"
+   ],
+   "stars": 13586,
+   "url": "https://github.com/tinode/chat"
+  },
+  {
+   "ai": {
+    "status": "unreviewed"
+   },
+   "alternative_to": [
+    "Lokalise",
+    "Transifex",
+    "Crowdin",
+    "POEditor"
+   ],
+   "category": [
+    "Localization (i18n)"
+   ],
+   "description": "Developer & translator friendly web-based localization platform",
+   "good_first": {
+    "capped": false,
+    "label": "good first issue",
+    "open": 7
+   },
+   "inactive": false,
+   "license": "NOASSERTION",
+   "measured_on": "2026-12-04",
+   "name": "Tolgee",
+   "outside_prs": {
+    "closed_sample": 100,
+    "merged": 94,
+    "outside": 3,
+    "since": "2026-10-14T13:14:18Z"
+   },
+   "pushed_at": "2026-12-04T13:52:08Z",
+   "repo": "tolgee/tolgee-platform",
+   "safe": "caution",
+   "seed_sources": [
+    "RunaCapital/awesome-oss-alternatives"
+   ],
+   "stars": 4168,
+   "url": "https://github.com/tolgee/tolgee-platform"
+  },
+  {
+   "ai": {
+    "status": "unreviewed"
+   },
+   "alternative_to": [
+    "Retool"
+   ],
+   "category": [
+    "Internal Tools"
+   ],
+   "description": "Open-source foundation of ToolJet AI - the enterprise app generation platform for internal tools, dashboards, business applications, workflows and AI agents. Build visually, from a prompt, or from Cla",
+   "good_first": {
+    "capped": false,
+    "label": "good first issue",
+    "open": 9
+   },
+   "inactive": false,
+   "license": "AGPL-3.0",
+   "measured_on": "2026-12-04",
+   "name": "Tooljet",
+   "outside_prs": {
+    "closed_sample": 100,
+    "merged": 96,
+    "outside": 0,
+    "since": "2026-11-25T10:22:46Z"
+   },
+   "pushed_at": "2026-12-04T12:55:53Z",
+   "repo": "ToolJet/ToolJet",
+   "safe": "caution",
+   "seed_sources": [
+    "RunaCapital/awesome-oss-alternatives"
+   ],
+   "stars": 41351,
+   "url": "https://github.com/ToolJet/ToolJet"
+  },
+  {
+   "ai": {
+    "status": "unreviewed"
+   },
+   "alternative_to": [
+    "AWS SageMaker"
+   ],
+   "category": [
+    "ML Ops"
+   ],
+   "description": "Towhee is a framework that is dedicated to making neural data processing pipelines simple and fast.",
+   "good_first": {
+    "capped": false,
+    "label": "good first issue",
+    "open": 0
+   },
+   "inactive": true,
+   "license": "Apache-2.0",
+   "measured_on": "2026-12-04",
+   "name": "Zilliz",
+   "outside_prs": {
+    "closed_sample": 100,
+    "merged": 94,
+    "outside": 89,
+    "since": "2023-05-16T09:29:20Z"
+   },
+   "pushed_at": "2024-10-18T00:01:12Z",
+   "repo": "towhee-io/towhee",
+   "safe": "clear",
+   "seed_sources": [
+    "RunaCapital/awesome-oss-alternatives"
+   ],
+   "stars": 3446,
+   "url": "https://github.com/towhee-io/towhee"
   },
   {
    "ai": {
@@ -6537,7 +6795,7 @@
    },
    "inactive": false,
    "license": "NOASSERTION",
-   "measured_on": "2026-12-03",
+   "measured_on": "2026-12-04",
    "name": "Tracardi",
    "outside_prs": {
     "closed_sample": 100,
@@ -6553,6 +6811,574 @@
    ],
    "stars": 658,
    "url": "https://github.com/Tracardi/tracardi"
+  },
+  {
+   "ai": {
+    "status": "unreviewed"
+   },
+   "alternative_to": [
+    "Medium",
+    "Substack"
+   ],
+   "category": [
+    "CMS"
+   ],
+   "description": "Independent technology for modern publishing, memberships, subscriptions and newsletters.",
+   "good_first": {
+    "capped": false,
+    "label": "good first issue",
+    "open": 2
+   },
+   "inactive": false,
+   "license": "MIT",
+   "measured_on": "2026-12-04",
+   "name": "Ghost",
+   "outside_prs": {
+    "closed_sample": 100,
+    "merged": 88,
+    "outside": 67,
+    "since": "2026-12-02T20:17:55Z"
+   },
+   "pushed_at": "2026-12-04T14:58:46Z",
+   "repo": "TryGhost/Ghost",
+   "safe": "danger",
+   "seed_sources": [
+    "RunaCapital/awesome-oss-alternatives"
+   ],
+   "stars": 55977,
+   "url": "https://github.com/TryGhost/Ghost"
+  },
+  {
+   "ai": {
+    "status": "unreviewed"
+   },
+   "alternative_to": [
+    "Algolia"
+   ],
+   "category": [
+    "Enterprise Search"
+   ],
+   "description": "Open Source alternative to Algolia + Pinecone and an Easier-to-Use alternative to ElasticSearch ⚡ 🔍 ✨ Fast, typo tolerant, in-memory fuzzy Search Engine for building delightful search experiences",
+   "good_first": {
+    "capped": false,
+    "label": null,
+    "open": 0
+   },
+   "inactive": false,
+   "license": "GPL-3.0",
+   "measured_on": "2026-12-04",
+   "name": "TypeSense",
+   "outside_prs": {
+    "closed_sample": 100,
+    "merged": 77,
+    "outside": 75,
+    "since": "2026-03-30T11:17:53Z"
+   },
+   "pushed_at": "2026-11-27T12:06:31Z",
+   "repo": "typesense/typesense",
+   "safe": "clear",
+   "seed_sources": [
+    "RunaCapital/awesome-oss-alternatives"
+   ],
+   "stars": 27207,
+   "url": "https://github.com/typesense/typesense"
+  },
+  {
+   "ai": {
+    "status": "unreviewed"
+   },
+   "alternative_to": [
+    "LaunchDarkly"
+   ],
+   "category": [
+    "Feature flag and toggle management"
+   ],
+   "description": "Open-source feature management platform",
+   "good_first": {
+    "capped": false,
+    "label": "good first issue",
+    "open": 0
+   },
+   "inactive": false,
+   "license": "AGPL-3.0",
+   "measured_on": "2026-12-04",
+   "name": "Unleash",
+   "outside_prs": {
+    "closed_sample": 100,
+    "merged": 66,
+    "outside": 16,
+    "since": "2026-09-28T22:15:07Z"
+   },
+   "pushed_at": "2026-12-04T14:39:17Z",
+   "repo": "Unleash/unleash",
+   "safe": "clear",
+   "seed_sources": [
+    "RunaCapital/awesome-oss-alternatives"
+   ],
+   "stars": 14359,
+   "url": "https://github.com/Unleash/unleash"
+  },
+  {
+   "ai": {
+    "status": "unreviewed"
+   },
+   "alternative_to": [
+    "DataDog",
+    "NewRelic"
+   ],
+   "category": [
+    "Observability and monitoring"
+   ],
+   "description": "Open source APM: OpenTelemetry traces, metrics, and logs",
+   "good_first": {
+    "capped": false,
+    "label": "good first issue",
+    "open": 0
+   },
+   "inactive": false,
+   "license": "AGPL-3.0",
+   "measured_on": "2026-12-04",
+   "name": "Uptrace",
+   "outside_prs": {
+    "closed_sample": 100,
+    "merged": 76,
+    "outside": 38,
+    "since": "2024-02-23T10:40:37Z"
+   },
+   "pushed_at": "2026-12-02T14:15:38Z",
+   "repo": "uptrace/uptrace",
+   "safe": "clear",
+   "seed_sources": [
+    "RunaCapital/awesome-oss-alternatives"
+   ],
+   "stars": 4320,
+   "url": "https://github.com/uptrace/uptrace"
+  },
+  {
+   "ai": {
+    "status": "unreviewed"
+   },
+   "alternative_to": [
+    "Zendesk"
+   ],
+   "category": [
+    "Helpdesk Solution"
+   ],
+   "description": "UVdesk Open Source Community Helpdesk is a comprehensive ticketing support system designed for everyone, offering robust features to streamline customer support and collaboration.",
+   "good_first": {
+    "capped": false,
+    "label": "Good First Issue",
+    "open": 0
+   },
+   "inactive": false,
+   "license": "OSL-3.0",
+   "measured_on": "2026-12-04",
+   "name": "UVDesk",
+   "outside_prs": {
+    "closed_sample": 100,
+    "merged": 69,
+    "outside": 63,
+    "since": "2019-09-16T13:21:35Z"
+   },
+   "pushed_at": "2026-10-07T09:36:25Z",
+   "repo": "uvdesk/community-skeleton",
+   "safe": "clear",
+   "seed_sources": [
+    "RunaCapital/awesome-oss-alternatives"
+   ],
+   "stars": 19679,
+   "url": "https://github.com/uvdesk/community-skeleton"
+  },
+  {
+   "ai": {
+    "status": "unreviewed"
+   },
+   "alternative_to": [
+    "Slack"
+   ],
+   "category": [
+    "Messaging"
+   ],
+   "description": "A glossy Matrix collaboration client for the web.",
+   "good_first": {
+    "capped": false,
+    "label": null,
+    "open": 0
+   },
+   "inactive": false,
+   "license": "AGPL-3.0",
+   "measured_on": "2026-12-04",
+   "name": "Element",
+   "outside_prs": {
+    "closed_sample": 100,
+    "merged": 95,
+    "outside": 19,
+    "since": "2026-11-23T11:12:00Z"
+   },
+   "pushed_at": "2026-12-04T14:58:08Z",
+   "repo": "element-hq/element-web",
+   "safe": "clear",
+   "seed_sources": [
+    "RunaCapital/awesome-oss-alternatives"
+   ],
+   "stars": 13693,
+   "url": "https://github.com/element-hq/element-web"
+  },
+  {
+   "ai": {
+    "status": "unreviewed"
+   },
+   "alternative_to": [
+    "Shopify",
+    "Ecwid"
+   ],
+   "category": [
+    "E-commerce"
+   ],
+   "description": "Open-source headless commerce platform built with TypeScript, NestJS, React, and GraphQL",
+   "good_first": {
+    "capped": false,
+    "label": "🚀 good first task",
+    "open": 1
+   },
+   "inactive": false,
+   "license": "NOASSERTION",
+   "measured_on": "2026-12-04",
+   "name": "Vendure",
+   "outside_prs": {
+    "closed_sample": 100,
+    "merged": 97,
+    "outside": 0,
+    "since": "2026-12-01T05:45:18Z"
+   },
+   "pushed_at": "2026-12-04T14:54:12Z",
+   "repo": "vendurehq/vendure",
+   "safe": "clear",
+   "seed_sources": [
+    "RunaCapital/awesome-oss-alternatives"
+   ],
+   "stars": 8636,
+   "url": "https://github.com/vendurehq/vendure"
+  },
+  {
+   "ai": {
+    "status": "unreviewed"
+   },
+   "alternative_to": [
+    "DataDog",
+    "NewRelic"
+   ],
+   "category": [
+    "Observability and monitoring"
+   ],
+   "description": "VictoriaMetrics: fast, cost-effective monitoring solution and time series database",
+   "good_first": {
+    "capped": false,
+    "label": "good first issue",
+    "open": 1
+   },
+   "inactive": false,
+   "license": "Apache-2.0",
+   "measured_on": "2026-12-04",
+   "name": "VictoriaMetrics",
+   "outside_prs": {
+    "closed_sample": 100,
+    "merged": 68,
+    "outside": 41,
+    "since": "2026-11-10T18:37:19Z"
+   },
+   "pushed_at": "2026-12-04T13:59:30Z",
+   "repo": "VictoriaMetrics/VictoriaMetrics",
+   "safe": "clear",
+   "seed_sources": [
+    "RunaCapital/awesome-oss-alternatives"
+   ],
+   "stars": 18321,
+   "url": "https://github.com/VictoriaMetrics/VictoriaMetrics"
+  },
+  {
+   "ai": {
+    "status": "unreviewed"
+   },
+   "alternative_to": [
+    "Shogun"
+   ],
+   "category": [
+    "E-commerce"
+   ],
+   "description": "Alokai is a Frontend as a Service solution that simplifies composable commerce. It connects all the technologies needed to build and deploy fast & scalable ecommerce frontends. It guides merchants to ",
+   "good_first": {
+    "capped": false,
+    "label": "good first issue",
+    "open": 0
+   },
+   "inactive": false,
+   "license": null,
+   "measured_on": "2026-12-04",
+   "name": "Vue Storefront",
+   "outside_prs": {
+    "closed_sample": 100,
+    "merged": 85,
+    "outside": 32,
+    "since": "2024-11-22T08:18:17Z"
+   },
+   "pushed_at": "2026-06-09T12:03:34Z",
+   "repo": "vuestorefront/vue-storefront",
+   "safe": "clear",
+   "seed_sources": [
+    "RunaCapital/awesome-oss-alternatives"
+   ],
+   "stars": 10960,
+   "url": "https://github.com/vuestorefront/vue-storefront"
+  },
+  {
+   "ai": {
+    "status": "unreviewed"
+   },
+   "alternative_to": [
+    "Okta",
+    "Auth0"
+   ],
+   "category": [
+    "Auth & SSO"
+   ],
+   "description": "Warrant is a highly scalable, centralized authorization service based on Google Zanzibar. Use it to define, enforce, query, and audit application authorization and access control.",
+   "good_first": {
+    "capped": false,
+    "label": "good first issue",
+    "open": 1
+   },
+   "inactive": false,
+   "license": "Apache-2.0",
+   "measured_on": "2026-12-04",
+   "name": "Warrant",
+   "outside_prs": {
+    "closed_sample": 100,
+    "merged": 91,
+    "outside": 53,
+    "since": "2023-10-04T20:26:44Z"
+   },
+   "pushed_at": "2025-12-05T19:39:14Z",
+   "repo": "warrant-dev/warrant",
+   "safe": "clear",
+   "seed_sources": [
+    "RunaCapital/awesome-oss-alternatives"
+   ],
+   "stars": 1339,
+   "url": "https://github.com/warrant-dev/warrant"
+  },
+  {
+   "ai": {
+    "status": "unreviewed"
+   },
+   "alternative_to": [
+    "Contentful"
+   ],
+   "category": [
+    "CMS"
+   ],
+   "description": "Open-source, self-hosted CMS platform on AWS serverless (Lambda, DynamoDB, S3). TypeScript framework with multi-tenancy, lifecycle hooks, GraphQL API, and AI-assisted development via MCP server. Built",
+   "good_first": {
+    "capped": false,
+    "label": null,
+    "open": 0
+   },
+   "inactive": false,
+   "license": "NOASSERTION",
+   "measured_on": "2026-12-04",
+   "name": "Webiny",
+   "outside_prs": {
+    "closed_sample": 100,
+    "merged": 95,
+    "outside": 1,
+    "since": "2026-11-17T08:51:21Z"
+   },
+   "pushed_at": "2026-12-04T12:07:16Z",
+   "repo": "webiny/webiny-js",
+   "safe": "danger",
+   "seed_sources": [
+    "RunaCapital/awesome-oss-alternatives"
+   ],
+   "stars": 8061,
+   "url": "https://github.com/webiny/webiny-js"
+  },
+  {
+   "ai": {
+    "status": "unreviewed"
+   },
+   "alternative_to": [
+    "Retool"
+   ],
+   "category": [
+    "Internal Tools"
+   ],
+   "description": "Code-first platform for workflows, apps and AI agents, on the fastest self-hostable orchestrator (benchmarked against Airflow, Prefect and Temporal). Business teams build with AI, engineers control wh",
+   "good_first": {
+    "capped": false,
+    "label": "good first issue",
+    "open": 0
+   },
+   "inactive": false,
+   "license": "NOASSERTION",
+   "measured_on": "2026-12-04",
+   "name": "Windmill",
+   "outside_prs": {
+    "closed_sample": 100,
+    "merged": 93,
+    "outside": 74,
+    "since": "2026-11-28T18:52:31Z"
+   },
+   "pushed_at": "2026-12-04T14:59:34Z",
+   "repo": "windmill-labs/windmill",
+   "safe": "danger",
+   "seed_sources": [
+    "RunaCapital/awesome-oss-alternatives"
+   ],
+   "stars": 18982,
+   "url": "https://github.com/windmill-labs/windmill"
+  },
+  {
+   "ai": {
+    "status": "unreviewed"
+   },
+   "alternative_to": [
+    "Amazon Aurora",
+    "Google Cloud Spanner"
+   ],
+   "category": [
+    "Relational database"
+   ],
+   "description": "YugabyteDB - the cloud native distributed SQL database for mission-critical applications.",
+   "good_first": {
+    "capped": false,
+    "label": null,
+    "open": 0
+   },
+   "inactive": false,
+   "license": "NOASSERTION",
+   "measured_on": "2026-12-04",
+   "name": "Yugabyte",
+   "outside_prs": {
+    "closed_sample": 100,
+    "merged": 88,
+    "outside": 68,
+    "since": "2026-12-02T17:58:40Z"
+   },
+   "pushed_at": "2026-12-04T14:58:11Z",
+   "repo": "yugabyte/yugabyte-db",
+   "safe": "danger",
+   "seed_sources": [
+    "RunaCapital/awesome-oss-alternatives"
+   ],
+   "stars": 10685,
+   "url": "https://github.com/yugabyte/yugabyte-db"
+  },
+  {
+   "ai": {
+    "status": "unreviewed"
+   },
+   "alternative_to": [
+    "Evernote",
+    "Onenote"
+   ],
+   "category": [
+    "Notetaking"
+   ],
+   "description": "Build your personal knowledge base with Trilium Notes",
+   "good_first": {
+    "capped": false,
+    "label": null,
+    "open": 0
+   },
+   "inactive": false,
+   "license": "AGPL-3.0",
+   "measured_on": "2026-12-04",
+   "name": "Trilium.cc",
+   "outside_prs": {
+    "closed_sample": 100,
+    "merged": 95,
+    "outside": 20,
+    "since": "2026-11-24T05:39:12Z"
+   },
+   "pushed_at": "2026-12-04T06:26:55Z",
+   "repo": "TriliumNext/Trilium",
+   "safe": "danger",
+   "seed_sources": [
+    "RunaCapital/awesome-oss-alternatives"
+   ],
+   "stars": 39274,
+   "url": "https://github.com/TriliumNext/Trilium"
+  },
+  {
+   "ai": {
+    "status": "unreviewed"
+   },
+   "alternative_to": [
+    "Okta",
+    "Auth0"
+   ],
+   "category": [
+    "Auth & SSO"
+   ],
+   "description": "ZITADEL - Identity infrastructure, simplified for you.",
+   "good_first": {
+    "capped": false,
+    "label": "good first issue",
+    "open": 43
+   },
+   "inactive": false,
+   "license": "AGPL-3.0",
+   "measured_on": "2026-12-04",
+   "name": "Zitadel",
+   "outside_prs": {
+    "closed_sample": 100,
+    "merged": 73,
+    "outside": 13,
+    "since": "2026-10-01T17:40:08Z"
+   },
+   "pushed_at": "2026-12-04T11:30:11Z",
+   "repo": "zitadel/zitadel",
+   "safe": "clear",
+   "seed_sources": [
+    "RunaCapital/awesome-oss-alternatives"
+   ],
+   "stars": 15716,
+   "url": "https://github.com/zitadel/zitadel"
+  },
+  {
+   "ai": {
+    "status": "unreviewed"
+   },
+   "alternative_to": [
+    "Slack"
+   ],
+   "category": [
+    "Messaging"
+   ],
+   "description": "Zulip server and web application. Open-source team chat that helps teams stay productive and focused.",
+   "good_first": {
+    "capped": false,
+    "label": null,
+    "open": 0
+   },
+   "inactive": false,
+   "license": "Apache-2.0",
+   "measured_on": "2026-12-04",
+   "name": "Zulip",
+   "outside_prs": {
+    "closed_sample": 100,
+    "merged": 44,
+    "outside": 8,
+    "since": "2026-11-16T10:27:09Z"
+   },
+   "pushed_at": "2026-12-04T08:30:39Z",
+   "repo": "zulip/zulip",
+   "safe": "clear",
+   "seed_sources": [
+    "RunaCapital/awesome-oss-alternatives"
+   ],
+   "stars": 26377,
+   "url": "https://github.com/zulip/zulip"
   }
  ]
 }

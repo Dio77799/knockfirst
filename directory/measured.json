@@ -8,12 +8,12 @@
    "open": 0
   },
   "license": "NOASSERTION",
-  "measured_on": "2026-12-03",
+  "measured_on": "2026-12-04",
   "outside_prs": {
    "closed_sample": 100,
-   "merged": 75,
+   "merged": 76,
    "outside": 0,
-   "since": "2026-11-25T11:57:44Z"
+   "since": "2026-11-26T19:34:20Z"
   },
   "policy_files": {
    ".github/CODE_OF_CONDUCT.md": "56a73ea00d0093e54a2b5ac2b9d750f6a148f018",
@@ -25,7 +25,7 @@
    "docs/CLAUDE.md": "4be1cf7d46ce427e23610f5ac714dd0997318919",
    "docs/README.md": "055c983adbe012e7990378a0d2f784a6379aa0d6"
   },
-  "pushed_at": "2026-12-03T02:32:39Z",
+  "pushed_at": "2026-12-03T20:54:13Z",
   "ref": "main",
   "repo": "activepieces/activepieces",
   "safe": {
@@ -34,7 +34,7 @@
    "verdict": "caution"
   },
   "seed": "activepieces/activepieces",
-  "stars": 25849,
+  "stars": 25872,
   "url": "https://github.com/activepieces/activepieces"
  },
  "airbytehq/airbyte": {
@@ -59,7 +59,7 @@
    "CONTRIBUTING.md": "39fecef295d74da2bbeb4ff5f734b3f16f93a19e",
    "README.md": "3c246a7744820fb2d420d310688ca69475b7ec87"
   },
-  "pushed_at": "2026-12-04T00:11:17Z",
+  "pushed_at": "2026-12-04T11:35:20Z",
   "ref": "master",
   "repo": "airbytehq/airbyte",
   "safe": {
@@ -68,7 +68,7 @@
    "verdict": "danger"
   },
   "seed": "airbytehq/airbyte",
-  "stars": 22478,
+  "stars": 22479,
   "url": "https://github.com/airbytehq/airbyte"
  },
  "amplication/amplication": {
@@ -102,7 +102,7 @@
    "verdict": "clear"
   },
   "seed": "amplication/amplication",
-  "stars": 16002,
+  "stars": 16003,
   "url": "https://github.com/amplication/amplication"
  },
  "apache/apisix": {
@@ -117,8 +117,8 @@
   "measured_on": "2026-12-04",
   "outside_prs": {
    "closed_sample": 100,
-   "merged": 90,
-   "outside": 44,
+   "merged": 89,
+   "outside": 46,
    "since": "2026-10-27T12:22:14Z"
   },
   "policy_files": {
@@ -128,7 +128,7 @@
    "CONTRIBUTING.md": "f495f8a93d117742fc23229d598bb54e07062f5e",
    "README.md": "278ebc905b87ce326fa099f575d28106f02912b1"
   },
-  "pushed_at": "2026-12-03T13:17:13Z",
+  "pushed_at": "2026-12-04T10:20:36Z",
   "ref": "master",
   "repo": "apache/apisix",
   "safe": {
@@ -137,7 +137,7 @@
    "verdict": "clear"
   },
   "seed": "apache/apisix",
-  "stars": 17398,
+  "stars": 17400,
   "url": "https://github.com/apache/apisix"
  },
  "apache/superset": {
@@ -152,9 +152,9 @@
   "measured_on": "2026-12-04",
   "outside_prs": {
    "closed_sample": 100,
-   "merged": 87,
-   "outside": 42,
-   "since": "2026-11-26T09:26:53Z"
+   "merged": 88,
+   "outside": 40,
+   "since": "2026-11-27T21:33:17Z"
   },
   "policy_files": {
    ".github/PULL_REQUEST_TEMPLATE.md": "02de720f752757ebbf5991b9feaff9a630725859",
@@ -165,7 +165,7 @@
    "README.md": "bf39ea8269505e7c64a9cb831ff64fb1638cade9",
    "docs/README.md": "677ad3e2b527a32902f02ff9e3e0b70147205daa"
   },
-  "pushed_at": "2026-12-04T01:12:27Z",
+  "pushed_at": "2026-12-04T14:01:49Z",
   "ref": "master",
   "repo": "apache/superset",
   "safe": {
@@ -174,7 +174,7 @@
    "verdict": "danger"
   },
   "seed": "apache/superset",
-  "stars": 75789,
+  "stars": 75793,
   "url": "https://github.com/apache/superset"
  },
  "apioo/fusio": {
@@ -251,7 +251,7 @@
    "open": 8
   },
   "license": "AGPL-3.0",
-  "measured_on": "2026-12-03",
+  "measured_on": "2026-12-04",
   "outside_prs": {
    "closed_sample": 100,
    "merged": 3,
@@ -273,7 +273,7 @@
    "verdict": "clear"
   },
   "seed": "AppFlowy-IO/appflowy",
-  "stars": 79894,
+  "stars": 79949,
   "url": "https://github.com/AppFlowy-IO/AppFlowy"
  },
  "appsmithorg/appsmith": {
@@ -298,7 +298,7 @@
    "CONTRIBUTING.md": "8252ed59e735f4b01baf31036f3262050821d3f1",
    "README.md": "f41c75cb84fe8c96d806c370eed4d6589f29079d"
   },
-  "pushed_at": "2026-12-03T23:25:05Z",
+  "pushed_at": "2026-12-04T06:26:46Z",
   "ref": "release",
   "repo": "appsmithorg/appsmith",
   "safe": {
@@ -307,7 +307,7 @@
    "verdict": "clear"
   },
   "seed": "appsmithorg/appsmith",
-  "stars": 41342,
+  "stars": 41344,
   "url": "https://github.com/appsmithorg/appsmith"
  },
  "appwrite/appwrite": {
@@ -322,9 +322,9 @@
   "measured_on": "2026-12-04",
   "outside_prs": {
    "closed_sample": 100,
-   "merged": 96,
-   "outside": 9,
-   "since": "2026-12-02T09:52:01Z"
+   "merged": 97,
+   "outside": 7,
+   "since": "2026-12-02T12:33:10Z"
   },
   "policy_files": {
    ".github/PULL_REQUEST_TEMPLATE.md": "ab59c97ff7af7e4295163577ea1c27fd0c294d5a",
@@ -333,7 +333,7 @@
    "CONTRIBUTING.md": "f222ca4fa082fc851001de9d0e60cc09af34079c",
    "README.md": "39a96d254f1d23e622630e5004d54a9de331ef7d"
   },
-  "pushed_at": "2026-12-04T01:10:21Z",
+  "pushed_at": "2026-12-04T15:03:54Z",
   "ref": "main",
   "repo": "appwrite/appwrite",
   "safe": {
@@ -342,7 +342,7 @@
    "verdict": "clear"
   },
   "seed": "appwrite/appwrite",
-  "stars": 58817,
+  "stars": 58847,
   "url": "https://github.com/appwrite/appwrite"
  },
  "appy-one/acebase": {
@@ -356,8 +356,8 @@
   "license": "MIT",
   "measured_on": "2026-12-04",
   "outside_prs": {
-   "closed_sample": 94,
-   "merged": 81,
+   "closed_sample": 97,
+   "merged": 82,
    "outside": 8,
    "since": "2021-04-19T15:34:53Z"
   },
@@ -365,7 +365,7 @@
    "README.md": "4333e7fee1edfdf3e2098f966605abf4ef610644",
    "docs/README.md": "e0d238ff006782d450221019eeba06e8d17e1be2"
   },
-  "pushed_at": "2026-12-03T11:51:48Z",
+  "pushed_at": "2026-12-04T15:05:06Z",
   "ref": "master",
   "repo": "appy-one/acebase",
   "safe": {
@@ -390,8 +390,8 @@
   "outside_prs": {
    "closed_sample": 100,
    "merged": 82,
-   "outside": 73,
-   "since": "2026-11-16T08:33:38Z"
+   "outside": 72,
+   "since": "2026-11-16T12:10:09Z"
   },
   "policy_files": {
    ".github/PULL_REQUEST_TEMPLATE.md": "67b0fc3d4311a82b313e7f93e1ca17e8a5923164",
@@ -399,7 +399,7 @@
    "README": "94578d84625f73a7c003bd69abe1248f15ce9ac3",
    "README.md": "bb885a6b9fdee90bdda9dbbb56026ac049c83627"
   },
-  "pushed_at": "2026-12-03T22:16:36Z",
+  "pushed_at": "2026-12-04T14:28:28Z",
   "ref": "devel",
   "repo": "arangodb/arangodb",
   "safe": {
@@ -408,7 +408,7 @@
    "verdict": "clear"
   },
   "seed": "arangodb/arangodb",
-  "stars": 14310,
+  "stars": 14311,
   "url": "https://github.com/arangodb/arangodb"
  },
  "arp242/goatcounter": {
@@ -487,8 +487,8 @@
   "measured_on": "2026-12-04",
   "outside_prs": {
    "closed_sample": 100,
-   "merged": 73,
-   "outside": 29,
+   "merged": 74,
+   "outside": 30,
    "since": "2026-08-12T05:20:30Z"
   },
   "policy_files": {
@@ -499,7 +499,7 @@
    "CONTRIBUTING.md": "a649133358a83faa75ed2f13b957a3ae3bb107b4",
    "README.md": "cc385c4b5a7d5dbafc34b155d07341417630dccf"
   },
-  "pushed_at": "2026-12-03T12:31:16Z",
+  "pushed_at": "2026-12-04T14:11:05Z",
   "ref": "2.5",
   "repo": "bagisto/bagisto",
   "safe": {
@@ -508,7 +508,7 @@
    "verdict": "clear"
   },
   "seed": "bagisto/bagisto",
-  "stars": 28449,
+  "stars": 28456,
   "url": "https://github.com/bagisto/bagisto"
  },
  "bangle-io/bangle-io": {
@@ -520,7 +520,7 @@
    "open": 0
   },
   "license": "AGPL-3.0",
-  "measured_on": "2026-12-03",
+  "measured_on": "2026-12-04",
   "outside_prs": {
    "closed_sample": 100,
    "merged": 92,
@@ -557,25 +557,25 @@
   "measured_on": "2026-12-04",
   "outside_prs": {
    "closed_sample": 100,
-   "merged": 85,
-   "outside": 63,
-   "since": "2026-11-17T14:29:02Z"
+   "merged": 88,
+   "outside": 62,
+   "since": "2026-11-18T14:43:26Z"
   },
   "policy_files": {
    ".github/PULL_REQUEST_TEMPLATE.md": "224020991d16260d429fb7c397f5bca7cb27ce1a",
    "CONTRIBUTING.md": "2833057bc9e9e8728d189c75c6e6d1ce9e758173",
    "README.md": "34902c207bba3b0cfff6e37e7c695aaa095874a5"
   },
-  "pushed_at": "2026-12-03T22:35:46Z",
+  "pushed_at": "2026-12-04T15:01:36Z",
   "ref": "main",
   "repo": "bitwarden/server",
   "safe": {
-   "findings": 11,
+   "findings": 10,
    "partial": true,
    "verdict": "danger"
   },
   "seed": "bitwarden/server",
-  "stars": 20777,
+  "stars": 20780,
   "url": "https://github.com/bitwarden/server"
  },
  "boostio/boostnote-app": {
@@ -587,7 +587,7 @@
    "open": 0
   },
   "license": "NOASSERTION",
-  "measured_on": "2026-12-03",
+  "measured_on": "2026-12-04",
   "outside_prs": {
    "closed_sample": 100,
    "merged": 60,
@@ -623,8 +623,8 @@
   "measured_on": "2026-12-04",
   "outside_prs": {
    "closed_sample": 100,
-   "merged": 81,
-   "outside": 17,
+   "merged": 79,
+   "outside": 16,
    "since": "2026-11-11T13:38:06Z"
   },
   "policy_files": {
@@ -637,7 +637,7 @@
    "docs/CONTRIBUTING.md": "5371329ddcbb8ac516e5d82ac5b1409e4518c836",
    "pull_request_template.md": "156d167616cfc24b38f3352b9195995c8a089c75"
   },
-  "pushed_at": "2026-12-03T18:09:54Z",
+  "pushed_at": "2026-12-04T14:59:06Z",
   "ref": "master",
   "repo": "Budibase/budibase",
   "safe": {
@@ -661,15 +661,15 @@
   "measured_on": "2026-12-04",
   "outside_prs": {
    "closed_sample": 100,
-   "merged": 92,
-   "outside": 60,
-   "since": "2026-08-18T11:47:50Z"
+   "merged": 93,
+   "outside": 63,
+   "since": "2026-08-24T07:32:45Z"
   },
   "policy_files": {
    "README.md": "96d01422620df1578994f31ad990520290e61138",
    "pull_request_template.md": "f5270a9cc801792ebe119f8da37ccbf2df9d26d9"
   },
-  "pushed_at": "2026-12-03T19:35:37Z",
+  "pushed_at": "2026-12-04T14:42:01Z",
   "ref": "main",
   "repo": "BuilderIO/builder",
   "safe": {
@@ -726,9 +726,9 @@
   "measured_on": "2026-12-04",
   "outside_prs": {
    "closed_sample": 100,
-   "merged": 19,
-   "outside": 15,
-   "since": "2026-09-20T07:25:28Z"
+   "merged": 18,
+   "outside": 14,
+   "since": "2026-10-18T07:14:50Z"
   },
   "policy_files": {
    ".github/PULL_REQUEST_TEMPLATE.md": "43f7554eed07e2f3617534f9a7a32d0f687af7f6",
@@ -747,7 +747,7 @@
    "verdict": "clear"
   },
   "seed": "calendso/calendso",
-  "stars": 50575,
+  "stars": 50582,
   "url": "https://github.com/calcom/cal.diy"
  },
  "cerbos/cerbos": {
@@ -893,7 +893,7 @@
    "open": 0
   },
   "license": "AGPL-3.0",
-  "measured_on": "2026-12-03",
+  "measured_on": "2026-12-04",
   "outside_prs": {
    "closed_sample": 100,
    "merged": 27,
@@ -1638,6 +1638,40 @@
   "seed": "dyrector-io/dyrectorio",
   "stars": 1844,
   "url": "https://github.com/dyrector-io/dyrectorio"
+ },
+ "element-hq/element-web": {
+  "archived": false,
+  "description": "A glossy Matrix collaboration client for the web.",
+  "good_first": {
+   "capped": false,
+   "label": null,
+   "open": 0
+  },
+  "license": "AGPL-3.0",
+  "measured_on": "2026-12-04",
+  "outside_prs": {
+   "closed_sample": 100,
+   "merged": 95,
+   "outside": 19,
+   "since": "2026-11-23T11:12:00Z"
+  },
+  "policy_files": {
+   ".github/PULL_REQUEST_TEMPLATE.md": "85cb65ffe5ef8cf532de8e3c347bf62d16384757",
+   "AGENTS.md": "6741b21e1c0b272bc501cf4f8230eeb3f5d2f6a9",
+   "CONTRIBUTING.md": "88b78494d2b05b9fda89eeb8ab6f1709bbfeeb12",
+   "README.md": "6072adcaa497b5d399166573163cb067fa7cba1b"
+  },
+  "pushed_at": "2026-12-04T14:58:08Z",
+  "ref": "develop",
+  "repo": "element-hq/element-web",
+  "safe": {
+   "findings": 1,
+   "partial": false,
+   "verdict": "clear"
+  },
+  "seed": "vector-im/element-web",
+  "stars": 13693,
+  "url": "https://github.com/element-hq/element-web"
  },
  "encoredev/encore": {
   "archived": false,
@@ -3320,7 +3354,7 @@
    "open": 11
   },
   "license": "NOASSERTION",
-  "measured_on": "2026-12-03",
+  "measured_on": "2026-12-04",
   "outside_prs": {
    "closed_sample": 100,
    "merged": 56,
@@ -3342,7 +3376,7 @@
    "verdict": "clear"
   },
   "seed": "mattermost/focalboard",
-  "stars": 26582,
+  "stars": 26583,
   "url": "https://github.com/mattermost-community/focalboard"
  },
  "mattermost/mattermost": {
@@ -3753,7 +3787,7 @@
    "verdict": "danger"
   },
   "seed": "casejs/case",
-  "stars": 7674,
+  "stars": 7676,
   "url": "https://github.com/mnfst/llm-gateway"
  },
  "n8n-io/n8n": {
@@ -3765,15 +3799,15 @@
    "open": 0
   },
   "license": "NOASSERTION",
-  "measured_on": "2026-12-03",
+  "measured_on": "2026-12-04",
   "outside_prs": {
    "closed_sample": 100,
-   "merged": 92,
-   "outside": 53,
-   "since": "2026-12-01T14:10:02Z"
+   "merged": 94,
+   "outside": 40,
+   "since": "2026-12-03T11:06:47Z"
   },
   "policy_files": {
-   ".github/CLAUDE.md": "2d4b1f74576c4aa45cb25cd5c746c4aa11bc5d89",
+   ".github/CLAUDE.md": "d71f1217ce041b14ec6eae923a9ebb8e509a997d",
    ".github/pull_request_template.md": "2cf98af0919b9c03dbb67984c9b4ffe339d70b1a",
    "AGENTS.md": "660fe6312347b1aa5d02a913cbc209a9dd1e1a91",
    "CLAUDE.md": "43c994c2d3617f947bcb5adf1933e21dabe46bb5",
@@ -3781,7 +3815,7 @@
    "CONTRIBUTING.md": "dc905525bfb9ae7c57f4a352d826b113e6dc62cd",
    "README.md": "2d2053d58750e70ca43f946ab75a6ec5d532f87c"
   },
-  "pushed_at": "2026-12-03T03:13:39Z",
+  "pushed_at": "2026-12-04T15:03:15Z",
   "ref": "master",
   "repo": "n8n-io/n8n",
   "safe": {
@@ -3790,7 +3824,7 @@
    "verdict": "caution"
   },
   "seed": "n8n-io/n8n",
-  "stars": 212906,
+  "stars": 213104,
   "url": "https://github.com/n8n-io/n8n"
  },
  "neo4j/neo4j": {
@@ -4354,19 +4388,19 @@
    "open": 0
   },
   "license": "NOASSERTION",
-  "measured_on": "2026-12-03",
+  "measured_on": "2026-12-04",
   "outside_prs": {
    "closed_sample": 100,
    "merged": 100,
    "outside": 0,
-   "since": "2026-11-26T23:59:09Z"
+   "since": "2026-11-27T00:38:30Z"
   },
   "policy_files": {
    "AGENTS.md": "032e8e2346e33f1df2b5617ebc38bd1d91e8a03e",
    "README.md": "d2322f6e876fedef7110d4374f0f0dd09d514c18",
    "docs/CODE_OF_CONDUCT.md": "67dcad92ac6e5729ce1f5c79ce5df9e7776ad6ca"
   },
-  "pushed_at": "2026-12-03T03:12:59Z",
+  "pushed_at": "2026-12-04T13:51:39Z",
   "ref": "main",
   "repo": "outline/outline",
   "safe": {
@@ -4375,7 +4409,7 @@
    "verdict": "clear"
   },
   "seed": "outline/outline",
-  "stars": 41455,
+  "stars": 41476,
   "url": "https://github.com/outline/outline"
  },
  "owncloud/core": {
@@ -4693,10 +4727,10 @@
    "open": 100
   },
   "license": "NOASSERTION",
-  "measured_on": "2026-12-03",
+  "measured_on": "2026-12-04",
   "outside_prs": {
    "closed_sample": 100,
-   "merged": 73,
+   "merged": 75,
    "outside": 34,
    "since": "2026-10-27T19:14:15Z"
   },
@@ -4705,7 +4739,7 @@
    "CONTRIBUTING.md": "1e3ceb95c692c63c07709d98136242fd6f8fcc6c",
    "README.md": "d055ce1830c7b3a1e384903b9e177948241909f7"
   },
-  "pushed_at": "2026-12-02T21:49:07Z",
+  "pushed_at": "2026-12-04T14:35:47Z",
   "ref": "master",
   "repo": "PipedreamHQ/pipedream",
   "safe": {
@@ -4714,7 +4748,7 @@
    "verdict": "clear"
   },
   "seed": "PipedreamHQ/pipedream",
-  "stars": 11809,
+  "stars": 11810,
   "url": "https://github.com/PipedreamHQ/pipedream"
  },
  "plasmicapp/plasmic": {
@@ -5180,9 +5214,9 @@
   "measured_on": "2026-12-04",
   "outside_prs": {
    "closed_sample": 100,
-   "merged": 76,
+   "merged": 77,
    "outside": 67,
-   "since": "2026-11-04T10:49:52Z"
+   "since": "2026-11-04T18:51:44Z"
   },
   "policy_files": {
    "CLAUDE.md": "626a855219abdc0dab2849871f3376082e7da3e8",
@@ -5190,7 +5224,7 @@
    "README.md": "017e537df48775fd9bce0c7162d4256073e98f77",
    "docs/README.md": "6a16a636bd26ed485c21505c70a67ae5f609a04d"
   },
-  "pushed_at": "2026-12-03T22:37:31Z",
+  "pushed_at": "2026-12-04T14:58:20Z",
   "ref": "main",
   "repo": "redpanda-data/connect",
   "safe": {
@@ -6121,12 +6155,12 @@
    "open": 6
   },
   "license": "MIT",
-  "measured_on": "2026-12-03",
+  "measured_on": "2026-12-04",
   "outside_prs": {
    "closed_sample": 100,
-   "merged": 64,
-   "outside": 44,
-   "since": "2026-11-21T11:28:07Z"
+   "merged": 65,
+   "outside": 49,
+   "since": "2026-11-25T02:51:04Z"
   },
   "policy_files": {
    ".github/PULL_REQUEST_TEMPLATE.md": "68005f6d8b18c6f5fb764f1d157805bdd9864960",
@@ -6135,7 +6169,7 @@
    "README.md": "d89e30ebb9863ea82c9203e1e696170ea9484af9",
    "docs/README.md": "7a3f52d66527b116330c93c9387156a597d0b5f2"
   },
-  "pushed_at": "2026-12-03T03:14:37Z",
+  "pushed_at": "2026-12-04T14:45:14Z",
   "ref": "main",
   "repo": "temporalio/temporal",
   "safe": {
@@ -6144,8 +6178,247 @@
    "verdict": "clear"
   },
   "seed": "temporalio/temporal",
-  "stars": 24848,
+  "stars": 24878,
   "url": "https://github.com/temporalio/temporal"
+ },
+ "terminusdb/terminusdb": {
+  "archived": false,
+  "description": "TerminusDB is a Knowledge Graph Database with Version Control. Time-travel, reason, collaborate, branch, merge, diff, and query your data with Datalog.",
+  "good_first": {
+   "capped": false,
+   "label": "good first issue",
+   "open": 1
+  },
+  "license": "Apache-2.0",
+  "measured_on": "2026-12-04",
+  "outside_prs": {
+   "closed_sample": 100,
+   "merged": 88,
+   "outside": 0,
+   "since": "2026-10-28T14:12:36Z"
+  },
+  "policy_files": {
+   ".github/pull_request_template.md": "600085b2ac3641bb01d5891e562598ccca6a5dda",
+   "AGENTS.md": "7d169ea1dc2305196082ff23a2121350c3e2c2c2",
+   "README.md": "85b1f005ff5e22b57df7acdec42432dec29b083f",
+   "docs/CODE_OF_CONDUCT.MD": "3dd91a032e478f98b89652226c3e8f9900fbcdd5",
+   "docs/CONTRIBUTING.md": "362cc87d065bf88fb69fdd8a5f2a2fcdddd3a36b",
+   "docs/README.md": "567218794fe78315082df7ceaa74d2b2c4dabffb"
+  },
+  "pushed_at": "2026-12-04T13:41:42Z",
+  "ref": "main",
+  "repo": "terminusdb/terminusdb",
+  "safe": {
+   "findings": 0,
+   "partial": false,
+   "verdict": "clear"
+  },
+  "seed": "terminusdb/terminusdb",
+  "stars": 3502,
+  "url": "https://github.com/terminusdb/terminusdb"
+ },
+ "timescale/timescaledb": {
+  "archived": false,
+  "description": "A time-series database for high-performance real-time analytics packaged as a Postgres extension",
+  "good_first": {
+   "capped": false,
+   "label": "Good first issue",
+   "open": 1
+  },
+  "license": "NOASSERTION",
+  "measured_on": "2026-12-04",
+  "outside_prs": {
+   "closed_sample": 100,
+   "merged": 96,
+   "outside": 0,
+   "since": "2026-11-20T14:20:32Z"
+  },
+  "policy_files": {
+   ".github/CODE_OF_CONDUCT.md": "bd7ced8e81cf06a89e6f78671844fcd72439e92d",
+   ".github/PULL_REQUEST_TEMPLATE/pull_request_template.md": "513378d3cc1600639e2f79271fbcb676d91d5029",
+   "CONTRIBUTING.md": "8bc6ba02ec9272d50a93a5c5d3c4b99c5b2ab2f8",
+   "README.md": "04be662918a04f071c8336258b97b37629718f67"
+  },
+  "pushed_at": "2026-12-04T14:57:27Z",
+  "ref": "main",
+  "repo": "timescale/timescaledb",
+  "safe": {
+   "findings": 0,
+   "partial": false,
+   "verdict": "clear"
+  },
+  "seed": "timescale/timescaledb",
+  "stars": 23924,
+  "url": "https://github.com/timescale/timescaledb"
+ },
+ "tinacms/tinacms": {
+  "archived": false,
+  "description": "TinaCMS is the leading open-source headless CMS that supports Markdown and Visual Editing. Your content is stored in your own GitHub repo 🦙 ❤️",
+  "good_first": {
+   "capped": false,
+   "label": "starter-template",
+   "open": 4
+  },
+  "license": "Apache-2.0",
+  "measured_on": "2026-12-04",
+  "outside_prs": {
+   "closed_sample": 100,
+   "merged": 80,
+   "outside": 13,
+   "since": "2026-10-27T01:53:24Z"
+  },
+  "policy_files": {
+   ".github/PULL_REQUEST_TEMPLATE.md": "0df0c2bad40e9f67e9dbb00055521c065dda1110",
+   "AGENTS.md": "ecceb8b8475f057ebdb5d30d2cd81d4a4f5e6aed",
+   "CLAUDE.md": "47dc3e3d863cfb5727b87d785d09abf9743c0a72",
+   "CODE_OF_CONDUCT.md": "909c4377e459928494c3860d0af044c23f00cedc",
+   "CONTRIBUTING.md": "999af9772dadb57e78048c42db8fd3950aa65535",
+   "README.md": "9d8ffc535f3f87d034173ec47d2d9e0b2340e68e"
+  },
+  "pushed_at": "2026-12-04T14:56:13Z",
+  "ref": "main",
+  "repo": "tinacms/tinacms",
+  "safe": {
+   "findings": 0,
+   "partial": true,
+   "verdict": "clear"
+  },
+  "seed": "tinacms/tinacms",
+  "stars": 13902,
+  "url": "https://github.com/tinacms/tinacms"
+ },
+ "tinode/chat": {
+  "archived": false,
+  "description": "Instant messaging platform. Backend in Go. Clients: Swift iOS, Java Android, JS webapp, scriptable command line; chatbots",
+  "good_first": {
+   "capped": false,
+   "label": null,
+   "open": 0
+  },
+  "license": "GPL-3.0",
+  "measured_on": "2026-12-04",
+  "outside_prs": {
+   "closed_sample": 100,
+   "merged": 70,
+   "outside": 50,
+   "since": "2022-11-22T00:30:12Z"
+  },
+  "policy_files": {
+   "CONTRIBUTING.md": "54c80ecc08abc1cebcc7ef478a35b19434294825",
+   "README.md": "4988922d9f6194bd804c84deff11769190e3af2f"
+  },
+  "pushed_at": "2026-11-22T14:15:32Z",
+  "ref": "master",
+  "repo": "tinode/chat",
+  "safe": {
+   "findings": 0,
+   "partial": false,
+   "verdict": "clear"
+  },
+  "seed": "tinode/chat",
+  "stars": 13586,
+  "url": "https://github.com/tinode/chat"
+ },
+ "tolgee/tolgee-platform": {
+  "archived": false,
+  "description": "Developer & translator friendly web-based localization platform",
+  "good_first": {
+   "capped": false,
+   "label": "good first issue",
+   "open": 7
+  },
+  "license": "NOASSERTION",
+  "measured_on": "2026-12-04",
+  "outside_prs": {
+   "closed_sample": 100,
+   "merged": 94,
+   "outside": 3,
+   "since": "2026-10-14T13:14:18Z"
+  },
+  "policy_files": {
+   "AGENTS.md": "86c4c9b858c09edacf9aec7cd1e62803fb702199",
+   "CONTRIBUTING.md": "d82bebbce925d57dba09839dcce5d7bc15d0c7ed",
+   "README.md": "774c2e633e23e980c4556cabbbcc591717c1e524"
+  },
+  "pushed_at": "2026-12-04T13:52:08Z",
+  "ref": "main",
+  "repo": "tolgee/tolgee-platform",
+  "safe": {
+   "findings": 6,
+   "partial": false,
+   "verdict": "caution"
+  },
+  "seed": "tolgee/tolgee-platform",
+  "stars": 4168,
+  "url": "https://github.com/tolgee/tolgee-platform"
+ },
+ "tooljet/tooljet": {
+  "archived": false,
+  "description": "Open-source foundation of ToolJet AI - the enterprise app generation platform for internal tools, dashboards, business applications, workflows and AI agents. Build visually, from a prompt, or from Claude Code, Codex and Cursor over MCP 🚀",
+  "good_first": {
+   "capped": false,
+   "label": "good first issue",
+   "open": 9
+  },
+  "license": "AGPL-3.0",
+  "measured_on": "2026-12-04",
+  "outside_prs": {
+   "closed_sample": 100,
+   "merged": 96,
+   "outside": 0,
+   "since": "2026-11-25T10:22:46Z"
+  },
+  "policy_files": {
+   "AGENTS.md": "de4df1bccfd5d625aee9eedb08cd3bba3ee682c2",
+   "CLAUDE.md": "47dc3e3d863cfb5727b87d785d09abf9743c0a72",
+   "CODE_OF_CONDUCT.md": "bae56e7799dc2965fbecc01ae573d6de80318687",
+   "CONTRIBUTING.md": "a3e05f393cb9087bedbcbd820a3bad146e9dd99e",
+   "README.md": "8e56cf35c2ef95e5e30193ca16d8ec07ec91076e",
+   "docs/README.md": "4b8c48e8f32b40fc166e59ce96de89dbc5a78748"
+  },
+  "pushed_at": "2026-12-04T12:55:53Z",
+  "ref": "main",
+  "repo": "ToolJet/ToolJet",
+  "safe": {
+   "findings": 7,
+   "partial": true,
+   "verdict": "caution"
+  },
+  "seed": "tooljet/tooljet",
+  "stars": 41351,
+  "url": "https://github.com/ToolJet/ToolJet"
+ },
+ "towhee-io/towhee": {
+  "archived": false,
+  "description": "Towhee is a framework that is dedicated to making neural data processing pipelines simple and fast.",
+  "good_first": {
+   "capped": false,
+   "label": "good first issue",
+   "open": 0
+  },
+  "license": "Apache-2.0",
+  "measured_on": "2026-12-04",
+  "outside_prs": {
+   "closed_sample": 100,
+   "merged": 94,
+   "outside": 89,
+   "since": "2023-05-16T09:29:20Z"
+  },
+  "policy_files": {
+   "CONTRIBUTING.md": "e330bafe1a59c497c5a5faeb9953fc0b300ac342",
+   "README.md": "dbb16f75492246d76524b98a69952a0ba0aa38f3"
+  },
+  "pushed_at": "2024-10-18T00:01:12Z",
+  "ref": "main",
+  "repo": "towhee-io/towhee",
+  "safe": {
+   "findings": 0,
+   "partial": false,
+   "verdict": "clear"
+  },
+  "seed": "towhee-io/towhee",
+  "stars": 3446,
+  "url": "https://github.com/towhee-io/towhee"
  },
  "tracardi/tracardi": {
   "archived": false,
@@ -6156,7 +6429,7 @@
    "open": 11
   },
   "license": "NOASSERTION",
-  "measured_on": "2026-12-03",
+  "measured_on": "2026-12-04",
   "outside_prs": {
    "closed_sample": 100,
    "merged": 90,
@@ -6180,6 +6453,110 @@
   "seed": "tracardi/tracardi",
   "stars": 658,
   "url": "https://github.com/Tracardi/tracardi"
+ },
+ "triliumnext/trilium": {
+  "archived": false,
+  "description": "Build your personal knowledge base with Trilium Notes",
+  "good_first": {
+   "capped": false,
+   "label": null,
+   "open": 0
+  },
+  "license": "AGPL-3.0",
+  "measured_on": "2026-12-04",
+  "outside_prs": {
+   "closed_sample": 100,
+   "merged": 95,
+   "outside": 20,
+   "since": "2026-11-24T05:39:12Z"
+  },
+  "policy_files": {
+   ".github/pull_request_template.md": "84a3b59e8db047bc8fa3c94491cbf8c9114216a4",
+   "CLAUDE.md": "ae32d9c0e15e51a657adc4750399b4fa7c7404f4",
+   "CODE_OF_CONDUCT": "123976620ec7e100dd4b0fe0b88ece0b26d5c78f",
+   "CONTRIBUTING.md": "b2d6e6ee854495cfed9063587dfd341322f8fc96",
+   "README.md": "e686e04e62c5659dd7e5c19120ee9e5fc1aed87d",
+   "docs/README.md": "f3eae2b76fc1614c4f5789d2cc778672355da2e2"
+  },
+  "pushed_at": "2026-12-04T06:26:55Z",
+  "ref": "main",
+  "repo": "TriliumNext/Trilium",
+  "safe": {
+   "findings": 5,
+   "partial": true,
+   "verdict": "danger"
+  },
+  "seed": "zadam/trilium",
+  "stars": 39274,
+  "url": "https://github.com/TriliumNext/Trilium"
+ },
+ "tryghost/ghost": {
+  "archived": false,
+  "description": "Independent technology for modern publishing, memberships, subscriptions and newsletters.",
+  "good_first": {
+   "capped": false,
+   "label": "good first issue",
+   "open": 2
+  },
+  "license": "MIT",
+  "measured_on": "2026-12-04",
+  "outside_prs": {
+   "closed_sample": 100,
+   "merged": 88,
+   "outside": 67,
+   "since": "2026-12-02T20:17:55Z"
+  },
+  "policy_files": {
+   ".github/CODE_OF_CONDUCT.md": "d9cd3de5636fa2efa45b824c98f9a923a4679c7c",
+   ".github/CONTRIBUTING.md": "a17fe58f64510f6f61d8e1b2713090ae30bf160b",
+   ".github/PULL_REQUEST_TEMPLATE.md": "c5a429f861952c4b5abbe4f2f3ea77f92f86df3e",
+   "AGENTS.md": "471e250a65eba0185a242be00b51c60e74af35a8",
+   "README.md": "840aae250e9c7ba8e36ab67c3f7107c524611a5f",
+   "docs/README.md": "d3f3b6e9a4a1281f8a28013e776973b1097cf229"
+  },
+  "pushed_at": "2026-12-04T14:58:46Z",
+  "ref": "main",
+  "repo": "TryGhost/Ghost",
+  "safe": {
+   "findings": 10,
+   "partial": true,
+   "verdict": "danger"
+  },
+  "seed": "tryghost/ghost",
+  "stars": 55977,
+  "url": "https://github.com/TryGhost/Ghost"
+ },
+ "typesense/typesense": {
+  "archived": false,
+  "description": "Open Source alternative to Algolia + Pinecone and an Easier-to-Use alternative to ElasticSearch ⚡ 🔍 ✨ Fast, typo tolerant, in-memory fuzzy Search Engine for building delightful search experiences",
+  "good_first": {
+   "capped": false,
+   "label": null,
+   "open": 0
+  },
+  "license": "GPL-3.0",
+  "measured_on": "2026-12-04",
+  "outside_prs": {
+   "closed_sample": 100,
+   "merged": 77,
+   "outside": 75,
+   "since": "2026-03-30T11:17:53Z"
+  },
+  "policy_files": {
+   "CONTRIBUTING.md": "28e5347f0028b50353fc95b3e9e7026e37f2cc5e",
+   "README.md": "77e11acb90664853e610c81637bfc5e092b901ea"
+  },
+  "pushed_at": "2026-11-27T12:06:31Z",
+  "ref": "v31",
+  "repo": "typesense/typesense",
+  "safe": {
+   "findings": 0,
+   "partial": false,
+   "verdict": "clear"
+  },
+  "seed": "typesense/typesense",
+  "stars": 27207,
+  "url": "https://github.com/typesense/typesense"
  },
  "umami-software/umami": {
   "archived": false,
@@ -6212,6 +6589,242 @@
   "seed": "mikecao/umami",
   "stars": 40579,
   "url": "https://github.com/umami-software/umami"
+ },
+ "unleash/unleash": {
+  "archived": false,
+  "description": "Open-source feature management platform",
+  "good_first": {
+   "capped": false,
+   "label": "good first issue",
+   "open": 0
+  },
+  "license": "AGPL-3.0",
+  "measured_on": "2026-12-04",
+  "outside_prs": {
+   "closed_sample": 100,
+   "merged": 66,
+   "outside": 16,
+   "since": "2026-09-28T22:15:07Z"
+  },
+  "policy_files": {
+   ".github/PULL_REQUEST_TEMPLATE.md": "328364574f09fd8fc407485f371d8c5520e63ac3",
+   "AGENTS.md": "12c478395623a28a853b19f7420bbceccaa12ef5",
+   "CLAUDE.md": "47dc3e3d863cfb5727b87d785d09abf9743c0a72",
+   "CODE_OF_CONDUCT.md": "1807b99dffeefd98f5dabf13f705696fd7d0344f",
+   "README.md": "e38c81f3677a29ad0318f3215ec67e22aad30a9e"
+  },
+  "pushed_at": "2026-12-04T14:39:17Z",
+  "ref": "main",
+  "repo": "Unleash/unleash",
+  "safe": {
+   "findings": 2,
+   "partial": false,
+   "verdict": "clear"
+  },
+  "seed": "Unleash/unleash",
+  "stars": 14359,
+  "url": "https://github.com/Unleash/unleash"
+ },
+ "uptrace/uptrace": {
+  "archived": false,
+  "description": "Open source APM: OpenTelemetry traces, metrics, and logs",
+  "good_first": {
+   "capped": false,
+   "label": "good first issue",
+   "open": 0
+  },
+  "license": "AGPL-3.0",
+  "measured_on": "2026-12-04",
+  "outside_prs": {
+   "closed_sample": 100,
+   "merged": 76,
+   "outside": 38,
+   "since": "2024-02-23T10:40:37Z"
+  },
+  "policy_files": {
+   "CONTRIBUTING.md": "8c5c77426822cf89d7da7394c95e643f3c7570c2",
+   "README.md": "31882c8b3a7eb8af2931ae079f291a8c23fafabc"
+  },
+  "pushed_at": "2026-12-02T14:15:38Z",
+  "ref": "master",
+  "repo": "uptrace/uptrace",
+  "safe": {
+   "findings": 0,
+   "partial": false,
+   "verdict": "clear"
+  },
+  "seed": "uptrace/uptrace",
+  "stars": 4320,
+  "url": "https://github.com/uptrace/uptrace"
+ },
+ "uvdesk/community-skeleton": {
+  "archived": false,
+  "description": "UVdesk Open Source Community Helpdesk is a comprehensive ticketing support system designed for everyone, offering robust features to streamline customer support and collaboration.",
+  "good_first": {
+   "capped": false,
+   "label": "Good First Issue",
+   "open": 0
+  },
+  "license": "OSL-3.0",
+  "measured_on": "2026-12-04",
+  "outside_prs": {
+   "closed_sample": 100,
+   "merged": 69,
+   "outside": 63,
+   "since": "2019-09-16T13:21:35Z"
+  },
+  "policy_files": {
+   ".github/CONTRIBUTING.md": "82c64e891924eeb4e4d0edfcda1b7bac235501b8",
+   ".github/PULL_REQUEST_TEMPLATE.md": "2f57b53c8d6b4978821adc8af92de2c7310652ea",
+   "README.md": "341870ffad06fb4eeaab2e4c33545fd162880bf1"
+  },
+  "pushed_at": "2026-10-07T09:36:25Z",
+  "ref": "master",
+  "repo": "uvdesk/community-skeleton",
+  "safe": {
+   "findings": 0,
+   "partial": false,
+   "verdict": "clear"
+  },
+  "seed": "uvdesk/community-skeleton",
+  "stars": 19679,
+  "url": "https://github.com/uvdesk/community-skeleton"
+ },
+ "vendurehq/vendure": {
+  "archived": false,
+  "description": "Open-source headless commerce platform built with TypeScript, NestJS, React, and GraphQL",
+  "good_first": {
+   "capped": false,
+   "label": "🚀 good first task",
+   "open": 1
+  },
+  "license": "NOASSERTION",
+  "measured_on": "2026-12-04",
+  "outside_prs": {
+   "closed_sample": 100,
+   "merged": 97,
+   "outside": 0,
+   "since": "2026-12-01T05:45:18Z"
+  },
+  "policy_files": {
+   ".github/CODE_OF_CONDUCT.md": "b3f43aef627f851a0756bd4998f8f85bfb43229c",
+   ".github/pull_request_template.md": "d9af20bc4eb27147347aa7f07c7a61ffacdad221",
+   "AGENTS.md": "413d3e2c284a713c65d731735521a3b7a805606b",
+   "CONTRIBUTING.md": "d32fdee37d0bcdbc512c4f7b1f0d621f60357004",
+   "README.md": "49652855028e4f8042b1e6f5c32dcbb8f7429c01",
+   "docs/AGENTS.md": "ecd85b52630ad34b6dc808c25615c6439e783365",
+   "docs/README.md": "0b5b4e62272499e3ea4993e6e332629c1fefbacf"
+  },
+  "pushed_at": "2026-12-04T14:54:12Z",
+  "ref": "master",
+  "repo": "vendurehq/vendure",
+  "safe": {
+   "findings": 0,
+   "partial": false,
+   "verdict": "clear"
+  },
+  "seed": "vendure-ecommerce/vendure",
+  "stars": 8636,
+  "url": "https://github.com/vendurehq/vendure"
+ },
+ "victoriametrics/victoriametrics": {
+  "archived": false,
+  "description": "VictoriaMetrics: fast, cost-effective monitoring solution and time series database",
+  "good_first": {
+   "capped": false,
+   "label": "good first issue",
+   "open": 1
+  },
+  "license": "Apache-2.0",
+  "measured_on": "2026-12-04",
+  "outside_prs": {
+   "closed_sample": 100,
+   "merged": 68,
+   "outside": 41,
+   "since": "2026-11-10T18:37:19Z"
+  },
+  "policy_files": {
+   ".github/pull_request_template.md": "0035a52424626880c62f46db3364752b1ad0af66",
+   "CODE_OF_CONDUCT.md": "33bd9f982548c134d521839cfdffec10ea76b447",
+   "CONTRIBUTING.md": "898160f50ab2634953102a2fd4097a3b8b194f48",
+   "README.md": "a27c6e087a53c2e48ce323a595b94555df5e7cf3"
+  },
+  "pushed_at": "2026-12-04T13:59:30Z",
+  "ref": "master",
+  "repo": "VictoriaMetrics/VictoriaMetrics",
+  "safe": {
+   "findings": 0,
+   "partial": false,
+   "verdict": "clear"
+  },
+  "seed": "VictoriaMetrics/VictoriaMetrics",
+  "stars": 18321,
+  "url": "https://github.com/VictoriaMetrics/VictoriaMetrics"
+ },
+ "vuestorefront/vue-storefront": {
+  "archived": false,
+  "description": "Alokai is a Frontend as a Service solution that simplifies composable commerce. It connects all the technologies needed to build and deploy fast & scalable ecommerce frontends. It guides merchants to deliver exceptional customer experiences quickly and easily.",
+  "good_first": {
+   "capped": false,
+   "label": "good first issue",
+   "open": 0
+  },
+  "license": null,
+  "measured_on": "2026-12-04",
+  "outside_prs": {
+   "closed_sample": 100,
+   "merged": 85,
+   "outside": 32,
+   "since": "2024-11-22T08:18:17Z"
+  },
+  "policy_files": {
+   "README.md": "111568153165269f5301e1ec92c0db2689024c21"
+  },
+  "pushed_at": "2026-06-09T12:03:34Z",
+  "ref": "main",
+  "repo": "vuestorefront/vue-storefront",
+  "safe": {
+   "findings": 0,
+   "partial": false,
+   "verdict": "clear"
+  },
+  "seed": "vuestorefront/vue-storefront",
+  "stars": 10960,
+  "url": "https://github.com/vuestorefront/vue-storefront"
+ },
+ "warrant-dev/warrant": {
+  "archived": false,
+  "description": "Warrant is a highly scalable, centralized authorization service based on Google Zanzibar. Use it to define, enforce, query, and audit application authorization and access control.",
+  "good_first": {
+   "capped": false,
+   "label": "good first issue",
+   "open": 1
+  },
+  "license": "Apache-2.0",
+  "measured_on": "2026-12-04",
+  "outside_prs": {
+   "closed_sample": 100,
+   "merged": 91,
+   "outside": 53,
+   "since": "2023-10-04T20:26:44Z"
+  },
+  "policy_files": {
+   ".github/pull_request_template.md": "891adc9f8fec61a2bf48e69dec4e1cc12c49fa6b",
+   "CODE_OF_CONDUCT.md": "d6e69c13b085bcb7a664b02f9cce26d16c2bcaab",
+   "CONTRIBUTING.md": "6b0674f58a2c41ac5fb208b8314827c683abce3b",
+   "README.md": "15a63e94e2d3938455bb267f554cefd55d813706"
+  },
+  "pushed_at": "2025-12-05T19:39:14Z",
+  "ref": "main",
+  "repo": "warrant-dev/warrant",
+  "safe": {
+   "findings": 0,
+   "partial": false,
+   "verdict": "clear"
+  },
+  "seed": "warrant-dev/warrant",
+  "stars": 1339,
+  "url": "https://github.com/warrant-dev/warrant"
  },
  "weaviate/weaviate": {
   "archived": false,
@@ -6248,6 +6861,111 @@
   "stars": 16983,
   "url": "https://github.com/weaviate/weaviate"
  },
+ "webiny/webiny-js": {
+  "archived": false,
+  "description": "Open-source, self-hosted CMS platform on AWS serverless (Lambda, DynamoDB, S3). TypeScript framework with multi-tenancy, lifecycle hooks, GraphQL API, and AI-assisted development via MCP server. Built for developers at large organizations.",
+  "good_first": {
+   "capped": false,
+   "label": null,
+   "open": 0
+  },
+  "license": "NOASSERTION",
+  "measured_on": "2026-12-04",
+  "outside_prs": {
+   "closed_sample": 100,
+   "merged": 95,
+   "outside": 1,
+   "since": "2026-11-17T08:51:21Z"
+  },
+  "policy_files": {
+   "AGENTS.md": "1a0ed9b8f6c2ab7b8af3f9c25de012a26285309d",
+   "CLAUDE.md": "4d6d417be307e6cd7ed83fb633b05e516a44ac78",
+   "README.md": "8b2dee92c561ce3b7c970c3a9eee6a1391eb6845",
+   "docs/CODE_OF_CONDUCT.md": "d7b2aa70d50a6c2c2e5b2a73aa863f87dd706049",
+   "docs/CONTRIBUTING.md": "f9426789eb6e67007d4d350d563521b928ec17b5",
+   "docs/PULL_REQUEST_TEMPLATE.md": "4a9bf6bace04a6fdc2d0c224fe5a3c7b3a73b79c"
+  },
+  "pushed_at": "2026-12-04T12:07:16Z",
+  "ref": "next",
+  "repo": "webiny/webiny-js",
+  "safe": {
+   "findings": 3,
+   "partial": true,
+   "verdict": "danger"
+  },
+  "seed": "webiny/webiny-js",
+  "stars": 8061,
+  "url": "https://github.com/webiny/webiny-js"
+ },
+ "windmill-labs/windmill": {
+  "archived": false,
+  "description": "Code-first platform for workflows, apps and AI agents, on the fastest self-hostable orchestrator (benchmarked against Airflow, Prefect and Temporal). Business teams build with AI, engineers control what ships. Open-source alternative to Lovable, Retool and n8n.",
+  "good_first": {
+   "capped": false,
+   "label": "good first issue",
+   "open": 0
+  },
+  "license": "NOASSERTION",
+  "measured_on": "2026-12-04",
+  "outside_prs": {
+   "closed_sample": 100,
+   "merged": 93,
+   "outside": 74,
+   "since": "2026-11-28T18:52:31Z"
+  },
+  "policy_files": {
+   ".github/PULL_REQUEST_TEMPLATE.md": "0e022ec8018a79881ac99c8bb3966c0f3dd43d97",
+   "AGENTS.md": "eeb0e8ee074ac87ed4a1ec8d5f6e1f6e4b5cf0de",
+   "CLAUDE.md": "eef4bd20cf972fc2f3c7405fdae3fdcff80e59d4",
+   "CONTRIBUTING.md": "e3bc91fd77b6c7d8d455a3397f3bf93c00b1886a",
+   "README.md": "b7505151d3c748be012b5d7ec541df9bd484a035"
+  },
+  "pushed_at": "2026-12-04T14:59:34Z",
+  "ref": "main",
+  "repo": "windmill-labs/windmill",
+  "safe": {
+   "findings": 7,
+   "partial": true,
+   "verdict": "danger"
+  },
+  "seed": "windmill-labs/windmill",
+  "stars": 18982,
+  "url": "https://github.com/windmill-labs/windmill"
+ },
+ "yugabyte/yugabyte-db": {
+  "archived": false,
+  "description": "YugabyteDB - the cloud native distributed SQL database for mission-critical applications.",
+  "good_first": {
+   "capped": false,
+   "label": null,
+   "open": 0
+  },
+  "license": "NOASSERTION",
+  "measured_on": "2026-12-04",
+  "outside_prs": {
+   "closed_sample": 100,
+   "merged": 88,
+   "outside": 68,
+   "since": "2026-12-02T17:58:40Z"
+  },
+  "policy_files": {
+   "AGENTS.md": "252b10f289781539e67e18b4ba6316900daf6736",
+   "README.md": "33557fcec79d176396b59f80968b849b7f4a465c",
+   "docs/README.md": "61c95c0bebe1cf39d9e444204ccc04de59dae548",
+   "docs/contributing/README.md": "efbdc5da88ad5b9d76f56c9d77353e6fc41cc3ad"
+  },
+  "pushed_at": "2026-12-04T14:58:11Z",
+  "ref": "master",
+  "repo": "yugabyte/yugabyte-db",
+  "safe": {
+   "findings": 4,
+   "partial": true,
+   "verdict": "danger"
+  },
+  "seed": "yugabyte/yugabyte-db",
+  "stars": 10685,
+  "url": "https://github.com/yugabyte/yugabyte-db"
+ },
  "zincsearch/zincsearch": {
   "archived": true,
   "description": "ZincSearch . A lightweight alternative to elasticsearch that requires minimal resources, written in Go.",
@@ -6280,5 +6998,77 @@
   "seed": "prabhatsharma/zinc",
   "stars": 17928,
   "url": "https://github.com/zincsearch/zincsearch"
+ },
+ "zitadel/zitadel": {
+  "archived": false,
+  "description": "ZITADEL - Identity infrastructure, simplified for you.",
+  "good_first": {
+   "capped": false,
+   "label": "good first issue",
+   "open": 43
+  },
+  "license": "AGPL-3.0",
+  "measured_on": "2026-12-04",
+  "outside_prs": {
+   "closed_sample": 100,
+   "merged": 73,
+   "outside": 13,
+   "since": "2026-10-01T17:40:08Z"
+  },
+  "policy_files": {
+   ".github/pull_request_template.md": "2a6bb0e9175e8c285ecc7475676fc86e3dcbccb4",
+   "AGENTS.md": "ddddd144a5f41baa3c875095eb3211090fd22fa3",
+   "CODE_OF_CONDUCT.md": "802168b3422f16a54cb051e21ff3a338786c5d77",
+   "CONTRIBUTING.md": "a238fe955a57b2b4f020eb5b2ec0bf5821b06ae1",
+   "README.md": "0982150a78bb538faae2ba0f01ea092c4fe2afff"
+  },
+  "pushed_at": "2026-12-04T11:30:11Z",
+  "ref": "main",
+  "repo": "zitadel/zitadel",
+  "safe": {
+   "findings": 1,
+   "partial": true,
+   "verdict": "clear"
+  },
+  "seed": "zitadel/zitadel",
+  "stars": 15716,
+  "url": "https://github.com/zitadel/zitadel"
+ },
+ "zulip/zulip": {
+  "archived": false,
+  "description": "Zulip server and web application. Open-source team chat that helps teams stay productive and focused.",
+  "good_first": {
+   "capped": false,
+   "label": null,
+   "open": 0
+  },
+  "license": "Apache-2.0",
+  "measured_on": "2026-12-04",
+  "outside_prs": {
+   "closed_sample": 100,
+   "merged": 44,
+   "outside": 8,
+   "since": "2026-11-16T10:27:09Z"
+  },
+  "policy_files": {
+   ".github/pull_request_template.md": "e1b468aa6f24e633fd4ca91b935ab04788025a53",
+   "AGENTS.md": "71c126bc572a22fd3be60809fab07dc828045d21",
+   "CODE_OF_CONDUCT.md": "059a97b410374a4f1bc06c016705396ef474d2d2",
+   "CONTRIBUTING.md": "1a67347a41b83a55beb889690048a90683ed11ba",
+   "README.md": "1651150492e3757762ebf3a0e2c8c2fb2cb0fa66",
+   "docs/README.md": "d6aca053af9a4f257d4118b194e559714ab4ddd1",
+   "docs/contributing/contributing.md": "f939e75f21a8badb5c40f527abd0e098fe9bc472"
+  },
+  "pushed_at": "2026-12-04T08:30:39Z",
+  "ref": "main",
+  "repo": "zulip/zulip",
+  "safe": {
+   "findings": 2,
+   "partial": true,
+   "verdict": "clear"
+  },
+  "seed": "zulip/zulip",
+  "stars": 26377,
+  "url": "https://github.com/zulip/zulip"
  }
 }
