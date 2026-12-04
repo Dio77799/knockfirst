@@ -146,3 +146,7 @@ trust, and it is why the directory only publishes rules a person checked.
 
 Code: MIT ([LICENSE](LICENSE)). Data in `directory/` and `site/data.json`: CC BY SA 4.0
 ([`LICENSE-DATA`](LICENSE-DATA)). Seed list credits in [CREDITS.md](CREDITS.md).
+
+## Support
+
+knockfirst is free. If it saved you time, you can buy me a coffee on [PayPal](https://paypal.me/Dio77799).
