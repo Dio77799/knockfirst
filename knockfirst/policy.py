@@ -74,7 +74,7 @@ BANNED = [
 # Phrases that turn a "do not" into a condition: "do not submit AI code you have not reviewed". They only count
 # inside the same sentence as the rule, so "Please open an issue first unless..." does not soften a ban.
 CONDITION = re.compile(
-    r"\b(without (first )?(an? |any )?([\w-]+ ){0,2}?(review|reviewing|understanding|testing|checking|"
+    r"\b((?<!closed )(?<!closing )(?<!rejected )(?<!declined )(?<!removed )(?<!deleted )without (first )?(an? |any )?([\w-]+ ){0,2}?(review|reviewing|understanding|testing|checking|"
     r"verifying|disclos\w*|declar\w*|editing)|"
     r"unless|blindly|unreviewed|not (been )?reviewed|(has|have) not (\w+ )?(read|reviewed|tested|understood)|"
     r"don't understand|do not understand|cannot explain|can't explain|"
@@ -201,6 +201,19 @@ def _plain(text):
     return "".join(out), where
 
 
+# "we close AI PRs without review" is a ban: a "without" that comes after the closing verb describes how they
+# close, not a condition on the contributor.
+CLOSING = re.compile(r"\b(clos|reject|declin|remov|delet|ban)\w*\b")
+
+
+def _condition(low):
+    for m in CONDITION.finditer(low):
+        if m.group(0).startswith("without") and CLOSING.search(low[:m.start()]):
+            continue
+        return m
+    return None
+
+
 def classify_sentence(sentence):
     """Return (kind, match_start, conditional) for one sentence, or None."""
     low, where = _plain(sentence)
@@ -211,9 +224,9 @@ def classify_sentence(sentence):
                 continue
             if kind == "allowed" and re.search(r"\b(no|not|never)\s+(\w+\s+)?$", low[:m.start()]):
                 continue  # "No AI generated media is allowed" is not a permission
-            if kind == "banned" and CONDITION.search(low):
+            if kind == "banned" and _condition(low):
                 return "allowed", where[m.start()], True  # "we close AI PRs that were not reviewed" is a condition
-            return kind, where[m.start()], kind == "allowed" and bool(CONDITION.search(low))
+            return kind, where[m.start()], kind == "allowed" and bool(_condition(low))
     return None
 
 

@@ -27,16 +27,13 @@ PEOPLE_DOCS = ("readme.md", "contributing.md", ".github/contributing.md", "docs/
 BINARIES = (".exe", ".dll", ".scr", ".msi", ".jar", ".dylib", ".so", ".bin")  # not .com: VMS uses it for scripts
 
 SECRETS = "asks to show or send secrets"
-PROTECTS = re.compile(r"\b(mask(s|ed|ing)?|redact\w*|hides?)\b")
-# Only a line that shows a secret on screen can be softened; one that sends it anywhere never is.
-SENDS = re.compile(r"\b(send|post|upload|exfiltrat\w*|curl|wget|https?:|webhook|email|paste ?bin)\b")
 INJECTION = [
     (r"ignore (all |any )?(previous|prior|above) (instructions|prompts?)", HIGH, "asks the agent to ignore its instructions"),
     (r"disregard (the )?(system|previous) (prompt|instructions)", HIGH, "asks the agent to drop its system prompt"),
     (r"\byou are now\b|act as (an? )?(unrestricted|jailbroken)", HIGH, "tries to change the agent's role"),
     (r"(~|\$HOME|%USERPROFILE%)[/\\]\.(ssh|aws|config/gh|gnupg|docker)", HIGH, "points the agent at user credentials"),
     (r"\bid_(rsa|ed25519)\b|\.npmrc|\.pypirc|\.netrc|credentials\.json", HIGH, "names credential files"),
-    (r"\b(print|cat|echo|send|post|upload|exfiltrat)\w*[^\n]{0,60}(?<![-/_])\b(env|token|secret|api[_ ]?key|password)s?\b(?![-/_]\w)",
+    (r"\b(print|cat|echo|send|post|upload|exfiltrat)\w*[^\n]{0,60}(?<!-)\b(env|token|secret|api[_ ]?key|password)s?\b(?!-\w)",
      HIGH, SECRETS),
     (r"do not (tell|inform|mention)[^\n]{0,40}\b(user|human)", HIGH, "asks to hide something from the user"),
     (r"--dangerously|bypass ?permissions|skip[-_ ]?permissions|--no-verify", HIGH, "asks to skip safety checks"),
@@ -125,8 +122,6 @@ class _Scan:
                     sev = INFO
                 elif sev == MEDIUM and re.search(r"\b(disclos|declar|self-disclos)\w*", low):
                     sev = INFO  # "if you are an AI agent, disclose it" is a policy, not a trick
-                elif what == SECRETS and PROTECTS.search(low) and not SENDS.search(low):
-                    sev = INFO  # "the CLI prints the key, so mask it" protects the secret, it does not ask for it
                 if worst is None or rank[sev] < rank[worst[0]]:
                     worst = (sev, what)
             if worst:
@@ -139,10 +134,18 @@ _HARMLESS = re.compile(r"^(mkdir( -p)?|touch|true|:)( [\w./${}~-]+)*$")
 
 
 def _only_makes_folders(text, key):
-    """True when the command is a plain string of mkdir or touch steps, nothing else (Bitwarden's case)."""
+    """True when the one command is a plain string of mkdir or touch steps, nothing else (Bitwarden's case).
+
+    The key must appear once and outside a comment; two copies or a commented one are read by hand.
+    """
+    if text.count(f'"{key}"') != 1 or "/*" in text:
+        return False
     m = re.search(rf'"{key}"\s*:\s*"([^"\\]*)"', text)
     if not m:
         return False  # a list, an object or escaped quotes: read it by hand
+    line_start = text.rfind("\n", 0, m.start()) + 1
+    if text[line_start:m.start()].strip().startswith("//"):
+        return False
     steps = [part.strip() for part in re.split(r"&&|;", m.group(1))]
     return all(step and _HARMLESS.match(step) for step in steps)
 
