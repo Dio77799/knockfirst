@@ -142,6 +142,12 @@ trust, and it is why the directory only publishes rules a person checked.
   does not review the code you will build or install.
 - Wrong verdict for a repo? Please open an issue with the link. Fixing those comes first.
 
+## Contributors
+
+Thank you to everyone who helps build this project. When your pull request is merged, a maintainer adds you here with what you did.
+
+- [@Dio77799](https://github.com/Dio77799): author and maintainer
+
 ## License
 
 Code: MIT ([LICENSE](LICENSE)). Data in `directory/` and `site/data.json`: CC BY SA 4.0
