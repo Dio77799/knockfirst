@@ -119,6 +119,29 @@ class WelcomeSentences(unittest.TestCase):
         self.assertNotIn("src/agents.py", picked)
         self.assertEqual(picked[-1], "README.md")
 
+    def test_policy_files_translations_keep_order_and_boundaries(self):
+        paths = ["README.es.md", "CONTRIBUTING.zh-CN.md", "CONTRIBUTING_es.md",
+                 "CONTRIBUTING.pt-BR.md", "CONTRIBUTING.md", "README.md",
+                 "docs/CONTRIBUTING.es.md", "docs/CONTRIBUTING.md",
+                 "vendor/lib/CONTRIBUTING.es.md", "CONTRIBUTING.es.md.bak",
+                 "CONTRIBUTING.es", "docs/nested/CONTRIBUTING.es.md"]
+        self.assertEqual(policy_files(paths), [
+            "CONTRIBUTING.md", "CONTRIBUTING.pt-BR.md", "CONTRIBUTING.zh-CN.md",
+            "CONTRIBUTING_es.md", "docs/CONTRIBUTING.md", "docs/CONTRIBUTING.es.md",
+            "README.md", "README.es.md",
+        ])
+
+    def test_policy_files_translations_preserve_cap_and_case_insensitivity(self):
+        paths = ["CONTRIBUTING.md"] + ["CONTRIBUTING." + lang + ".md" for lang in
+                 ("ar", "de", "es", "fr", "it", "ja", "ko", "nl", "pl", "pt-BR", "ru", "sv", "tr", "uk", "zh-CN")]
+        paths += ["README.md"]
+        picked = policy_files(reversed(paths))
+        self.assertEqual(len(picked), 15)
+        self.assertEqual(picked[0], "CONTRIBUTING.md")
+        self.assertNotIn("README.md", picked)
+        self.assertEqual(policy_files(["Contributing.pt-br.MD", "CONTRIBUTING.MD"]),
+                         ["CONTRIBUTING.MD", "Contributing.pt-br.MD"])
+
 
 class Repo:
     def __init__(self, files):
