@@ -2,10 +2,11 @@
 
     python scripts/score_classifier.py            # prints hits per set and every miss
 
-review23.json is the set the classifier was tuned on and holdout.json was tuned on later too. blind.json was
-written after the rules and scored once: it is the number to trust.
+review23.json and holdout.json were used during tuning. blind.json was written
+after the rules and scored once. Language sets use the lang_*.json file pattern.
 """
 
+import glob
 import json
 import os
 import sys
@@ -30,6 +31,16 @@ def score(name, verbose=True):
     return hits, len(cases)
 
 
-if __name__ == "__main__":
-    for name in ("review23.json", "holdout.json", "blind.json"):
+def main():
+    fixtures = os.path.join(ROOT, "tests", "fixtures")
+    languages = sorted(
+        os.path.basename(path)
+        for path in glob.glob(os.path.join(fixtures, "lang_*.json"))
+        if os.path.basename(path) != "blind.json"
+    )
+    for name in ("review23.json", "holdout.json", "blind.json", *languages):
         score(name)
+
+
+if __name__ == "__main__":
+    main()

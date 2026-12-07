@@ -20,6 +20,9 @@ Add the sentence to `tests/fixtures/review23.json` with the verdict you expect, 
 Do not edit `tests/fixtures/blind.json` to make a number go up: that set exists to tell us how the rules do on
 sentences they were not written for.
 
+For a language baseline, add `tests/fixtures/lang_<code>.json` with the same `[verdict, sentence]` pairs.
+The scorer finds each `lang_*.json` file automatically.
+
 ## Checking AI rules
 
 Only rules in `directory/verified.json` reach the site. To add some, run `python directory/build.py` with a
