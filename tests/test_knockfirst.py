@@ -126,10 +126,21 @@ class WelcomeSentences(unittest.TestCase):
                  "vendor/lib/CONTRIBUTING.es.md", "CONTRIBUTING.es.md.bak",
                  "CONTRIBUTING.es", "docs/nested/CONTRIBUTING.es.md"]
         self.assertEqual(policy_files(paths), [
-            "CONTRIBUTING.md", "CONTRIBUTING.pt-BR.md", "CONTRIBUTING.zh-CN.md",
-            "CONTRIBUTING_es.md", "docs/CONTRIBUTING.md", "docs/CONTRIBUTING.es.md",
+            "CONTRIBUTING.md", "docs/CONTRIBUTING.md", "CONTRIBUTING.pt-BR.md",
+            "CONTRIBUTING.zh-CN.md", "CONTRIBUTING_es.md", "docs/CONTRIBUTING.es.md",
             "README.md", "README.es.md",
         ])
+
+    def test_policy_files_cap_keeps_primary_policies_before_translations(self):
+        languages = ("de", "es", "fr", "it", "ja", "ko", "pt-BR", "ru", "zh-CN", "tr", "pl", "nl")
+        primary = ["CONTRIBUTING.md", "GOVERNANCE.md", "AGENTS.md",
+                   "docs/AI_POLICY.md", ".github/pull_request_template.md"]
+        translations = ["CONTRIBUTING." + lang + ".md" for lang in languages]
+        picked = policy_files(reversed(primary + translations))
+        self.assertEqual(len(picked), 15)
+        self.assertEqual(set(primary) - set(picked), set())
+        self.assertEqual(len(set(translations) - set(picked)), 2)
+        self.assertEqual(set(picked[:len(primary)]), set(primary))
 
     def test_policy_files_translations_preserve_cap_and_case_insensitivity(self):
         paths = ["CONTRIBUTING.md"] + ["CONTRIBUTING." + lang + ".md" for lang in

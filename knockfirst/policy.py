@@ -143,8 +143,8 @@ def policy_files(paths):
         translated = bool(match and match.group("language"))
         if translated:
             name = name[:match.start("language") - 1] + name[match.end("language"):]
-        return ("readme" in path.lower(), "code_of_conduct" in path.lower(), path.count("/"),
-                folder.lower(), name.lower(), translated, path.lower())
+        return ("readme" in path.lower(), "code_of_conduct" in path.lower(), translated,
+                path.count("/"), folder.lower(), name.lower(), path.lower())
 
     picked.sort(key=order)
     return picked[:15]
