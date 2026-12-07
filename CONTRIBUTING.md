@@ -2,6 +2,8 @@
 
 Thanks for helping. Three kinds of help matter most.
 
+First time contributing? You are welcome here. Small steps are fine, and we will help you get to the finish.
+
 ## 1. A verdict is wrong
 
 Open the "This verdict is wrong" issue with a link to the line in the project's own files. If you maintain that
@@ -25,6 +27,12 @@ sentences they were not written for.
 Only rules in `directory/verified.json` reach the site. To add some, run `python directory/build.py` with a
 `GITHUB_TOKEN`, then `python directory/verify.py`, open each quoted line, and pick the verdict. Each entry keeps
 the sha of the policy files, so a later change sends it back to the queue.
+
+## Taking an issue
+
+An issue labeled `good first issue` or `help wanted` is open to anyone. Comment that you are taking it and start,
+no need to wait for approval. If you go quiet for two weeks, someone else can pick it up. A new idea starts with an
+issue, so we agree on the approach before you write code.
 
 ## Tests
 
