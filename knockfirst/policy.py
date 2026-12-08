@@ -19,8 +19,8 @@ ORDER = ["banned", "disclose", "allowed", "unknown"]
 # Files where projects write their rules. Matched on the file name, only near the root.
 POLICY_NAME = re.compile(
     r"^(contributing|contribute|ai[_-]?(policy|usage|use|contributions?|guidelines?)|llm[_-]?(policy|usage)|"
-    r"generative[_-]ai[\w-]*|agents|claude|pull_request_template|governance|readme|code_of_conduct)"
-    r"(\.(md|rst|txt|adoc|markdown))?$", re.I)
+    r"generative[_-]ai[\w-]*?|agents|claude|pull_request_template|governance|readme|code_of_conduct)"
+    r"(?:(?:[._](?P<language>[a-z]{2,3}(?:-[a-z]{2})?))?\.(md|rst|txt|adoc|markdown))?$", re.I)
 POLICY_DIRS = ("", ".github/", "docs/", ".github/pull_request_template/", "doc/", "docs/contributing/")
 AGENT_FILES = {"agents.md", "claude.md", ".cursorrules", ".windsurfrules", "gemini.md",
                ".github/copilot-instructions.md"}
@@ -137,7 +137,16 @@ def policy_files(paths):
             picked.append(p)
         elif re.search(r"(^|/)(ai|llm)[_-]?polic", p, re.I) and p.count("/") <= 3:
             picked.append(p)
-    picked.sort(key=lambda p: ("readme" in p.lower(), "code_of_conduct" in p.lower(), p.count("/"), p.lower()))
+    def order(path):
+        folder, _, name = path.rpartition("/")
+        match = POLICY_NAME.match(name)
+        translated = bool(match and match.group("language"))
+        if translated:
+            name = name[:match.start("language") - 1] + name[match.end("language"):]
+        return ("readme" in path.lower(), "code_of_conduct" in path.lower(), translated,
+                path.count("/"), folder.lower(), name.lower(), path.lower())
+
+    picked.sort(key=order)
     return picked[:15]
 
 
