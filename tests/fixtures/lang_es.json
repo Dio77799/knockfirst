@@ -1,0 +1,50 @@
+[
+  [
+    "banned",
+    "No aceptamos código escrito con herramientas de IA para las contribuciones."
+  ],
+  [
+    "banned",
+    "El proyecto rechaza los cambios generados con IA."
+  ],
+  [
+    "banned",
+    "Las contribuciones creadas con IA no se incorporan al repositorio."
+  ],
+  [
+    "banned",
+    "No envíes parches generados por ChatGPT ni por otros asistentes."
+  ],
+  [
+    "disclose",
+    "Si utilizas IA para escribir código, indícalo en la solicitud de cambio."
+  ],
+  [
+    "disclose",
+    "Declara en el pull request cualquier ayuda de una herramienta de IA."
+  ],
+  [
+    "disclose",
+    "Añade una nota con el nombre del asistente de IA que usaste."
+  ],
+  [
+    "disclose",
+    "Los colaboradores deben informar si usaron IA para preparar el parche."
+  ],
+  [
+    "none",
+    "La integración con un proveedor de LLM requiere pruebas en todos los entornos."
+  ],
+  [
+    "none",
+    "Esta página explica qué significa IA en el contexto de la investigación."
+  ],
+  [
+    "none",
+    "Copilot es el nombre de una función opcional del editor."
+  ],
+  [
+    "allowed",
+    "Puedes usar herramientas de IA para aprender, pero revisa y prueba cada cambio."
+  ]
+]

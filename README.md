@@ -118,10 +118,11 @@ builds ("LLM provider", "AI library"). Each one is classified with plain rules y
 [`policy.py`](knockfirst/policy.py). The strictest rule wins. "Do not send AI code you have not reviewed" is a
 condition, not a ban, so it reads as `allowed (with conditions)`.
 
-How good is it? `python scripts/score_classifier.py` scores it on three sets of sentences in
-[`tests/fixtures`](tests/fixtures). On 3 Dec 2026: 25 of 25 on the set it was tuned on, 27 of 27 on a second
-set, and 24 of 30 on a blind set written after the rules and scored once. The blind number is the one to
-trust, and it is why the directory only publishes rules a person checked.
+How good is it? `python scripts/score_classifier.py` scores it on the tuned, holdout and blind sets.
+It also scores each `lang_*.json` fixture in [`tests/fixtures`](tests/fixtures). On 3 Dec 2026: 25 of 25
+on the set it was tuned on, 27 of 27 on a second set, and 24 of 30 on a blind set written after the rules
+and scored once. The blind number is the one to trust, and it is why the directory only publishes rules a
+person checked.
 
 **Safe** looks for:
 

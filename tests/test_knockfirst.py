@@ -14,6 +14,27 @@ def kind(text):
     return found[0] if found else None
 
 
+class ClassifierScoring(unittest.TestCase):
+    def test_scores_every_language_fixture_and_keeps_blind_explicit(self):
+        from scripts import score_classifier
+        from unittest import mock
+
+        fixtures = os.path.join(score_classifier.ROOT, "tests", "fixtures")
+        paths = [
+            os.path.join(fixtures, "lang_es.json"),
+            os.path.join(fixtures, "lang_fr.json"),
+            os.path.join(fixtures, "blind.json"),
+        ]
+        with mock.patch.object(score_classifier.glob, "glob", return_value=paths):
+            with mock.patch.object(score_classifier, "score") as score:
+                score_classifier.main()
+
+        self.assertEqual(
+            [call.args[0] for call in score.call_args_list],
+            ["review23.json", "holdout.json", "blind.json", "lang_es.json", "lang_fr.json"],
+        )
+
+
 class WelcomeSentences(unittest.TestCase):
     """Sentences modeled on real policies, plus traps that must not be classified."""
 
