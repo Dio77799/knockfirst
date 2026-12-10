@@ -149,6 +149,7 @@ Thank you to everyone who helps build this project. When your pull request is me
 
 - [@Dio77799](https://github.com/Dio77799): author and maintainer
 - [@mangeshraut712](https://github.com/mangeshraut712): reads translated policy files like `CONTRIBUTING.es.md` (#10)
+- [@hamids-ai-automations](https://github.com/hamids-ai-automations): Spanish fixture set and language sets in the scorer (#12)
 
 ## License
 
