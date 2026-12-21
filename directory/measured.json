@@ -556,19 +556,19 @@
    "open": 4
   },
   "license": "NOASSERTION",
-  "measured_on": "2026-12-18",
+  "measured_on": "2026-12-21",
   "outside_prs": {
    "closed_sample": 100,
    "merged": 86,
-   "outside": 72,
-   "since": "2026-12-03T13:47:11Z"
+   "outside": 70,
+   "since": "2026-12-04T11:13:56Z"
   },
   "policy_files": {
    ".github/PULL_REQUEST_TEMPLATE.md": "224020991d16260d429fb7c397f5bca7cb27ce1a",
    "CONTRIBUTING.md": "2833057bc9e9e8728d189c75c6e6d1ce9e758173",
    "README.md": "34902c207bba3b0cfff6e37e7c695aaa095874a5"
   },
-  "pushed_at": "2026-12-18T12:28:53Z",
+  "pushed_at": "2026-12-21T15:44:40Z",
   "ref": "main",
   "repo": "bitwarden/server",
   "safe": {
@@ -577,7 +577,7 @@
    "verdict": "danger"
   },
   "seed": "bitwarden/server",
-  "stars": 20856,
+  "stars": 20877,
   "url": "https://github.com/bitwarden/server"
  },
  "boostio/boostnote-app": {
@@ -589,7 +589,7 @@
    "open": 0
   },
   "license": "NOASSERTION",
-  "measured_on": "2026-12-18",
+  "measured_on": "2026-12-21",
   "outside_prs": {
    "closed_sample": 100,
    "merged": 60,
@@ -610,7 +610,7 @@
    "verdict": "clear"
   },
   "seed": "BoostIO/BoostNote-App",
-  "stars": 4037,
+  "stars": 4036,
   "url": "https://github.com/BoostIO/BoostNote-App"
  },
  "budibase/budibase": {
@@ -622,12 +622,12 @@
    "open": 0
   },
   "license": "NOASSERTION",
-  "measured_on": "2026-12-18",
+  "measured_on": "2026-12-21",
   "outside_prs": {
    "closed_sample": 100,
-   "merged": 87,
+   "merged": 85,
    "outside": 8,
-   "since": "2026-11-26T09:06:41Z"
+   "since": "2026-11-26T12:27:49Z"
   },
   "policy_files": {
    ".github/CODE_OF_CONDUCT.md": "d28e66efdc3572a56495d679d90b2c96fef3c093",
@@ -639,7 +639,7 @@
    "docs/CONTRIBUTING.md": "fb7433195c693afd9f1b77581ff115b8f5b4ed6b",
    "pull_request_template.md": "156d167616cfc24b38f3352b9195995c8a089c75"
   },
-  "pushed_at": "2026-12-18T12:30:03Z",
+  "pushed_at": "2026-12-21T10:51:08Z",
   "ref": "master",
   "repo": "Budibase/budibase",
   "safe": {
@@ -648,7 +648,7 @@
    "verdict": "caution"
   },
   "seed": "Budibase/budibase",
-  "stars": 28479,
+  "stars": 28484,
   "url": "https://github.com/Budibase/budibase"
  },
  "builderio/builder": {
@@ -660,7 +660,7 @@
    "open": 0
   },
   "license": "MIT",
-  "measured_on": "2026-12-18",
+  "measured_on": "2026-12-21",
   "outside_prs": {
    "closed_sample": 100,
    "merged": 96,
@@ -671,7 +671,7 @@
    "README.md": "96d01422620df1578994f31ad990520290e61138",
    "pull_request_template.md": "f5270a9cc801792ebe119f8da37ccbf2df9d26d9"
   },
-  "pushed_at": "2026-12-18T05:05:16Z",
+  "pushed_at": "2026-12-18T21:48:13Z",
   "ref": "main",
   "repo": "BuilderIO/builder",
   "safe": {
@@ -680,7 +680,7 @@
    "verdict": "clear"
   },
   "seed": "builderio/builder",
-  "stars": 8898,
+  "stars": 8902,
   "url": "https://github.com/BuilderIO/builder"
  },
  "buildship-ai/rowy": {
@@ -725,11 +725,11 @@
    "open": 0
   },
   "license": "MIT",
-  "measured_on": "2026-12-18",
+  "measured_on": "2026-12-21",
   "outside_prs": {
    "closed_sample": 100,
-   "merged": 17,
-   "outside": 14,
+   "merged": 15,
+   "outside": 12,
    "since": "2026-10-18T07:14:50Z"
   },
   "policy_files": {
@@ -749,7 +749,7 @@
    "verdict": "clear"
   },
   "seed": "calendso/calendso",
-  "stars": 50937,
+  "stars": 50996,
   "url": "https://github.com/calcom/cal.diy"
  },
  "cerbos/cerbos": {
@@ -761,7 +761,7 @@
    "open": 0
   },
   "license": "Apache-2.0",
-  "measured_on": "2026-12-18",
+  "measured_on": "2026-12-21",
   "outside_prs": {
    "closed_sample": 100,
    "merged": 93,
@@ -774,7 +774,7 @@
    "CONTRIBUTING.md": "07b6438d6adfca7bc67b2e40d8b1e01357e00301",
    "README.md": "b8b5a5f52f0d263b2993c1205ea5469e4603db7d"
   },
-  "pushed_at": "2026-12-16T08:29:22Z",
+  "pushed_at": "2026-12-21T08:48:04Z",
   "ref": "main",
   "repo": "cerbos/cerbos",
   "safe": {
@@ -783,7 +783,7 @@
    "verdict": "clear"
   },
   "seed": "cerbos/cerbos",
-  "stars": 4694,
+  "stars": 4696,
   "url": "https://github.com/cerbos/cerbos"
  },
  "chaos-genius/chaos_genius": {
@@ -795,7 +795,7 @@
    "open": 6
   },
   "license": "MIT",
-  "measured_on": "2026-12-18",
+  "measured_on": "2026-12-21",
   "outside_prs": {
    "closed_sample": 100,
    "merged": 3,
@@ -815,7 +815,7 @@
    "verdict": "clear"
   },
   "seed": "chaos-genius/chaos_genius",
-  "stars": 776,
+  "stars": 777,
   "url": "https://github.com/chaos-genius/chaos_genius"
  },
  "chaskiq/chaskiq": {
@@ -827,7 +827,7 @@
    "open": 0
   },
   "license": "NOASSERTION",
-  "measured_on": "2026-12-18",
+  "measured_on": "2026-12-21",
   "outside_prs": {
    "closed_sample": 100,
    "merged": 79,
@@ -847,7 +847,7 @@
    "verdict": "clear"
   },
   "seed": "chaskiq/chaskiq",
-  "stars": 3585,
+  "stars": 3587,
   "url": "https://github.com/chaskiq/chaskiq"
  },
  "chatwoot/chatwoot": {
@@ -859,12 +859,12 @@
    "open": 8
   },
   "license": "NOASSERTION",
-  "measured_on": "2026-12-18",
+  "measured_on": "2026-12-21",
   "outside_prs": {
    "closed_sample": 100,
-   "merged": 79,
+   "merged": 68,
    "outside": 13,
-   "since": "2026-12-04T07:12:31Z"
+   "since": "2026-12-07T07:40:31Z"
   },
   "policy_files": {
    ".github/PULL_REQUEST_TEMPLATE.md": "cd4d83b387346f1136015bda1b7bf6f79f5636db",
@@ -874,7 +874,7 @@
    "CONTRIBUTING.md": "935bb293e2b9ce20ff5c1159f8dfa40aaefd71fb",
    "README.md": "d8b8ae7a2331ba9eb4002ea7d2911a4ae36bf297"
   },
-  "pushed_at": "2026-12-18T11:25:59Z",
+  "pushed_at": "2026-12-18T16:03:26Z",
   "ref": "develop",
   "repo": "chatwoot/chatwoot",
   "safe": {
@@ -883,7 +883,7 @@
    "verdict": "clear"
   },
   "seed": "chatwoot/chatwoot",
-  "stars": 41627,
+  "stars": 41746,
   "url": "https://github.com/chatwoot/chatwoot"
  },
  "churichard/notabase": {
@@ -895,7 +895,7 @@
    "open": 0
   },
   "license": "AGPL-3.0",
-  "measured_on": "2026-12-18",
+  "measured_on": "2026-12-21",
   "outside_prs": {
    "closed_sample": 100,
    "merged": 27,
@@ -926,12 +926,12 @@
    "open": 0
   },
   "license": "MPL-2.0",
-  "measured_on": "2026-12-18",
+  "measured_on": "2026-12-21",
   "outside_prs": {
    "closed_sample": 100,
-   "merged": 96,
-   "outside": 6,
-   "since": "2026-12-01T00:36:34Z"
+   "merged": 95,
+   "outside": 5,
+   "since": "2026-12-01T01:04:34Z"
   },
   "policy_files": {
    ".github/PULL_REQUEST_TEMPLATE.md": "b4fcbeafad0bdc537c67ed78cb1ede34d8ed14e5",
@@ -941,7 +941,7 @@
    "CONTRIBUTING.md": "6f2667f8b74cbc2dd04b657b42619931efa42db3",
    "README.md": "db14416da4d69e130f595e90f501af7413415dd2"
   },
-  "pushed_at": "2026-12-18T12:13:40Z",
+  "pushed_at": "2026-12-21T14:14:21Z",
   "ref": "main",
   "repo": "cloudquery/cloudquery",
   "safe": {
@@ -950,7 +950,7 @@
    "verdict": "clear"
   },
   "seed": "cloudquery/cloudquery",
-  "stars": 6589,
+  "stars": 6592,
   "url": "https://github.com/cloudquery/cloudquery"
  },
  "concretecms/concretecms": {
@@ -962,7 +962,7 @@
    "open": 0
   },
   "license": "MIT",
-  "measured_on": "2026-12-18",
+  "measured_on": "2026-12-21",
   "outside_prs": {
    "closed_sample": 100,
    "merged": 94,
@@ -997,12 +997,12 @@
    "open": 0
   },
   "license": "Apache-2.0",
-  "measured_on": "2026-12-18",
+  "measured_on": "2026-12-21",
   "outside_prs": {
    "closed_sample": 100,
    "merged": 98,
    "outside": 0,
-   "since": "2026-12-01T13:02:05Z"
+   "since": "2026-12-02T13:11:08Z"
   },
   "policy_files": {
    ".github/pull_request_template.md": "a27fdfd0663c36510e3b2e758081c7b5e7b7fbf6",
@@ -1011,7 +1011,7 @@
    "CONTRIBUTING.md": "bfa97207f6dad1e6f7d01233c79051003ccf7931",
    "README.md": "6dd9a8dce4e197aed8bd2ad634382b8c9049a4b4"
   },
-  "pushed_at": "2026-12-18T11:28:20Z",
+  "pushed_at": "2026-12-21T15:45:25Z",
   "ref": "main",
   "repo": "coollabsio/coolify",
   "safe": {
@@ -1020,7 +1020,7 @@
    "verdict": "caution"
   },
   "seed": "coollabsio/coolify",
-  "stars": 68438,
+  "stars": 68526,
   "url": "https://github.com/coollabsio/coolify"
  },
  "cortexlabs/cortex": {
@@ -1032,7 +1032,7 @@
    "open": 1
   },
   "license": "Apache-2.0",
-  "measured_on": "2026-12-18",
+  "measured_on": "2026-12-21",
   "outside_prs": {
    "closed_sample": 100,
    "merged": 95,
@@ -1054,7 +1054,7 @@
    "verdict": "clear"
   },
   "seed": "cortexlabs/cortex",
-  "stars": 7998,
+  "stars": 7997,
   "url": "https://github.com/cortexlabs/cortex"
  },
  "crate/crate": {
@@ -1066,12 +1066,12 @@
    "open": 3
   },
   "license": "Apache-2.0",
-  "measured_on": "2026-12-18",
+  "measured_on": "2026-12-21",
   "outside_prs": {
    "closed_sample": 100,
    "merged": 96,
-   "outside": 39,
-   "since": "2026-12-02T10:43:23Z"
+   "outside": 40,
+   "since": "2026-12-04T14:16:13Z"
   },
   "policy_files": {
    ".github/PULL_REQUEST_TEMPLATE.md": "ab1641507776eb2c1d69cebe1eebe745b94a0a35",
@@ -1081,7 +1081,7 @@
    "README.rst": "a64c55e429ae5b87d07aca9f4781503e59ebda66",
    "docs/README.rst": "92d8a53c062ed1a75ca606f0ade4a602c2abe42b"
   },
-  "pushed_at": "2026-12-18T12:53:29Z",
+  "pushed_at": "2026-12-21T10:33:58Z",
   "ref": "master",
   "repo": "crate/crate",
   "safe": {
@@ -1090,7 +1090,7 @@
    "verdict": "caution"
   },
   "seed": "crate/crate",
-  "stars": 4460,
+  "stars": 4459,
   "url": "https://github.com/crate/crate"
  },
  "crowdsecurity/crowdsec": {
@@ -1891,12 +1891,12 @@
    "open": 0
   },
   "license": "NOASSERTION",
-  "measured_on": "2026-12-17",
+  "measured_on": "2026-12-21",
   "outside_prs": {
    "closed_sample": 100,
-   "merged": 86,
-   "outside": 14,
-   "since": "2026-12-14T16:40:05Z"
+   "merged": 89,
+   "outside": 12,
+   "since": "2026-12-16T16:04:49Z"
   },
   "policy_files": {
    ".github/pull_request_template.md": "71aae5a11cfdf2a6aa5ac6c90a301cb8a351df8c",
@@ -1908,7 +1908,7 @@
    "README.md": "d1ad903602f4d3ab5b7032846ef2002badf04f2d",
    "docs/README.md": "cf551ca52731b49de6acf3ec344b3c3c8cbd06ce"
   },
-  "pushed_at": "2026-12-17T13:15:43Z",
+  "pushed_at": "2026-12-21T15:41:00Z",
   "ref": "main",
   "repo": "formbricks/formbricks",
   "safe": {
@@ -1917,7 +1917,7 @@
    "verdict": "clear"
   },
   "seed": "formbricks/formbricks",
-  "stars": 13405,
+  "stars": 13425,
   "url": "https://github.com/formbricks/formbricks"
  },
  "formio/formio": {
@@ -1929,7 +1929,7 @@
    "open": 0
   },
   "license": "OSL-3.0",
-  "measured_on": "2026-12-17",
+  "measured_on": "2026-12-21",
   "outside_prs": {
    "closed_sample": 100,
    "merged": 59,
@@ -1950,7 +1950,7 @@
    "verdict": "clear"
   },
   "seed": "formio/formio",
-  "stars": 2327,
+  "stars": 2330,
   "url": "https://github.com/formio/formio"
  },
  "formkit/formkit": {
@@ -1962,7 +1962,7 @@
    "open": 0
   },
   "license": "MIT",
-  "measured_on": "2026-12-17",
+  "measured_on": "2026-12-21",
   "outside_prs": {
    "closed_sample": 100,
    "merged": 95,
@@ -1994,12 +1994,12 @@
    "open": 3
   },
   "license": "GPL-3.0",
-  "measured_on": "2026-12-17",
+  "measured_on": "2026-12-21",
   "outside_prs": {
    "closed_sample": 100,
-   "merged": 40,
-   "outside": 11,
-   "since": "2026-12-16T13:24:49Z"
+   "merged": 37,
+   "outside": 21,
+   "since": "2026-12-20T14:55:04Z"
   },
   "policy_files": {
    ".github/CONTRIBUTING.md": "ba6aeff3028eb7d14dfb533c5f9020aeb7ca42e9",
@@ -2009,7 +2009,7 @@
    "CODE_OF_CONDUCT.md": "4a97d8bf976ff1c8cbbc223d4524a35632e59430",
    "README.md": "bb7a8bc2c33033e506dc5c15469aaacfe31ceee5"
   },
-  "pushed_at": "2026-12-17T13:13:57Z",
+  "pushed_at": "2026-12-21T15:40:09Z",
   "ref": "develop",
   "repo": "frappe/erpnext",
   "safe": {
@@ -2018,7 +2018,7 @@
    "verdict": "clear"
   },
   "seed": "frappe/erpnext",
-  "stars": 42238,
+  "stars": 42336,
   "url": "https://github.com/frappe/erpnext"
  },
  "frigadehq/trench": {
@@ -2030,7 +2030,7 @@
    "open": 0
   },
   "license": "MIT",
-  "measured_on": "2026-12-17",
+  "measured_on": "2026-12-21",
   "outside_prs": {
    "closed_sample": 36,
    "merged": 33,
@@ -2049,7 +2049,7 @@
    "verdict": "clear"
   },
   "seed": "FrigadeHQ/trench",
-  "stars": 1681,
+  "stars": 1683,
   "url": "https://github.com/FrigadeHQ/trench"
  },
  "fusionauth/fusionauth-containers": {
@@ -2061,7 +2061,7 @@
    "open": 0
   },
   "license": null,
-  "measured_on": "2026-12-17",
+  "measured_on": "2026-12-21",
   "outside_prs": {
    "closed_sample": 87,
    "merged": 69,
@@ -2071,7 +2071,7 @@
   "policy_files": {
    "README.md": "0e8db2a609d72dc8f067cfba6d504c59eb71ef08"
   },
-  "pushed_at": "2026-12-17T02:31:16Z",
+  "pushed_at": "2026-12-18T01:08:10Z",
   "ref": "develop",
   "repo": "FusionAuth/fusionauth-containers",
   "safe": {
@@ -2092,18 +2092,18 @@
    "open": 0
   },
   "license": "MIT",
-  "measured_on": "2026-12-17",
+  "measured_on": "2026-12-21",
   "outside_prs": {
    "closed_sample": 100,
    "merged": 96,
    "outside": 80,
-   "since": "2026-10-09T17:51:22Z"
+   "since": "2026-10-09T19:35:29Z"
   },
   "policy_files": {
    "CONTRIBUTING.md": "04f985995914fa5818b86c2b81388badb2a51186",
    "README.md": "f3d40393db780c38a3de500b0da4b03f2d10f76a"
   },
-  "pushed_at": "2026-12-15T17:42:25Z",
+  "pushed_at": "2026-12-17T23:35:43Z",
   "ref": "main",
   "repo": "generaltranslation/inlang",
   "safe": {
@@ -2124,12 +2124,12 @@
    "open": 0
   },
   "license": "AGPL-3.0",
-  "measured_on": "2026-12-17",
+  "measured_on": "2026-12-21",
   "outside_prs": {
    "closed_sample": 100,
-   "merged": 91,
+   "merged": 90,
    "outside": 64,
-   "since": "2026-09-08T15:04:06Z"
+   "since": "2026-09-17T09:29:01Z"
   },
   "policy_files": {
    "CODE_OF_CONDUCT.md": "100df100f6f222a84d7d3e9918d771d73a375247",
@@ -2137,7 +2137,7 @@
    "PULL_REQUEST_TEMPLATE.md": "52e94d13efea6b628f6ea70a81a12ca7395393a8",
    "README.md": "ed3f9c563413cd5ec86c52d4686dd349cf033d14"
   },
-  "pushed_at": "2026-12-17T07:26:52Z",
+  "pushed_at": "2026-12-21T11:49:12Z",
   "ref": "main",
   "repo": "getlago/lago",
   "safe": {
@@ -2146,7 +2146,7 @@
    "verdict": "clear"
   },
   "seed": "getlago/lago",
-  "stars": 11002,
+  "stars": 11019,
   "url": "https://github.com/getlago/lago"
  },
  "getsentry/sentry": {
@@ -2158,12 +2158,12 @@
    "open": 0
   },
   "license": "NOASSERTION",
-  "measured_on": "2026-12-17",
+  "measured_on": "2026-12-21",
   "outside_prs": {
    "closed_sample": 100,
-   "merged": 86,
-   "outside": 14,
-   "since": "2026-12-15T22:32:51Z"
+   "merged": 87,
+   "outside": 11,
+   "since": "2026-12-17T22:52:09Z"
   },
   "policy_files": {
    ".github/CONTRIBUTING.md": "70b39cd5bc1407f8493b76d88472fd2c83a1c1f5",
@@ -2172,7 +2172,7 @@
    "CLAUDE.md": "43c994c2d3617f947bcb5adf1933e21dabe46bb5",
    "README.md": "0ec9c2b65d4612c3a9c70eaca316ee870570c905"
   },
-  "pushed_at": "2026-12-17T13:17:26Z",
+  "pushed_at": "2026-12-21T15:38:09Z",
   "ref": "master",
   "repo": "getsentry/sentry",
   "safe": {
@@ -2181,7 +2181,7 @@
    "verdict": "danger"
   },
   "seed": "getsentry/sentry",
-  "stars": 46004,
+  "stars": 46017,
   "url": "https://github.com/getsentry/sentry"
  },
  "gitpod-io/gitpod": {
@@ -2193,7 +2193,7 @@
    "open": 0
   },
   "license": "AGPL-3.0",
-  "measured_on": "2026-12-17",
+  "measured_on": "2026-12-21",
   "outside_prs": {
    "closed_sample": 100,
    "merged": 74,
@@ -2215,7 +2215,7 @@
    "verdict": "clear"
   },
   "seed": "gitpod-io/gitpod",
-  "stars": 13808,
+  "stars": 13805,
   "url": "https://github.com/gitpod-io/gitpod"
  },
  "gitroomhq/postiz-app": {
@@ -2227,7 +2227,7 @@
    "open": 0
   },
   "license": "AGPL-3.0",
-  "measured_on": "2026-12-17",
+  "measured_on": "2026-12-21",
   "outside_prs": {
    "closed_sample": 100,
    "merged": 72,
@@ -2241,7 +2241,7 @@
    "CONTRIBUTING.md": "5d7e804ba0822cbc76831cbb1a158447ad21b5f9",
    "README.md": "1b21e0a0d886e6a5e536837046e35eb86cd3ad31"
   },
-  "pushed_at": "2026-12-17T08:56:16Z",
+  "pushed_at": "2026-12-21T10:17:59Z",
   "ref": "main",
   "repo": "gitroomhq/postiz-app",
   "safe": {
@@ -2250,7 +2250,7 @@
    "verdict": "clear"
   },
   "seed": "gitroomhq/postiz-app",
-  "stars": 43999,
+  "stars": 44277,
   "url": "https://github.com/gitroomhq/postiz-app"
  },
  "glimesh/glimesh.tv": {
@@ -2262,7 +2262,7 @@
    "open": 7
   },
   "license": "NOASSERTION",
-  "measured_on": "2026-12-17",
+  "measured_on": "2026-12-21",
   "outside_prs": {
    "closed_sample": 100,
    "merged": 83,
@@ -2294,20 +2294,20 @@
    "open": 0
   },
   "license": "AGPL-3.0",
-  "measured_on": "2026-12-17",
+  "measured_on": "2026-12-21",
   "outside_prs": {
    "closed_sample": 100,
-   "merged": 92,
+   "merged": 99,
    "outside": 0,
-   "since": "2026-12-11T09:10:05Z"
+   "since": "2026-12-14T09:49:26Z"
   },
   "policy_files": {
    "AGENTS.md": "f703e87e6da831b72a6459684272e3da6bf422f3",
    "CLAUDE.md": "47dc3e3d863cfb5727b87d785d09abf9743c0a72",
    "CONTRIBUTING.md": "e671fad3e946e977fec1f8fae33df723333b608e",
-   "README.md": "6ec4b9ff0ec30723a9d752f5b9de1fa0ea9dae7a"
+   "README.md": "4518a9e7eb3246551ea51d02df5019531f52985a"
   },
-  "pushed_at": "2026-12-17T13:05:20Z",
+  "pushed_at": "2026-12-21T14:22:02Z",
   "ref": "main",
   "repo": "go-vikunja/vikunja",
   "safe": {
@@ -2316,7 +2316,7 @@
    "verdict": "danger"
   },
   "seed": "go-vikunja/api",
-  "stars": 6377,
+  "stars": 6421,
   "url": "https://github.com/go-vikunja/vikunja"
  },
  "grafana/grafana": {
@@ -2328,12 +2328,12 @@
    "open": 0
   },
   "license": "AGPL-3.0",
-  "measured_on": "2026-12-17",
+  "measured_on": "2026-12-21",
   "outside_prs": {
    "closed_sample": 100,
-   "merged": 89,
-   "outside": 60,
-   "since": "2026-12-15T11:46:12Z"
+   "merged": 92,
+   "outside": 79,
+   "since": "2026-12-17T00:26:30Z"
   },
   "policy_files": {
    ".github/AGENTS.md": "25113cf8b98e0cbdc7bb5c5a89d7f83b727d69f2",
@@ -2348,7 +2348,7 @@
    "docs/AGENTS.md": "bbf099b7757ffd633f8e38c8054bdaa6ccddbd90",
    "docs/README.md": "0bf4e8446b5dce0ad22b0968e7b9f927516649b3"
   },
-  "pushed_at": "2026-12-17T13:17:00Z",
+  "pushed_at": "2026-12-21T15:22:07Z",
   "ref": "main",
   "repo": "grafana/grafana",
   "safe": {
@@ -2357,7 +2357,7 @@
    "verdict": "clear"
   },
   "seed": "grafana/grafana",
-  "stars": 78586,
+  "stars": 78647,
   "url": "https://github.com/grafana/grafana"
  },
  "gravitl/netmaker": {
@@ -2369,19 +2369,19 @@
    "open": 0
   },
   "license": "NOASSERTION",
-  "measured_on": "2026-12-17",
+  "measured_on": "2026-12-21",
   "outside_prs": {
    "closed_sample": 100,
-   "merged": 90,
-   "outside": 2,
-   "since": "2026-10-01T13:13:14Z"
+   "merged": 91,
+   "outside": 0,
+   "since": "2026-10-16T16:13:27Z"
   },
   "policy_files": {
    ".github/pull_request_template.md": "9da46e30b6b559a2372e7d1e214e9523da815056",
    "CONTRIBUTING.md": "fdd7461397d317ba0e684fcdf87c93bf6b7dec99",
    "README.md": "c2e365ecc5bea748de254fa221b85a2d220fa95a"
   },
-  "pushed_at": "2026-12-17T11:37:20Z",
+  "pushed_at": "2026-12-21T14:56:17Z",
   "ref": "develop",
   "repo": "gravitl/netmaker",
   "safe": {
@@ -2390,7 +2390,7 @@
    "verdict": "clear"
   },
   "seed": "gravitl/netmaker",
-  "stars": 11914,
+  "stars": 11916,
   "url": "https://github.com/gravitl/netmaker"
  },
  "graylog2/graylog2-server": {
@@ -2402,12 +2402,12 @@
    "open": 12
   },
   "license": "NOASSERTION",
-  "measured_on": "2026-12-17",
+  "measured_on": "2026-12-21",
   "outside_prs": {
    "closed_sample": 100,
-   "merged": 95,
-   "outside": 32,
-   "since": "2026-12-09T14:46:59Z"
+   "merged": 93,
+   "outside": 28,
+   "since": "2026-12-14T08:36:24Z"
   },
   "policy_files": {
    ".github/PULL_REQUEST_TEMPLATE.md": "125c6dba935c167acb905548120f1d06c2e865eb",
@@ -2417,7 +2417,7 @@
    "CONTRIBUTING.md": "c761cfabffd8f36861eaa59d5e97505b33adc189",
    "README.markdown": "4dfe648c918fdd3140a36e1a3f7c70dac6ef38c2"
   },
-  "pushed_at": "2026-12-17T13:22:18Z",
+  "pushed_at": "2026-12-21T15:41:03Z",
   "ref": "master",
   "repo": "Graylog2/graylog2-server",
   "safe": {
@@ -2426,7 +2426,7 @@
    "verdict": "clear"
   },
   "seed": "Graylog2/graylog2-server",
-  "stars": 8196,
+  "stars": 8198,
   "url": "https://github.com/Graylog2/graylog2-server"
  },
  "grouparoo/grouparoo": {
@@ -2438,7 +2438,7 @@
    "open": 0
   },
   "license": "MIT",
-  "measured_on": "2026-12-17",
+  "measured_on": "2026-12-21",
   "outside_prs": {
    "closed_sample": 100,
    "merged": 86,
@@ -2472,12 +2472,12 @@
    "open": 4
   },
   "license": "NOASSERTION",
-  "measured_on": "2026-12-17",
+  "measured_on": "2026-12-21",
   "outside_prs": {
    "closed_sample": 100,
    "merged": 91,
-   "outside": 34,
-   "since": "2026-12-03T18:18:44Z"
+   "outside": 36,
+   "since": "2026-12-04T22:02:04Z"
   },
   "policy_files": {
    ".github/pull_request_template.md": "a1fdcdc62c8733789315662de9bff66a3af1e3aa",
@@ -2487,7 +2487,7 @@
    "CONTRIBUTING.md": "3ee62d34c85535319c7b5ff9804affdada7b3526",
    "README.md": "523c455ad8f7fb257eb45d3f969b5439e1ebfec6"
   },
-  "pushed_at": "2026-12-17T10:06:55Z",
+  "pushed_at": "2026-12-21T08:41:12Z",
   "ref": "main",
   "repo": "growthbook/growthbook",
   "safe": {
@@ -2496,7 +2496,7 @@
    "verdict": "clear"
   },
   "seed": "growthbook/growthbook",
-  "stars": 8724,
+  "stars": 8735,
   "url": "https://github.com/growthbook/growthbook"
  },
  "hoppscotch/hoppscotch": {
@@ -2508,12 +2508,12 @@
    "open": 2
   },
   "license": "MIT",
-  "measured_on": "2026-12-17",
+  "measured_on": "2026-12-21",
   "outside_prs": {
    "closed_sample": 100,
-   "merged": 54,
+   "merged": 53,
    "outside": 12,
-   "since": "2026-06-30T13:10:32Z"
+   "since": "2026-07-14T10:04:57Z"
   },
   "policy_files": {
    ".github/pull_request_template.md": "6c6eacd42a9776248b29184481a73010ff1d864d",
@@ -2530,7 +2530,7 @@
    "verdict": "clear"
   },
   "seed": "hoppscotch/hoppscotch",
-  "stars": 81131,
+  "stars": 81187,
   "url": "https://github.com/hoppscotch/hoppscotch"
  },
  "illacloud/illa-builder": {
@@ -2542,7 +2542,7 @@
    "open": 0
   },
   "license": "Apache-2.0",
-  "measured_on": "2026-12-17",
+  "measured_on": "2026-12-21",
   "outside_prs": {
    "closed_sample": 100,
    "merged": 81,
@@ -2555,7 +2555,7 @@
    "CONTRIBUTING.md": "25181c89f3bed32e102298a7bbf53bbbe7bbca4d",
    "README.md": "93452a36b493a3a35f4b105e60c77ee36d364b47"
   },
-  "pushed_at": "2026-12-11T01:39:59Z",
+  "pushed_at": "2026-12-17T16:15:11Z",
   "ref": "beta",
   "repo": "illacloud/illa-builder",
   "safe": {
@@ -2564,7 +2564,7 @@
    "verdict": "clear"
   },
   "seed": "illacloud/illa-builder",
-  "stars": 12371,
+  "stars": 12372,
   "url": "https://github.com/illacloud/illa-builder"
  },
  "influxdata/influxdb": {
@@ -2576,19 +2576,19 @@
    "open": 4
   },
   "license": "Apache-2.0",
-  "measured_on": "2026-12-17",
+  "measured_on": "2026-12-21",
   "outside_prs": {
    "closed_sample": 100,
-   "merged": 82,
-   "outside": 74,
-   "since": "2026-09-18T14:26:04Z"
+   "merged": 87,
+   "outside": 77,
+   "since": "2026-09-21T12:50:36Z"
   },
   "policy_files": {
    ".github/PULL_REQUEST_TEMPLATE.md": "ec003d268812a497b13632c02ed09e875a0efd59",
    "CONTRIBUTING.md": "7d4a891c5539873bc46273036e49cebcf2b31e1e",
    "README.md": "b882aa836440ea6d3ae2b3d4c1ead9a0a7bc7742"
   },
-  "pushed_at": "2026-12-16T23:47:05Z",
+  "pushed_at": "2026-12-19T00:13:25Z",
   "ref": "main",
   "repo": "influxdata/influxdb",
   "safe": {
@@ -2597,7 +2597,7 @@
    "verdict": "clear"
   },
   "seed": "influxdata/influxdb",
-  "stars": 31866,
+  "stars": 31875,
   "url": "https://github.com/influxdata/influxdb"
  },
  "infobyte/faraday": {
@@ -2609,7 +2609,7 @@
    "open": 0
   },
   "license": "GPL-3.0",
-  "measured_on": "2026-12-17",
+  "measured_on": "2026-12-21",
   "outside_prs": {
    "closed_sample": 68,
    "merged": 22,
@@ -2628,11 +2628,11 @@
    "verdict": "clear"
   },
   "seed": "infobyte/faraday",
-  "stars": 7067,
+  "stars": 7074,
   "url": "https://github.com/infobyte/faraday"
  },
  "jina-ai/serve": {
-  "archived": false,
+  "archived": true,
   "description": "☁️ Build multimodal AI applications with cloud-native stack",
   "good_first": {
    "capped": false,
@@ -2640,7 +2640,7 @@
    "open": 0
   },
   "license": "Apache-2.0",
-  "measured_on": "2026-12-17",
+  "measured_on": "2026-12-21",
   "outside_prs": {
    "closed_sample": 100,
    "merged": 81,
@@ -2662,7 +2662,7 @@
    "verdict": "clear"
   },
   "seed": "jina-ai/jina",
-  "stars": 21848,
+  "stars": 21847,
   "url": "https://github.com/jina-ai/serve"
  },
  "jitsi/jitsi-meet": {
@@ -2674,12 +2674,12 @@
    "open": 0
   },
   "license": "Apache-2.0",
-  "measured_on": "2026-12-17",
+  "measured_on": "2026-12-21",
   "outside_prs": {
    "closed_sample": 100,
-   "merged": 91,
-   "outside": 73,
-   "since": "2026-12-09T20:58:58Z"
+   "merged": 93,
+   "outside": 70,
+   "since": "2026-12-15T22:30:59Z"
   },
   "policy_files": {
    ".github/PULL_REQUEST_TEMPLATE.md": "6ef35108c20302cd7ad1e226fe5018b37e73b299",
@@ -2688,7 +2688,7 @@
    "README.md": "d181cc507fc3894e44d34147182bfaac55cc6b36",
    "doc/README.md": "3d943e0e9dc34b99e6d912124c59d894a7856c04"
   },
-  "pushed_at": "2026-12-17T12:47:43Z",
+  "pushed_at": "2026-12-21T15:24:08Z",
   "ref": "master",
   "repo": "jitsi/jitsi-meet",
   "safe": {
@@ -2697,7 +2697,7 @@
    "verdict": "clear"
   },
   "seed": "jitsi/jitsi-meet",
-  "stars": 30441,
+  "stars": 30459,
   "url": "https://github.com/jitsi/jitsi-meet"
  },
  "jitsucom/jitsu": {
@@ -2709,20 +2709,20 @@
    "open": 1
   },
   "license": "MIT",
-  "measured_on": "2026-12-17",
+  "measured_on": "2026-12-21",
   "outside_prs": {
    "closed_sample": 100,
-   "merged": 89,
-   "outside": 83,
-   "since": "2026-10-16T09:23:40Z"
+   "merged": 87,
+   "outside": 79,
+   "since": "2026-10-20T11:39:05Z"
   },
   "policy_files": {
    "AGENTS.md": "6f984ce2ea2733c187032e9930fa6da0daed2361",
    "CLAUDE.md": "47dc3e3d863cfb5727b87d785d09abf9743c0a72",
-   "CONTRIBUTING.md": "5584561e90821187f381ce5f122a0869f435130c",
+   "CONTRIBUTING.md": "5d8a1a017b70449e3cf0b0710446c00ce0eccb34",
    "README.md": "dec68d3e5d4630eac34fb694c932747fb7ad183f"
   },
-  "pushed_at": "2026-12-17T12:38:36Z",
+  "pushed_at": "2026-12-21T14:18:07Z",
   "ref": "newjitsu",
   "repo": "jitsucom/jitsu",
   "safe": {
@@ -2731,7 +2731,7 @@
    "verdict": "clear"
   },
   "seed": "jitsucom/jitsu",
-  "stars": 5161,
+  "stars": 5162,
   "url": "https://github.com/jitsucom/jitsu"
  },
  "keploy/keploy": {
@@ -2743,12 +2743,12 @@
    "open": 76
   },
   "license": "Apache-2.0",
-  "measured_on": "2026-12-17",
+  "measured_on": "2026-12-21",
   "outside_prs": {
    "closed_sample": 100,
-   "merged": 85,
-   "outside": 3,
-   "since": "2026-12-01T11:39:02Z"
+   "merged": 77,
+   "outside": 2,
+   "since": "2026-12-08T10:01:20Z"
   },
   "policy_files": {
    ".github/CONTRIBUTING.md": "92185b7dbf72fa38cfe8dbf5511af64a2ed53e67",
@@ -2757,7 +2757,7 @@
    "CODE_OF_CONDUCT.md": "0cb0780ee23d394c34dd281bc488c733d5a8418d",
    "README.md": "920a84b5a49ddd531e7629ab70f10e65c881d958"
   },
-  "pushed_at": "2026-12-17T11:43:21Z",
+  "pushed_at": "2026-12-21T15:41:50Z",
   "ref": "main",
   "repo": "keploy/keploy",
   "safe": {
@@ -2766,7 +2766,7 @@
    "verdict": "clear"
   },
   "seed": "keploy/keploy",
-  "stars": 20262,
+  "stars": 20370,
   "url": "https://github.com/keploy/keploy"
  },
  "kestra-io/kestra": {
@@ -2775,25 +2775,25 @@
   "good_first": {
    "capped": false,
    "label": "good first issue",
-   "open": 42
+   "open": 36
   },
   "license": "Apache-2.0",
-  "measured_on": "2026-12-17",
+  "measured_on": "2026-12-21",
   "outside_prs": {
    "closed_sample": 100,
-   "merged": 88,
-   "outside": 41,
-   "since": "2026-12-11T09:36:13Z"
+   "merged": 94,
+   "outside": 52,
+   "since": "2026-12-17T06:33:35Z"
   },
   "policy_files": {
    ".github/CODE_OF_CONDUCT.md": "8899284610de8c657337783345426c2fa7cb8256",
    ".github/CONTRIBUTING.md": "8d95a9d0c39762e28cc1e64de5b8e2ea3786dfb0",
    ".github/pull_request_template.md": "d5634862f187ca146994e6285389257c26ab6913",
-   "AGENTS.md": "760b81e4edfc67fe7a4bb304c4b5d404b79f71a9",
+   "AGENTS.md": "db47d293a9a527be30c5a3d27f6cd0af889fdc81",
    "CLAUDE.md": "eef4bd20cf972fc2f3c7405fdae3fdcff80e59d4",
    "README.md": "1224678f5129d78c03c59a911b475f9a72f127bc"
   },
-  "pushed_at": "2026-12-17T13:22:57Z",
+  "pushed_at": "2026-12-21T15:39:28Z",
   "ref": "develop",
   "repo": "kestra-io/kestra",
   "safe": {
@@ -2802,7 +2802,7 @@
    "verdict": "danger"
   },
   "seed": "kestra-io/kestra",
-  "stars": 30544,
+  "stars": 30557,
   "url": "https://github.com/kestra-io/kestra"
  },
  "keycloak/keycloak": {
@@ -2814,12 +2814,12 @@
    "open": 6
   },
   "license": "Apache-2.0",
-  "measured_on": "2026-12-17",
+  "measured_on": "2026-12-21",
   "outside_prs": {
    "closed_sample": 100,
-   "merged": 91,
-   "outside": 59,
-   "since": "2026-12-09T11:18:53Z"
+   "merged": 92,
+   "outside": 61,
+   "since": "2026-12-10T14:20:58Z"
   },
   "policy_files": {
    "AGENTS.md": "3d3e65be99a89fd0e66adc07211998ffba412214",
@@ -2829,7 +2829,7 @@
    "README.md": "7fb6e8054e969370aec2e0518be50d2cf06c3947",
    "docs/pull_request_template.md": "b8a61150b0d01121b047bcbeabcfe997351c1683"
   },
-  "pushed_at": "2026-12-17T12:29:26Z",
+  "pushed_at": "2026-12-21T15:08:25Z",
   "ref": "main",
   "repo": "keycloak/keycloak",
   "safe": {
@@ -2838,7 +2838,7 @@
    "verdict": "clear"
   },
   "seed": "keycloak/keycloak",
-  "stars": 38417,
+  "stars": 38482,
   "url": "https://github.com/keycloak/keycloak"
  },
  "kuzzleio/kuzzle": {
@@ -2850,7 +2850,7 @@
    "open": 0
   },
   "license": "Apache-2.0",
-  "measured_on": "2026-12-17",
+  "measured_on": "2026-12-21",
   "outside_prs": {
    "closed_sample": 100,
    "merged": 97,
@@ -2863,7 +2863,7 @@
    "CONTRIBUTING.md": "f8407a29af70a6674ce442367659906c710c2bf9",
    "README.md": "24b7427da07b245d51ccfbfeb8b1837faa9c689f"
   },
-  "pushed_at": "2026-12-03T16:37:26Z",
+  "pushed_at": "2026-12-18T16:01:46Z",
   "ref": "master",
   "repo": "kuzzleio/kuzzle",
   "safe": {
@@ -2884,20 +2884,21 @@
    "open": 0
   },
   "license": "NOASSERTION",
-  "measured_on": "2026-12-17",
+  "measured_on": "2026-12-21",
   "outside_prs": {
    "closed_sample": 100,
-   "merged": 63,
-   "outside": 2,
-   "since": "2026-11-29T22:25:18Z"
+   "merged": 65,
+   "outside": 3,
+   "since": "2026-12-06T03:35:53Z"
   },
   "policy_files": {
    ".github/PULL_REQUEST_TEMPLATE": "cc633e3a9957030d60a5961f132ada5359b05cea",
-   "CLAUDE.md": "2020a46a9f076a8a33d66bc1929974942155e76a",
+   "AGENTS.md": "86aa026fc647dc92f7d750ec8f37a5bd12fa23d1",
+   "CLAUDE.md": "595828568ef80730e3b84ce6eb12b5cdc91e42c5",
    "CONTRIBUTING": "4979457fe5ac96fcf4d0695831dc2f65aab34fef",
    "README.md": "6f9f342fa1f579f868cc40ae6ddb31bb2d94e2d4"
   },
-  "pushed_at": "2026-12-17T11:09:34Z",
+  "pushed_at": "2026-12-21T11:56:27Z",
   "ref": "dev",
   "repo": "laurent22/joplin",
   "safe": {
@@ -2906,7 +2907,7 @@
    "verdict": "caution"
   },
   "seed": "laurent22/joplin",
-  "stars": 57660,
+  "stars": 57742,
   "url": "https://github.com/laurent22/joplin"
  },
  "libresign/libresign": {
@@ -2915,15 +2916,15 @@
   "good_first": {
    "capped": false,
    "label": "good first issue",
-   "open": 10
+   "open": 7
   },
   "license": "AGPL-3.0",
-  "measured_on": "2026-12-17",
+  "measured_on": "2026-12-21",
   "outside_prs": {
    "closed_sample": 100,
-   "merged": 89,
-   "outside": 7,
-   "since": "2026-11-29T19:10:32Z"
+   "merged": 83,
+   "outside": 14,
+   "since": "2026-12-10T13:24:38Z"
   },
   "policy_files": {
    ".github/pull_request_template.md": "d4082aa68c6f0d0a2a667f8ae59790bd8419e3a8",
@@ -2932,7 +2933,7 @@
    "CONTRIBUTING.md": "f521f6833c35f3f0e7276bfc3d1e5da2a251df3b",
    "README.md": "215c913b93746bf822f2cda237eddf517a4aa883"
   },
-  "pushed_at": "2026-12-17T10:58:56Z",
+  "pushed_at": "2026-12-21T14:13:47Z",
   "ref": "main",
   "repo": "LibreSign/libresign",
   "safe": {
@@ -2953,7 +2954,7 @@
    "open": 0
   },
   "license": "NOASSERTION",
-  "measured_on": "2026-12-17",
+  "measured_on": "2026-12-21",
   "outside_prs": {
    "closed_sample": 100,
    "merged": 50,
@@ -2968,7 +2969,7 @@
    "README.md": "59036ed22832654376ea2b455b56e954e892bd20",
    "docs/AGENTS.md": "a7d46da50e97b7903a69e09859aa4bd60c95474e"
   },
-  "pushed_at": "2026-12-15T09:46:52Z",
+  "pushed_at": "2026-12-21T14:53:37Z",
   "ref": "main",
   "repo": "lightdash/lightdash",
   "safe": {
@@ -2977,7 +2978,7 @@
    "verdict": "danger"
   },
   "seed": "lightdash/lightdash",
-  "stars": 6300,
+  "stars": 6303,
   "url": "https://github.com/lightdash/lightdash"
  },
  "limesurvey/limesurvey": {
@@ -2989,19 +2990,19 @@
    "open": 0
   },
   "license": "NOASSERTION",
-  "measured_on": "2026-12-17",
+  "measured_on": "2026-12-21",
   "outside_prs": {
    "closed_sample": 100,
-   "merged": 91,
-   "outside": 70,
-   "since": "2026-11-23T10:03:54Z"
+   "merged": 92,
+   "outside": 61,
+   "since": "2026-11-26T15:28:23Z"
   },
   "policy_files": {
    ".github/pull_request_template.md": "fbc569253e72b6281ac0330796ce645439aa573d",
    "CONTRIBUTING.md": "f7a6c959355dea4f6c1922cb0b3339b2221ebf71",
    "README.md": "8657e5083558e97cbb158d18443fdef49f29b4c5"
   },
-  "pushed_at": "2026-12-17T13:16:10Z",
+  "pushed_at": "2026-12-21T15:32:51Z",
   "ref": "master",
   "repo": "LimeSurvey/LimeSurvey",
   "safe": {
@@ -3010,7 +3011,7 @@
    "verdict": "caution"
   },
   "seed": "LimeSurvey/LimeSurvey",
-  "stars": 3821,
+  "stars": 3822,
   "url": "https://github.com/LimeSurvey/LimeSurvey"
  },
  "linode/apl-core": {
@@ -3057,12 +3058,12 @@
    "open": 0
   },
   "license": "Apache-2.0",
-  "measured_on": "2026-12-18",
+  "measured_on": "2026-12-21",
   "outside_prs": {
    "closed_sample": 100,
-   "merged": 96,
-   "outside": 81,
-   "since": "2026-12-04T13:01:34Z"
+   "merged": 97,
+   "outside": 80,
+   "since": "2026-12-05T20:04:22Z"
   },
   "policy_files": {
    ".github/PULL_REQUEST_TEMPLATE.md": "87d4288ee99b088fd005734c4b4d74004f77161c",
@@ -3070,7 +3071,7 @@
    "CONTRIBUTING.md": "05e93c5477e7b4d424324a47f3e36c9de2ff3987",
    "README.md": "14cc1fd9ebf8d54078d995bb615fb32e5b8d98e7"
   },
-  "pushed_at": "2026-12-18T12:03:39Z",
+  "pushed_at": "2026-12-21T15:20:02Z",
   "ref": "main",
   "repo": "linuxfoundation/crowd.dev",
   "safe": {
@@ -3079,7 +3080,7 @@
    "verdict": "danger"
   },
   "seed": "CrowdDotDev/crowd.dev",
-  "stars": 3378,
+  "stars": 3377,
   "url": "https://github.com/linuxfoundation/crowd.dev"
  },
  "livekit/livekit": {
@@ -3091,17 +3092,17 @@
    "open": 1
   },
   "license": "Apache-2.0",
-  "measured_on": "2026-12-17",
+  "measured_on": "2026-12-21",
   "outside_prs": {
    "closed_sample": 100,
-   "merged": 92,
-   "outside": 69,
-   "since": "2026-11-16T22:14:11Z"
+   "merged": 91,
+   "outside": 70,
+   "since": "2026-11-18T12:06:49Z"
   },
   "policy_files": {
    "README.md": "b9557dcdf5e2f56635d966de620df2a57b3ae2bc"
   },
-  "pushed_at": "2026-12-17T11:40:13Z",
+  "pushed_at": "2026-12-21T04:17:36Z",
   "ref": "master",
   "repo": "livekit/livekit",
   "safe": {
@@ -3110,7 +3111,7 @@
    "verdict": "clear"
   },
   "seed": "livekit/livekit-server",
-  "stars": 22729,
+  "stars": 22795,
   "url": "https://github.com/livekit/livekit"
  },
  "logseq/logseq": {
@@ -3122,21 +3123,21 @@
    "open": 13
   },
   "license": "AGPL-3.0",
-  "measured_on": "2026-12-17",
+  "measured_on": "2026-12-21",
   "outside_prs": {
    "closed_sample": 100,
-   "merged": 94,
-   "outside": 29,
-   "since": "2026-12-12T05:17:54Z"
+   "merged": 95,
+   "outside": 77,
+   "since": "2026-12-19T10:10:05Z"
   },
   "policy_files": {
    ".github/PULL_REQUEST_TEMPLATE/pull_request_template.md": "f3f7b9b67dd3eeaad396fe7083b59a0079bef846",
-   "AGENTS.md": "09bcad63df9c4f5133b13603ae36bbfb726e4a91",
+   "AGENTS.md": "aa508e9d1b490daf4571011f2a7a69ded439452c",
    "CODE_OF_CONDUCT.md": "d621f9b7a17f896276b895c646c7d031c1d42aea",
    "CONTRIBUTING.md": "1e508e87b212187469bb10dcfb75c9ea9c44dd8e",
    "README.md": "ca4d46da20c069fd4df62fdef0fde3f7ebc8320f"
   },
-  "pushed_at": "2026-12-17T13:17:06Z",
+  "pushed_at": "2026-12-21T15:39:10Z",
   "ref": "master",
   "repo": "logseq/logseq",
   "safe": {
@@ -3145,7 +3146,7 @@
    "verdict": "caution"
   },
   "seed": "logseq/logseq",
-  "stars": 45923,
+  "stars": 45966,
   "url": "https://github.com/logseq/logseq"
  },
  "lowdefy/lowdefy": {
@@ -3157,7 +3158,7 @@
    "open": 0
   },
   "license": "Apache-2.0",
-  "measured_on": "2026-12-17",
+  "measured_on": "2026-12-21",
   "outside_prs": {
    "closed_sample": 100,
    "merged": 86,
@@ -3171,7 +3172,7 @@
    "CONTRIBUTING.md": "9d6ceb1c8b089eb2bb2718d9f52ac491f93d5f3b",
    "README.md": "47cbb0002d2e955e59a98fb1e76519a8c4e62ed0"
   },
-  "pushed_at": "2026-12-15T13:36:19Z",
+  "pushed_at": "2026-12-18T10:33:01Z",
   "ref": "main",
   "repo": "lowdefy/lowdefy",
   "safe": {
@@ -3180,7 +3181,7 @@
    "verdict": "clear"
   },
   "seed": "lowdefy/lowdefy",
-  "stars": 3027,
+  "stars": 3030,
   "url": "https://github.com/lowdefy/lowdefy"
  },
  "lunasec-io/lunasec": {
@@ -3775,20 +3776,20 @@
    "open": 0
   },
   "license": "MIT",
-  "measured_on": "2026-12-18",
+  "measured_on": "2026-12-21",
   "outside_prs": {
    "closed_sample": 100,
-   "merged": 84,
-   "outside": 15,
-   "since": "2026-11-12T11:28:49Z"
+   "merged": 85,
+   "outside": 13,
+   "since": "2026-11-17T08:01:24Z"
   },
   "policy_files": {
    ".github/CODE_OF_CONDUCT.md": "e3f5796fff7859339bca529949952d68e5f494c2",
    ".github/CONTRIBUTING.md": "d6aae1e54d6d93981dc99e810979bae08855ea42",
-   "AGENTS.md": "b146948d5da5a929b8597431e3f4abcb371107cf",
+   "AGENTS.md": "da5d2995b2923dccf2af982d6d5f106804d33010",
    "README.md": "6ac609e28c81498693e0547bfb101044dff34751"
   },
-  "pushed_at": "2026-12-18T12:13:13Z",
+  "pushed_at": "2026-12-19T10:25:47Z",
   "ref": "main",
   "repo": "mnfst/llm-gateway",
   "safe": {
@@ -3797,7 +3798,7 @@
    "verdict": "danger"
   },
   "seed": "casejs/case",
-  "stars": 7712,
+  "stars": 7717,
   "url": "https://github.com/mnfst/llm-gateway"
  },
  "n8n-io/n8n": {
@@ -4091,12 +4092,12 @@
    "open": 0
   },
   "license": "NOASSERTION",
-  "measured_on": "2026-12-17",
+  "measured_on": "2026-12-21",
   "outside_prs": {
    "closed_sample": 100,
-   "merged": 57,
+   "merged": 56,
    "outside": 52,
-   "since": "2026-09-29T07:48:02Z"
+   "since": "2026-09-29T07:55:51Z"
   },
   "policy_files": {
    ".github/pull_request_template.md": "59fb9676e07f3060872e621ce726a75452b6a14e",
@@ -4112,7 +4113,7 @@
    "verdict": "clear"
   },
   "seed": "GamestonkTerminal/GamestonkTerminal",
-  "stars": 76416,
+  "stars": 76713,
   "url": "https://github.com/openbq-org/OpenBB"
  },
  "openreplay/openreplay": {
@@ -4333,7 +4334,7 @@
    "open": 3
   },
   "license": "Apache-2.0",
-  "measured_on": "2026-12-18",
+  "measured_on": "2026-12-21",
   "outside_prs": {
    "closed_sample": 100,
    "merged": 18,
@@ -4355,7 +4356,7 @@
    "verdict": "clear"
   },
   "seed": "boxyhq/jackson",
-  "stars": 2273,
+  "stars": 2274,
   "url": "https://github.com/ory/polis"
  },
  "osohq/oso": {
@@ -5233,12 +5234,12 @@
    "open": 1
   },
   "license": null,
-  "measured_on": "2026-12-17",
+  "measured_on": "2026-12-21",
   "outside_prs": {
    "closed_sample": 100,
-   "merged": 86,
-   "outside": 76,
-   "since": "2026-11-25T08:46:49Z"
+   "merged": 89,
+   "outside": 74,
+   "since": "2026-11-27T13:40:31Z"
   },
   "policy_files": {
    "CLAUDE.md": "7b5ad91bff20cf24135704520c100f877ac1613b",
@@ -5246,7 +5247,7 @@
    "README.md": "ad8e74872289e1de556d4eea821ba1534ca97c3b",
    "docs/README.md": "6a16a636bd26ed485c21505c70a67ae5f609a04d"
   },
-  "pushed_at": "2026-12-17T13:22:26Z",
+  "pushed_at": "2026-12-21T12:01:52Z",
   "ref": "main",
   "repo": "redpanda-data/connect",
   "safe": {
@@ -5255,7 +5256,7 @@
    "verdict": "clear"
   },
   "seed": "benthosdev/benthos",
-  "stars": 8829,
+  "stars": 8831,
   "url": "https://github.com/redpanda-data/connect"
  },
  "robbie-cahill/tunnelmole-client": {
@@ -6084,7 +6085,7 @@
    "open": 0
   },
   "license": "MPL-2.0",
-  "measured_on": "2026-12-17",
+  "measured_on": "2026-12-21",
   "outside_prs": {
    "closed_sample": 30,
    "merged": 13,
