@@ -556,19 +556,19 @@
    "open": 4
   },
   "license": "NOASSERTION",
-  "measured_on": "2026-12-21",
+  "measured_on": "2026-12-24",
   "outside_prs": {
    "closed_sample": 100,
-   "merged": 86,
-   "outside": 70,
-   "since": "2026-12-04T11:13:56Z"
+   "merged": 83,
+   "outside": 69,
+   "since": "2026-12-04T11:48:43Z"
   },
   "policy_files": {
    ".github/PULL_REQUEST_TEMPLATE.md": "224020991d16260d429fb7c397f5bca7cb27ce1a",
    "CONTRIBUTING.md": "2833057bc9e9e8728d189c75c6e6d1ce9e758173",
    "README.md": "34902c207bba3b0cfff6e37e7c695aaa095874a5"
   },
-  "pushed_at": "2026-12-21T15:44:40Z",
+  "pushed_at": "2026-12-24T13:15:47Z",
   "ref": "main",
   "repo": "bitwarden/server",
   "safe": {
@@ -577,7 +577,7 @@
    "verdict": "danger"
   },
   "seed": "bitwarden/server",
-  "stars": 20877,
+  "stars": 20908,
   "url": "https://github.com/bitwarden/server"
  },
  "boostio/boostnote-app": {
@@ -589,7 +589,7 @@
    "open": 0
   },
   "license": "NOASSERTION",
-  "measured_on": "2026-12-21",
+  "measured_on": "2026-12-24",
   "outside_prs": {
    "closed_sample": 100,
    "merged": 60,
@@ -610,7 +610,7 @@
    "verdict": "clear"
   },
   "seed": "BoostIO/BoostNote-App",
-  "stars": 4036,
+  "stars": 4035,
   "url": "https://github.com/BoostIO/BoostNote-App"
  },
  "budibase/budibase": {
@@ -622,24 +622,24 @@
    "open": 0
   },
   "license": "NOASSERTION",
-  "measured_on": "2026-12-21",
+  "measured_on": "2026-12-24",
   "outside_prs": {
    "closed_sample": 100,
-   "merged": 85,
+   "merged": 83,
    "outside": 8,
-   "since": "2026-11-26T12:27:49Z"
+   "since": "2026-11-30T12:17:59Z"
   },
   "policy_files": {
    ".github/CODE_OF_CONDUCT.md": "d28e66efdc3572a56495d679d90b2c96fef3c093",
    ".github/CONTRIBUTING.md": "c81d5e88a2d0940e6babe5f91cfae85714c3a0d8",
    "AGENTS.md": "681311eb9cf453d0faddf3aacaec7357e97ba8e9",
-   "CLAUDE.md": "6faf458cbeb6a7a4f184ef328fb6718b6adbdfbf",
+   "CLAUDE.md": "54ebbde8332cb90e4f82d6409ec108aad7467c65",
    "README.md": "2363e3ee8e5e3ecd6dcd69fcd55255de3c9bd1e5",
    "docs/CODE_OF_CONDUCT.md": "1be855e3fab2b8f14b66feb2ddfa7fd5e8f394c0",
    "docs/CONTRIBUTING.md": "fb7433195c693afd9f1b77581ff115b8f5b4ed6b",
    "pull_request_template.md": "156d167616cfc24b38f3352b9195995c8a089c75"
   },
-  "pushed_at": "2026-12-21T10:51:08Z",
+  "pushed_at": "2026-12-23T15:43:56Z",
   "ref": "master",
   "repo": "Budibase/budibase",
   "safe": {
@@ -648,7 +648,7 @@
    "verdict": "caution"
   },
   "seed": "Budibase/budibase",
-  "stars": 28484,
+  "stars": 28491,
   "url": "https://github.com/Budibase/budibase"
  },
  "builderio/builder": {
@@ -660,7 +660,7 @@
    "open": 0
   },
   "license": "MIT",
-  "measured_on": "2026-12-21",
+  "measured_on": "2026-12-24",
   "outside_prs": {
    "closed_sample": 100,
    "merged": 96,
@@ -671,7 +671,7 @@
    "README.md": "96d01422620df1578994f31ad990520290e61138",
    "pull_request_template.md": "f5270a9cc801792ebe119f8da37ccbf2df9d26d9"
   },
-  "pushed_at": "2026-12-18T21:48:13Z",
+  "pushed_at": "2026-12-24T09:41:38Z",
   "ref": "main",
   "repo": "BuilderIO/builder",
   "safe": {
@@ -680,7 +680,7 @@
    "verdict": "clear"
   },
   "seed": "builderio/builder",
-  "stars": 8902,
+  "stars": 8904,
   "url": "https://github.com/BuilderIO/builder"
  },
  "buildship-ai/rowy": {
@@ -725,12 +725,12 @@
    "open": 0
   },
   "license": "MIT",
-  "measured_on": "2026-12-21",
+  "measured_on": "2026-12-24",
   "outside_prs": {
    "closed_sample": 100,
-   "merged": 15,
+   "merged": 14,
    "outside": 12,
-   "since": "2026-10-18T07:14:50Z"
+   "since": "2026-10-27T07:37:26Z"
   },
   "policy_files": {
    ".github/PULL_REQUEST_TEMPLATE.md": "43f7554eed07e2f3617534f9a7a32d0f687af7f6",
@@ -740,7 +740,7 @@
    "CONTRIBUTING.md": "da3a67fedb387775929c38dafe1e18b0e192d2a1",
    "README.md": "4bfd00c01597ecb1fbd76bcaff5d018c7b61b7bd"
   },
-  "pushed_at": "2026-11-13T19:35:07Z",
+  "pushed_at": "2026-12-23T20:36:43Z",
   "ref": "main",
   "repo": "calcom/cal.diy",
   "safe": {
@@ -749,7 +749,7 @@
    "verdict": "clear"
   },
   "seed": "calendso/calendso",
-  "stars": 50996,
+  "stars": 51073,
   "url": "https://github.com/calcom/cal.diy"
  },
  "cerbos/cerbos": {
@@ -761,12 +761,12 @@
    "open": 0
   },
   "license": "Apache-2.0",
-  "measured_on": "2026-12-21",
+  "measured_on": "2026-12-24",
   "outside_prs": {
    "closed_sample": 100,
    "merged": 93,
-   "outside": 44,
-   "since": "2026-09-28T11:28:24Z"
+   "outside": 45,
+   "since": "2026-09-29T10:24:59Z"
   },
   "policy_files": {
    ".github/PULL_REQUEST_TEMPLATE/pull_request_template.md": "2c656fa92fc2b98e07ff15b7b851daf74df942c9",
@@ -774,7 +774,7 @@
    "CONTRIBUTING.md": "07b6438d6adfca7bc67b2e40d8b1e01357e00301",
    "README.md": "b8b5a5f52f0d263b2993c1205ea5469e4603db7d"
   },
-  "pushed_at": "2026-12-21T08:48:04Z",
+  "pushed_at": "2026-12-22T04:31:16Z",
   "ref": "main",
   "repo": "cerbos/cerbos",
   "safe": {
@@ -783,7 +783,7 @@
    "verdict": "clear"
   },
   "seed": "cerbos/cerbos",
-  "stars": 4696,
+  "stars": 4700,
   "url": "https://github.com/cerbos/cerbos"
  },
  "chaos-genius/chaos_genius": {
@@ -795,7 +795,7 @@
    "open": 6
   },
   "license": "MIT",
-  "measured_on": "2026-12-21",
+  "measured_on": "2026-12-24",
   "outside_prs": {
    "closed_sample": 100,
    "merged": 3,
@@ -827,7 +827,7 @@
    "open": 0
   },
   "license": "NOASSERTION",
-  "measured_on": "2026-12-21",
+  "measured_on": "2026-12-24",
   "outside_prs": {
    "closed_sample": 100,
    "merged": 79,
@@ -838,7 +838,7 @@
    "CODE_OF_CONDUCT.md": "f320e1de083e23dfea16963a56b64fb3d4a08a83",
    "README.md": "e46cadb198d90f8339a8adb64b27b8b96d0f1ae4"
   },
-  "pushed_at": "2026-06-30T17:20:11Z",
+  "pushed_at": "2026-12-24T12:33:57Z",
   "ref": "main",
   "repo": "chaskiq/chaskiq",
   "safe": {
@@ -847,7 +847,7 @@
    "verdict": "clear"
   },
   "seed": "chaskiq/chaskiq",
-  "stars": 3587,
+  "stars": 3588,
   "url": "https://github.com/chaskiq/chaskiq"
  },
  "chatwoot/chatwoot": {
@@ -859,12 +859,12 @@
    "open": 8
   },
   "license": "NOASSERTION",
-  "measured_on": "2026-12-21",
+  "measured_on": "2026-12-24",
   "outside_prs": {
    "closed_sample": 100,
    "merged": 68,
-   "outside": 13,
-   "since": "2026-12-07T07:40:31Z"
+   "outside": 14,
+   "since": "2026-12-08T03:31:15Z"
   },
   "policy_files": {
    ".github/PULL_REQUEST_TEMPLATE.md": "cd4d83b387346f1136015bda1b7bf6f79f5636db",
@@ -874,7 +874,7 @@
    "CONTRIBUTING.md": "935bb293e2b9ce20ff5c1159f8dfa40aaefd71fb",
    "README.md": "d8b8ae7a2331ba9eb4002ea7d2911a4ae36bf297"
   },
-  "pushed_at": "2026-12-18T16:03:26Z",
+  "pushed_at": "2026-12-24T13:27:23Z",
   "ref": "develop",
   "repo": "chatwoot/chatwoot",
   "safe": {
@@ -883,7 +883,7 @@
    "verdict": "clear"
   },
   "seed": "chatwoot/chatwoot",
-  "stars": 41746,
+  "stars": 41887,
   "url": "https://github.com/chatwoot/chatwoot"
  },
  "churichard/notabase": {
@@ -895,17 +895,19 @@
    "open": 0
   },
   "license": "AGPL-3.0",
-  "measured_on": "2026-12-21",
+  "measured_on": "2026-12-24",
   "outside_prs": {
    "closed_sample": 100,
-   "merged": 27,
+   "merged": 96,
    "outside": 0,
-   "since": "2025-12-07T22:33:18Z"
+   "since": "2026-07-11T19:40:16Z"
   },
   "policy_files": {
-   "README.md": "64c2f688893831fc7e36db10dc8971436bd46437"
+   "AGENTS.md": "074473e96b279b615200a7d2c30593fa83e35ba1",
+   "CLAUDE.md": "47dc3e3d863cfb5727b87d785d09abf9743c0a72",
+   "README.md": "b2bf188c897bd52909001d01eccec5e573f61865"
   },
-  "pushed_at": "2026-07-17T17:01:40Z",
+  "pushed_at": "2026-12-23T22:04:12Z",
   "ref": "main",
   "repo": "churichard/notabase",
   "safe": {
@@ -926,11 +928,11 @@
    "open": 0
   },
   "license": "MPL-2.0",
-  "measured_on": "2026-12-21",
+  "measured_on": "2026-12-24",
   "outside_prs": {
    "closed_sample": 100,
-   "merged": 95,
-   "outside": 5,
+   "merged": 96,
+   "outside": 9,
    "since": "2026-12-01T01:04:34Z"
   },
   "policy_files": {
@@ -941,7 +943,7 @@
    "CONTRIBUTING.md": "6f2667f8b74cbc2dd04b657b42619931efa42db3",
    "README.md": "db14416da4d69e130f595e90f501af7413415dd2"
   },
-  "pushed_at": "2026-12-21T14:14:21Z",
+  "pushed_at": "2026-12-24T12:09:46Z",
   "ref": "main",
   "repo": "cloudquery/cloudquery",
   "safe": {
@@ -962,12 +964,12 @@
    "open": 0
   },
   "license": "MIT",
-  "measured_on": "2026-12-21",
+  "measured_on": "2026-12-24",
   "outside_prs": {
    "closed_sample": 100,
    "merged": 94,
    "outside": 51,
-   "since": "2026-09-30T15:54:45Z"
+   "since": "2026-10-05T13:44:48Z"
   },
   "policy_files": {
    ".github/PULL_REQUEST_TEMPLATE.md": "13f56825b005fd448aef77db761515837e80844c",
@@ -976,7 +978,7 @@
    "CONTRIBUTING.md": "aaab9d743be26a4450b4bab2940b8b94268e9c30",
    "README.md": "d89ab8caec9adad2c515850c4a4df8a2cae4adb5"
   },
-  "pushed_at": "2026-12-18T03:41:40Z",
+  "pushed_at": "2026-12-23T01:41:31Z",
   "ref": "9.5.x",
   "repo": "concretecms/concretecms",
   "safe": {
@@ -997,12 +999,12 @@
    "open": 0
   },
   "license": "Apache-2.0",
-  "measured_on": "2026-12-21",
+  "measured_on": "2026-12-24",
   "outside_prs": {
    "closed_sample": 100,
    "merged": 98,
    "outside": 0,
-   "since": "2026-12-02T13:11:08Z"
+   "since": "2026-12-02T13:28:07Z"
   },
   "policy_files": {
    ".github/pull_request_template.md": "a27fdfd0663c36510e3b2e758081c7b5e7b7fbf6",
@@ -1011,7 +1013,7 @@
    "CONTRIBUTING.md": "bfa97207f6dad1e6f7d01233c79051003ccf7931",
    "README.md": "6dd9a8dce4e197aed8bd2ad634382b8c9049a4b4"
   },
-  "pushed_at": "2026-12-21T15:45:25Z",
+  "pushed_at": "2026-12-24T14:00:44Z",
   "ref": "main",
   "repo": "coollabsio/coolify",
   "safe": {
@@ -1020,7 +1022,7 @@
    "verdict": "caution"
   },
   "seed": "coollabsio/coolify",
-  "stars": 68526,
+  "stars": 68638,
   "url": "https://github.com/coollabsio/coolify"
  },
  "cortexlabs/cortex": {
@@ -1586,7 +1588,7 @@
    "open": 0
   },
   "license": "NOASSERTION",
-  "measured_on": "2026-12-20",
+  "measured_on": "2026-12-24",
   "outside_prs": {
    "closed_sample": 100,
    "merged": 78,
@@ -1605,7 +1607,7 @@
    "verdict": "clear"
   },
   "seed": "steven-tey/dub",
-  "stars": 25333,
+  "stars": 25351,
   "url": "https://github.com/dubinc/dub.link"
  },
  "dyrector-io/dyrectorio": {
@@ -1650,12 +1652,12 @@
    "open": 0
   },
   "license": "AGPL-3.0",
-  "measured_on": "2026-12-20",
+  "measured_on": "2026-12-24",
   "outside_prs": {
    "closed_sample": 100,
-   "merged": 97,
-   "outside": 11,
-   "since": "2026-12-08T10:04:48Z"
+   "merged": 96,
+   "outside": 17,
+   "since": "2026-12-08T17:45:24Z"
   },
   "policy_files": {
    ".github/PULL_REQUEST_TEMPLATE.md": "2d893a8adc0a4e0299885b69e4cdd6729a598fa4",
@@ -1663,7 +1665,7 @@
    "CONTRIBUTING.md": "7c9aa8791f70370e199c5a45c4c0059396b35d8a",
    "README.md": "6072adcaa497b5d399166573163cb067fa7cba1b"
   },
-  "pushed_at": "2026-12-18T17:55:56Z",
+  "pushed_at": "2026-12-23T21:41:03Z",
   "ref": "develop",
   "repo": "element-hq/element-web",
   "safe": {
@@ -1672,7 +1674,7 @@
    "verdict": "clear"
   },
   "seed": "vector-im/element-web",
-  "stars": 13716,
+  "stars": 13721,
   "url": "https://github.com/element-hq/element-web"
  },
  "encoredev/encore": {
@@ -3777,20 +3779,20 @@
    "open": 0
   },
   "license": "MIT",
-  "measured_on": "2026-12-21",
+  "measured_on": "2026-12-24",
   "outside_prs": {
    "closed_sample": 100,
-   "merged": 85,
-   "outside": 13,
-   "since": "2026-11-17T08:01:24Z"
+   "merged": 84,
+   "outside": 10,
+   "since": "2026-11-26T12:16:26Z"
   },
   "policy_files": {
    ".github/CODE_OF_CONDUCT.md": "e3f5796fff7859339bca529949952d68e5f494c2",
    ".github/CONTRIBUTING.md": "d6aae1e54d6d93981dc99e810979bae08855ea42",
-   "AGENTS.md": "da5d2995b2923dccf2af982d6d5f106804d33010",
+   "AGENTS.md": "a68010589feaf18674fab8a0c092fdaaf4a0063d",
    "README.md": "6ac609e28c81498693e0547bfb101044dff34751"
   },
-  "pushed_at": "2026-12-19T10:25:47Z",
+  "pushed_at": "2026-12-23T18:21:29Z",
   "ref": "main",
   "repo": "mnfst/llm-gateway",
   "safe": {
@@ -3799,7 +3801,7 @@
    "verdict": "danger"
   },
   "seed": "casejs/case",
-  "stars": 7717,
+  "stars": 7723,
   "url": "https://github.com/mnfst/llm-gateway"
  },
  "n8n-io/n8n": {
@@ -4335,7 +4337,7 @@
    "open": 3
   },
   "license": "Apache-2.0",
-  "measured_on": "2026-12-21",
+  "measured_on": "2026-12-24",
   "outside_prs": {
    "closed_sample": 100,
    "merged": 18,
@@ -4357,7 +4359,7 @@
    "verdict": "clear"
   },
   "seed": "boxyhq/jackson",
-  "stars": 2274,
+  "stars": 2277,
   "url": "https://github.com/ory/polis"
  },
  "osohq/oso": {
@@ -5238,12 +5240,12 @@
    "open": 1
   },
   "license": null,
-  "measured_on": "2026-12-21",
+  "measured_on": "2026-12-24",
   "outside_prs": {
    "closed_sample": 100,
-   "merged": 89,
+   "merged": 90,
    "outside": 74,
-   "since": "2026-11-27T13:40:31Z"
+   "since": "2026-12-03T09:26:46Z"
   },
   "policy_files": {
    "CLAUDE.md": "7b5ad91bff20cf24135704520c100f877ac1613b",
@@ -5251,7 +5253,7 @@
    "README.md": "ad8e74872289e1de556d4eea821ba1534ca97c3b",
    "docs/README.md": "6a16a636bd26ed485c21505c70a67ae5f609a04d"
   },
-  "pushed_at": "2026-12-21T12:01:52Z",
+  "pushed_at": "2026-12-24T12:07:51Z",
   "ref": "main",
   "repo": "redpanda-data/connect",
   "safe": {
@@ -5645,7 +5647,7 @@
    "open": 17
   },
   "license": "Apache-2.0",
-  "measured_on": "2026-12-20",
+  "measured_on": "2026-12-24",
   "outside_prs": {
    "closed_sample": 100,
    "merged": 71,
@@ -5666,7 +5668,7 @@
    "verdict": "clear"
   },
   "seed": "spacecloud-io/space-cloud",
-  "stars": 3994,
+  "stars": 3992,
   "url": "https://github.com/spacecloud-io/space-cloud"
  },
  "spacedriveapp/spacedrive": {
@@ -5678,23 +5680,23 @@
    "open": 0
   },
   "license": "Apache-2.0",
-  "measured_on": "2026-12-20",
+  "measured_on": "2026-12-24",
   "outside_prs": {
    "closed_sample": 100,
-   "merged": 92,
+   "merged": 90,
    "outside": 0,
-   "since": "2026-11-28T12:45:32Z"
+   "since": "2026-12-02T11:29:25Z"
   },
   "policy_files": {
    ".github/pull_request_template.md": "b87b20af03ddaf2e39edc2e11058b707d91c0356",
    "AGENTS.md": "4b1cbf537e2f75054ef27135d0cdaf49f79c30f8",
-   "CLAUDE.md": "ce95c72afff3f6624228793a8d1ce6e2ec98c875",
+   "CLAUDE.md": "faee6c645d13edec456edf1956b2df90a63c48ac",
    "CODE_OF_CONDUCT.md": "cf9526384a6c9e1f52f9943cf09915ba2546d634",
    "CONTRIBUTING.md": "50d1ce2ecfeb5d24b39b90f00667e0ff5ca96c6d",
    "README.md": "f2c5d514c79a70bdd13248b7422edd943cda1bcc",
    "docs/README.md": "5f2345b5bbf0dec534d97cfeeb5796ed9cddfaf7"
   },
-  "pushed_at": "2026-12-20T05:18:22Z",
+  "pushed_at": "2026-12-24T14:00:38Z",
   "ref": "main",
   "repo": "spacedriveapp/spacedrive",
   "safe": {
@@ -5703,7 +5705,7 @@
    "verdict": "clear"
   },
   "seed": "spacedriveapp/spacedrive",
-  "stars": 39884,
+  "stars": 39941,
   "url": "https://github.com/spacedriveapp/spacedrive"
  },
  "stepci/stepci": {
@@ -5715,7 +5717,7 @@
    "open": 0
   },
   "license": "MPL-2.0",
-  "measured_on": "2026-12-20",
+  "measured_on": "2026-12-24",
   "outside_prs": {
    "closed_sample": 37,
    "merged": 24,
@@ -5734,7 +5736,7 @@
    "verdict": "clear"
   },
   "seed": "stepci/stepci",
-  "stars": 1877,
+  "stars": 1880,
   "url": "https://github.com/stepci/stepci"
  },
  "storj/storj": {
@@ -5746,7 +5748,7 @@
    "open": 4
   },
   "license": "AGPL-3.0",
-  "measured_on": "2026-12-20",
+  "measured_on": "2026-12-24",
   "outside_prs": {
    "closed_sample": 100,
    "merged": 83,
@@ -5760,7 +5762,7 @@
    "CONTRIBUTING.md": "e60e2fcdf9438271ad53b153000522e03c5f6228",
    "README.md": "e2233b49917d79d1c58a142d6d7fe60612e7c75a"
   },
-  "pushed_at": "2026-12-18T17:03:03Z",
+  "pushed_at": "2026-12-22T12:13:41Z",
   "ref": "main",
   "repo": "storj/storj",
   "safe": {
@@ -5769,7 +5771,7 @@
    "verdict": "caution"
   },
   "seed": "storj/storj",
-  "stars": 3285,
+  "stars": 3287,
   "url": "https://github.com/storj/storj"
  },
  "strapi/strapi": {
@@ -5781,12 +5783,12 @@
    "open": 0
   },
   "license": "NOASSERTION",
-  "measured_on": "2026-12-20",
+  "measured_on": "2026-12-24",
   "outside_prs": {
    "closed_sample": 100,
-   "merged": 78,
-   "outside": 61,
-   "since": "2026-12-07T09:50:41Z"
+   "merged": 73,
+   "outside": 45,
+   "since": "2026-12-10T15:22:57Z"
   },
   "policy_files": {
    ".github/PULL_REQUEST_TEMPLATE.md": "7c91f51dcf4f74b5f3130809f79ae6664f6ceec6",
@@ -5799,7 +5801,7 @@
    "docs/CLAUDE.md": "43c994c2d3617f947bcb5adf1933e21dabe46bb5",
    "docs/README.md": "98013a083c65bf8225026e966a57c3db27c9659d"
   },
-  "pushed_at": "2026-12-20T10:00:21Z",
+  "pushed_at": "2026-12-24T13:22:54Z",
   "ref": "develop",
   "repo": "strapi/strapi",
   "safe": {
@@ -5808,7 +5810,7 @@
    "verdict": "caution"
   },
   "seed": "strapi/strapi",
-  "stars": 73627,
+  "stars": 73650,
   "url": "https://github.com/strapi/strapi"
  },
  "streetwriters/notesnook": {
@@ -5820,12 +5822,12 @@
    "open": 3
   },
   "license": "GPL-3.0",
-  "measured_on": "2026-12-20",
+  "measured_on": "2026-12-24",
   "outside_prs": {
    "closed_sample": 100,
    "merged": 94,
-   "outside": 29,
-   "since": "2026-10-16T19:48:52Z"
+   "outside": 26,
+   "since": "2026-10-21T04:04:23Z"
   },
   "policy_files": {
    ".github/pull_request_template.md": "d7124cd281c6bf029619d6a0d2cfd597c8e839fa",
@@ -5833,7 +5835,7 @@
    "CONTRIBUTING.md": "d3b88a5349fb971f732f1d46271f7501fc99b64f",
    "README.md": "a2f119c03522cd08e1f3da3930dc178e48621593"
   },
-  "pushed_at": "2026-12-19T06:49:35Z",
+  "pushed_at": "2026-12-24T11:22:30Z",
   "ref": "master",
   "repo": "streetwriters/notesnook",
   "safe": {
@@ -5842,7 +5844,7 @@
    "verdict": "clear"
   },
   "seed": "streetwriters/notesnook",
-  "stars": 15100,
+  "stars": 15114,
   "url": "https://github.com/streetwriters/notesnook"
  },
  "sulu/sulu": {
@@ -5854,11 +5856,11 @@
    "open": 0
   },
   "license": "MIT",
-  "measured_on": "2026-12-20",
+  "measured_on": "2026-12-24",
   "outside_prs": {
    "closed_sample": 100,
    "merged": 91,
-   "outside": 13,
+   "outside": 15,
    "since": "2026-12-01T14:08:49Z"
   },
   "policy_files": {
@@ -5866,7 +5868,7 @@
    "CONTRIBUTING.md": "80f5f881c85a9a01af562b54366807b0e143f2ae",
    "README.md": "34fdf8e5a5d4387c250a2dcd81e2b89cb05a8629"
   },
-  "pushed_at": "2026-12-18T13:30:37Z",
+  "pushed_at": "2026-12-23T07:38:30Z",
   "ref": "3.0",
   "repo": "sulu/sulu",
   "safe": {
@@ -5875,7 +5877,7 @@
    "verdict": "clear"
   },
   "seed": "sulu/sulu",
-  "stars": 1362,
+  "stars": 1360,
   "url": "https://github.com/sulu/sulu"
  },
  "supabase/supabase": {
@@ -5887,12 +5889,12 @@
    "open": 2
   },
   "license": "Apache-2.0",
-  "measured_on": "2026-12-20",
+  "measured_on": "2026-12-24",
   "outside_prs": {
    "closed_sample": 100,
-   "merged": 88,
-   "outside": 55,
-   "since": "2026-12-14T21:46:50Z"
+   "merged": 87,
+   "outside": 59,
+   "since": "2026-12-17T13:25:28Z"
   },
   "policy_files": {
    ".github/pull_request_template.md": "951045901b0ef4cc6a53bafdbb4d7837246fed3a",
@@ -5901,7 +5903,7 @@
    "CONTRIBUTING.md": "069e0bd001e886b5673858f631b507eed3f10c02",
    "README.md": "a6621fcf8bda498cf9ac5bf965dbe2cc7ed14291"
   },
-  "pushed_at": "2026-12-20T04:34:37Z",
+  "pushed_at": "2026-12-24T13:59:03Z",
   "ref": "master",
   "repo": "supabase/supabase",
   "safe": {
@@ -5910,7 +5912,7 @@
    "verdict": "danger"
   },
   "seed": "supabase/supabase",
-  "stars": 116220,
+  "stars": 116289,
   "url": "https://github.com/supabase/supabase"
  },
  "supertokens/supertokens-core": {
@@ -5922,7 +5924,7 @@
    "open": 1
   },
   "license": "NOASSERTION",
-  "measured_on": "2026-12-20",
+  "measured_on": "2026-12-24",
   "outside_prs": {
    "closed_sample": 100,
    "merged": 89,
@@ -5944,7 +5946,7 @@
    "verdict": "clear"
   },
   "seed": "supertokens/supertokens-core",
-  "stars": 15340,
+  "stars": 15339,
   "url": "https://github.com/supertokens/supertokens-core"
  },
  "svix/svix-webhooks": {
@@ -5956,12 +5958,12 @@
    "open": 0
   },
   "license": "MIT",
-  "measured_on": "2026-12-20",
+  "measured_on": "2026-12-24",
   "outside_prs": {
    "closed_sample": 100,
    "merged": 92,
-   "outside": 65,
-   "since": "2026-11-06T17:44:54Z"
+   "outside": 59,
+   "since": "2026-11-11T14:57:53Z"
   },
   "policy_files": {
    ".github/PULL_REQUEST_TEMPLATE.md": "de874928dd94d1021217bdeda0c7a2541f4e4a22",
@@ -5969,7 +5971,7 @@
    "CONTRIBUTING.md": "004770da6e7db801443d1169ad9ef680ccaad9e0",
    "README.md": "81a60911ecf27734d23683af59806a831ee3e294"
   },
-  "pushed_at": "2026-12-18T15:30:41Z",
+  "pushed_at": "2026-12-24T02:28:54Z",
   "ref": "main",
   "repo": "svix/svix-webhooks",
   "safe": {
@@ -5978,7 +5980,7 @@
    "verdict": "clear"
   },
   "seed": "svix/svix-webhooks",
-  "stars": 3537,
+  "stars": 3540,
   "url": "https://github.com/svix/svix-webhooks"
  },
  "swetrix/swetrix-js": {
@@ -5990,7 +5992,7 @@
    "open": 0
   },
   "license": "MIT",
-  "measured_on": "2026-12-20",
+  "measured_on": "2026-12-24",
   "outside_prs": {
    "closed_sample": 19,
    "merged": 18,
@@ -6021,12 +6023,12 @@
    "open": 1
   },
   "license": "MIT",
-  "measured_on": "2026-12-20",
+  "measured_on": "2026-12-24",
   "outside_prs": {
    "closed_sample": 100,
-   "merged": 88,
-   "outside": 47,
-   "since": "2026-10-06T07:13:39Z"
+   "merged": 89,
+   "outside": 49,
+   "since": "2026-10-19T08:32:24Z"
   },
   "policy_files": {
    ".github/CONTRIBUTING.md": "16ddce1694e0816cda8bcd6f4d11e4cb1236affe",
@@ -6035,7 +6037,7 @@
    "CLAUDE.md": "10ddb199c8d63fe035a08455f93495fa4e445a99",
    "README.md": "096d6801624f0a2f49b801b0e56e692faa06a31f"
   },
-  "pushed_at": "2026-12-18T02:07:08Z",
+  "pushed_at": "2026-12-24T02:07:27Z",
   "ref": "2.3",
   "repo": "Sylius/Sylius",
   "safe": {
@@ -6044,7 +6046,7 @@
    "verdict": "clear"
   },
   "seed": "sylius/sylius",
-  "stars": 8585,
+  "stars": 8587,
   "url": "https://github.com/Sylius/Sylius"
  },
  "synmetrix/synmetrix": {
@@ -6121,18 +6123,18 @@
    "open": 0
   },
   "license": "AGPL-3.0",
-  "measured_on": "2026-12-20",
+  "measured_on": "2026-12-24",
   "outside_prs": {
    "closed_sample": 100,
-   "merged": 56,
+   "merged": 55,
    "outside": 35,
-   "since": "2026-05-26T01:55:13Z"
+   "since": "2026-05-27T02:52:33Z"
   },
   "policy_files": {
    "README.md": "b037c6eb20807cb511bbccd4b9088261c2310fb5",
    "docs/AGENTS.md": "040e6f67f3f44ce3b437e852eeecf5d0dd25b683"
   },
-  "pushed_at": "2026-12-18T02:04:06Z",
+  "pushed_at": "2026-12-23T22:19:01Z",
   "ref": "main",
   "repo": "taosdata/TDengine",
   "safe": {
@@ -6141,7 +6143,7 @@
    "verdict": "caution"
   },
   "seed": "taosdata/TDengine",
-  "stars": 25226,
+  "stars": 25234,
   "url": "https://github.com/taosdata/TDengine"
  },
  "teamhanko/hanko": {
@@ -6153,7 +6155,7 @@
    "open": 0
   },
   "license": "AGPL-3.0",
-  "measured_on": "2026-12-20",
+  "measured_on": "2026-12-24",
   "outside_prs": {
    "closed_sample": 100,
    "merged": 73,
@@ -6166,7 +6168,7 @@
    "CONTRIBUTING.md": "e06d9192d91e5aaea8447d1b63a53bd496899c58",
    "README.md": "f061663110d9b2a353830c1992c103305c1213b9"
   },
-  "pushed_at": "2026-12-18T19:52:06Z",
+  "pushed_at": "2026-12-23T14:15:34Z",
   "ref": "main",
   "repo": "teamhanko/hanko",
   "safe": {
@@ -6175,7 +6177,7 @@
    "verdict": "clear"
   },
   "seed": "teamhanko/hanko",
-  "stars": 9100,
+  "stars": 9102,
   "url": "https://github.com/teamhanko/hanko"
  },
  "temporalio/temporal": {
@@ -6187,12 +6189,12 @@
    "open": 6
   },
   "license": "MIT",
-  "measured_on": "2026-12-20",
+  "measured_on": "2026-12-24",
   "outside_prs": {
    "closed_sample": 100,
-   "merged": 75,
-   "outside": 58,
-   "since": "2026-12-10T21:36:33Z"
+   "merged": 72,
+   "outside": 56,
+   "since": "2026-12-12T11:30:43Z"
   },
   "policy_files": {
    ".github/PULL_REQUEST_TEMPLATE.md": "68005f6d8b18c6f5fb764f1d157805bdd9864960",
@@ -6201,7 +6203,7 @@
    "README.md": "d89e30ebb9863ea82c9203e1e696170ea9484af9",
    "docs/README.md": "7a3f52d66527b116330c93c9387156a597d0b5f2"
   },
-  "pushed_at": "2026-12-20T01:17:21Z",
+  "pushed_at": "2026-12-24T09:23:24Z",
   "ref": "main",
   "repo": "temporalio/temporal",
   "safe": {
@@ -6210,7 +6212,7 @@
    "verdict": "clear"
   },
   "seed": "temporalio/temporal",
-  "stars": 25173,
+  "stars": 25256,
   "url": "https://github.com/temporalio/temporal"
  },
  "terminusdb/terminusdb": {
@@ -6222,12 +6224,12 @@
    "open": 0
   },
   "license": "Apache-2.0",
-  "measured_on": "2026-12-20",
+  "measured_on": "2026-12-24",
   "outside_prs": {
    "closed_sample": 100,
-   "merged": 88,
+   "merged": 87,
    "outside": 1,
-   "since": "2026-11-02T07:20:17Z"
+   "since": "2026-11-02T10:31:27Z"
   },
   "policy_files": {
    ".github/pull_request_template.md": "600085b2ac3641bb01d5891e562598ccca6a5dda",
@@ -6237,7 +6239,7 @@
    "docs/CONTRIBUTING.md": "362cc87d065bf88fb69fdd8a5f2a2fcdddd3a36b",
    "docs/README.md": "567218794fe78315082df7ceaa74d2b2c4dabffb"
   },
-  "pushed_at": "2026-12-15T21:26:22Z",
+  "pushed_at": "2026-12-24T08:30:29Z",
   "ref": "main",
   "repo": "terminusdb/terminusdb",
   "safe": {
@@ -6246,7 +6248,7 @@
    "verdict": "clear"
   },
   "seed": "terminusdb/terminusdb",
-  "stars": 3506,
+  "stars": 3513,
   "url": "https://github.com/terminusdb/terminusdb"
  },
  "timescale/timescaledb": {
@@ -6258,10 +6260,10 @@
    "open": 1
   },
   "license": "NOASSERTION",
-  "measured_on": "2026-12-20",
+  "measured_on": "2026-12-24",
   "outside_prs": {
    "closed_sample": 100,
-   "merged": 85,
+   "merged": 84,
    "outside": 0,
    "since": "2026-11-30T12:28:58Z"
   },
@@ -6271,7 +6273,7 @@
    "CONTRIBUTING.md": "8bc6ba02ec9272d50a93a5c5d3c4b99c5b2ab2f8",
    "README.md": "04be662918a04f071c8336258b97b37629718f67"
   },
-  "pushed_at": "2026-12-20T10:25:58Z",
+  "pushed_at": "2026-12-23T22:44:23Z",
   "ref": "main",
   "repo": "timescale/timescaledb",
   "safe": {
@@ -6280,7 +6282,7 @@
    "verdict": "clear"
   },
   "seed": "timescale/timescaledb",
-  "stars": 23989,
+  "stars": 24005,
   "url": "https://github.com/timescale/timescaledb"
  },
  "tinacms/tinacms": {
@@ -6292,22 +6294,22 @@
    "open": 3
   },
   "license": "Apache-2.0",
-  "measured_on": "2026-12-20",
+  "measured_on": "2026-12-24",
   "outside_prs": {
    "closed_sample": 100,
-   "merged": 75,
-   "outside": 22,
-   "since": "2026-11-08T23:21:34Z"
+   "merged": 76,
+   "outside": 19,
+   "since": "2026-11-11T01:10:36Z"
   },
   "policy_files": {
    ".github/pull_request_template.md": "48d21778721c4d894c5ea94feb517f78188bc2d0",
-   "AGENTS.md": "c16a3e8e83f319e7be33830c0ae44976591ead4c",
+   "AGENTS.md": "65a5048e10172f30bb33c022b17ef2203b38279e",
    "CLAUDE.md": "47dc3e3d863cfb5727b87d785d09abf9743c0a72",
    "CODE_OF_CONDUCT.md": "909c4377e459928494c3860d0af044c23f00cedc",
    "CONTRIBUTING.md": "999af9772dadb57e78048c42db8fd3950aa65535",
    "README.md": "9d8ffc535f3f87d034173ec47d2d9e0b2340e68e"
   },
-  "pushed_at": "2026-12-18T23:05:48Z",
+  "pushed_at": "2026-12-24T14:01:39Z",
   "ref": "main",
   "repo": "tinacms/tinacms",
   "safe": {
@@ -6316,7 +6318,7 @@
    "verdict": "clear"
   },
   "seed": "tinacms/tinacms",
-  "stars": 13908,
+  "stars": 13915,
   "url": "https://github.com/tinacms/tinacms"
  },
  "tinode/chat": {
@@ -6328,18 +6330,18 @@
    "open": 0
   },
   "license": "GPL-3.0",
-  "measured_on": "2026-12-20",
+  "measured_on": "2026-12-24",
   "outside_prs": {
    "closed_sample": 100,
-   "merged": 70,
-   "outside": 50,
-   "since": "2022-11-22T00:30:12Z"
+   "merged": 72,
+   "outside": 49,
+   "since": "2022-12-03T05:19:20Z"
   },
   "policy_files": {
    "CONTRIBUTING.md": "54c80ecc08abc1cebcc7ef478a35b19434294825",
    "README.md": "4988922d9f6194bd804c84deff11769190e3af2f"
   },
-  "pushed_at": "2026-11-22T14:15:32Z",
+  "pushed_at": "2026-12-22T18:46:47Z",
   "ref": "master",
   "repo": "tinode/chat",
   "safe": {
@@ -6348,7 +6350,7 @@
    "verdict": "clear"
   },
   "seed": "tinode/chat",
-  "stars": 13608,
+  "stars": 13612,
   "url": "https://github.com/tinode/chat"
  },
  "tolgee/tolgee-platform": {
@@ -6360,19 +6362,19 @@
    "open": 6
   },
   "license": "NOASSERTION",
-  "measured_on": "2026-12-20",
+  "measured_on": "2026-12-24",
   "outside_prs": {
    "closed_sample": 100,
-   "merged": 97,
-   "outside": 4,
-   "since": "2026-11-13T09:03:53Z"
+   "merged": 94,
+   "outside": 5,
+   "since": "2026-11-24T13:51:26Z"
   },
   "policy_files": {
    "AGENTS.md": "86c4c9b858c09edacf9aec7cd1e62803fb702199",
    "CONTRIBUTING.md": "d82bebbce925d57dba09839dcce5d7bc15d0c7ed",
    "README.md": "774c2e633e23e980c4556cabbbcc591717c1e524"
   },
-  "pushed_at": "2026-12-19T23:46:45Z",
+  "pushed_at": "2026-12-23T18:08:31Z",
   "ref": "main",
   "repo": "tolgee/tolgee-platform",
   "safe": {
@@ -6381,7 +6383,7 @@
    "verdict": "caution"
   },
   "seed": "tolgee/tolgee-platform",
-  "stars": 4173,
+  "stars": 4177,
   "url": "https://github.com/tolgee/tolgee-platform"
  },
  "tooljet/tooljet": {
@@ -6393,12 +6395,12 @@
    "open": 9
   },
   "license": "AGPL-3.0",
-  "measured_on": "2026-12-20",
+  "measured_on": "2026-12-24",
   "outside_prs": {
    "closed_sample": 100,
-   "merged": 90,
+   "merged": 91,
    "outside": 0,
-   "since": "2026-12-07T09:38:03Z"
+   "since": "2026-12-11T06:56:18Z"
   },
   "policy_files": {
    "AGENTS.md": "de4df1bccfd5d625aee9eedb08cd3bba3ee682c2",
@@ -6408,7 +6410,7 @@
    "README.md": "8e56cf35c2ef95e5e30193ca16d8ec07ec91076e",
    "docs/README.md": "4b8c48e8f32b40fc166e59ce96de89dbc5a78748"
   },
-  "pushed_at": "2026-12-20T09:22:13Z",
+  "pushed_at": "2026-12-24T12:29:15Z",
   "ref": "main",
   "repo": "ToolJet/ToolJet",
   "safe": {
@@ -6417,11 +6419,11 @@
    "verdict": "caution"
   },
   "seed": "tooljet/tooljet",
-  "stars": 41399,
+  "stars": 41407,
   "url": "https://github.com/ToolJet/ToolJet"
  },
  "towhee-io/towhee": {
-  "archived": false,
+  "archived": true,
   "description": "Towhee is a framework that is dedicated to making neural data processing pipelines simple and fast.",
   "good_first": {
    "capped": false,
@@ -6429,11 +6431,11 @@
    "open": 0
   },
   "license": "Apache-2.0",
-  "measured_on": "2026-12-20",
+  "measured_on": "2026-12-24",
   "outside_prs": {
    "closed_sample": 100,
    "merged": 94,
-   "outside": 89,
+   "outside": 86,
    "since": "2023-05-16T09:29:20Z"
   },
   "policy_files": {
@@ -6450,7 +6452,7 @@
    "verdict": "clear"
   },
   "seed": "towhee-io/towhee",
-  "stars": 3445,
+  "stars": 3446,
   "url": "https://github.com/towhee-io/towhee"
  },
  "tracardi/tracardi": {
@@ -6462,7 +6464,7 @@
    "open": 11
   },
   "license": "NOASSERTION",
-  "measured_on": "2026-12-20",
+  "measured_on": "2026-12-24",
   "outside_prs": {
    "closed_sample": 100,
    "merged": 90,
@@ -6496,22 +6498,22 @@
    "open": 0
   },
   "license": "AGPL-3.0",
-  "measured_on": "2026-12-20",
+  "measured_on": "2026-12-24",
   "outside_prs": {
    "closed_sample": 100,
-   "merged": 81,
-   "outside": 8,
-   "since": "2026-12-12T08:24:18Z"
+   "merged": 76,
+   "outside": 14,
+   "since": "2026-12-15T07:24:27Z"
   },
   "policy_files": {
    ".github/pull_request_template.md": "84a3b59e8db047bc8fa3c94491cbf8c9114216a4",
-   "CLAUDE.md": "62bdb18fe0536e4a7d4eb8cb8e1babd5bb21c7d3",
+   "CLAUDE.md": "8af58fe1f41e0aa5797690a2bf194e503036da80",
    "CODE_OF_CONDUCT": "123976620ec7e100dd4b0fe0b88ece0b26d5c78f",
    "CONTRIBUTING.md": "b2d6e6ee854495cfed9063587dfd341322f8fc96",
-   "README.md": "24cc3d1cb29146769dd4c195689774c2241b0778",
-   "docs/README.md": "d011d3f095223e5cdcfe02fe55a348a032f3cf59"
+   "README.md": "8fb389ab1ba71caa74f7623bfb7cc1194f8eea33",
+   "docs/README.md": "21231839e12ffdf4dafda7356d0fb4a11ef0cdab"
   },
-  "pushed_at": "2026-12-20T11:40:14Z",
+  "pushed_at": "2026-12-24T13:56:08Z",
   "ref": "main",
   "repo": "TriliumNext/Trilium",
   "safe": {
@@ -6520,7 +6522,7 @@
    "verdict": "danger"
   },
   "seed": "zadam/trilium",
-  "stars": 39564,
+  "stars": 39653,
   "url": "https://github.com/TriliumNext/Trilium"
  },
  "tryghost/ghost": {
@@ -6532,12 +6534,12 @@
    "open": 2
   },
   "license": "MIT",
-  "measured_on": "2026-12-20",
+  "measured_on": "2026-12-24",
   "outside_prs": {
    "closed_sample": 100,
-   "merged": 98,
-   "outside": 4,
-   "since": "2026-12-13T08:26:48Z"
+   "merged": 99,
+   "outside": 2,
+   "since": "2026-12-15T15:57:19Z"
   },
   "policy_files": {
    ".github/CODE_OF_CONDUCT.md": "d9cd3de5636fa2efa45b824c98f9a923a4679c7c",
@@ -6547,7 +6549,7 @@
    "README.md": "840aae250e9c7ba8e36ab67c3f7107c524611a5f",
    "docs/README.md": "02ce92a088b53128cda9336bc4d3cdd8b432eba3"
   },
-  "pushed_at": "2026-12-20T12:23:17Z",
+  "pushed_at": "2026-12-24T01:54:28Z",
   "ref": "main",
   "repo": "TryGhost/Ghost",
   "safe": {
@@ -6556,7 +6558,7 @@
    "verdict": "danger"
   },
   "seed": "tryghost/ghost",
-  "stars": 56065,
+  "stars": 56090,
   "url": "https://github.com/TryGhost/Ghost"
  },
  "typesense/typesense": {
@@ -6568,7 +6570,7 @@
    "open": 0
   },
   "license": "GPL-3.0",
-  "measured_on": "2026-12-20",
+  "measured_on": "2026-12-24",
   "outside_prs": {
    "closed_sample": 100,
    "merged": 75,
@@ -6588,7 +6590,7 @@
    "verdict": "clear"
   },
   "seed": "typesense/typesense",
-  "stars": 27269,
+  "stars": 27287,
   "url": "https://github.com/typesense/typesense"
  },
  "umami-software/umami": {
@@ -6632,21 +6634,21 @@
    "open": 0
   },
   "license": "AGPL-3.0",
-  "measured_on": "2026-12-20",
+  "measured_on": "2026-12-24",
   "outside_prs": {
    "closed_sample": 100,
-   "merged": 65,
-   "outside": 16,
-   "since": "2026-09-28T22:15:07Z"
+   "merged": 66,
+   "outside": 19,
+   "since": "2026-09-30T00:54:30Z"
   },
   "policy_files": {
    ".github/PULL_REQUEST_TEMPLATE.md": "328364574f09fd8fc407485f371d8c5520e63ac3",
-   "AGENTS.md": "94f012df7b5b8632f82a14086b4e2c0954971a62",
+   "AGENTS.md": "b6d3d81083117631bf9ded48ee004d14e0278d18",
    "CLAUDE.md": "47dc3e3d863cfb5727b87d785d09abf9743c0a72",
    "CODE_OF_CONDUCT.md": "1807b99dffeefd98f5dabf13f705696fd7d0344f",
-   "README.md": "e38c81f3677a29ad0318f3215ec67e22aad30a9e"
+   "README.md": "bf0fb5578346c431bab69e9e9c1f994f32a70471"
   },
-  "pushed_at": "2026-12-18T17:45:20Z",
+  "pushed_at": "2026-12-24T11:17:19Z",
   "ref": "main",
   "repo": "Unleash/unleash",
   "safe": {
@@ -6655,7 +6657,7 @@
    "verdict": "clear"
   },
   "seed": "Unleash/unleash",
-  "stars": 14403,
+  "stars": 14406,
   "url": "https://github.com/Unleash/unleash"
  },
  "uptrace/uptrace": {
@@ -6667,7 +6669,7 @@
    "open": 0
   },
   "license": "AGPL-3.0",
-  "measured_on": "2026-12-20",
+  "measured_on": "2026-12-24",
   "outside_prs": {
    "closed_sample": 100,
    "merged": 77,
@@ -6688,7 +6690,7 @@
    "verdict": "clear"
   },
   "seed": "uptrace/uptrace",
-  "stars": 4324,
+  "stars": 4322,
   "url": "https://github.com/uptrace/uptrace"
  },
  "uvdesk/community-skeleton": {
@@ -6700,7 +6702,7 @@
    "open": 0
   },
   "license": "OSL-3.0",
-  "measured_on": "2026-12-20",
+  "measured_on": "2026-12-24",
   "outside_prs": {
    "closed_sample": 100,
    "merged": 69,
@@ -6721,7 +6723,7 @@
    "verdict": "clear"
   },
   "seed": "uvdesk/community-skeleton",
-  "stars": 19756,
+  "stars": 19780,
   "url": "https://github.com/uvdesk/community-skeleton"
  },
  "vendurehq/vendure": {
@@ -6733,12 +6735,12 @@
    "open": 1
   },
   "license": "NOASSERTION",
-  "measured_on": "2026-12-20",
+  "measured_on": "2026-12-24",
   "outside_prs": {
    "closed_sample": 100,
-   "merged": 98,
+   "merged": 100,
    "outside": 0,
-   "since": "2026-12-17T01:08:05Z"
+   "since": "2026-12-18T12:08:00Z"
   },
   "policy_files": {
    ".github/CODE_OF_CONDUCT.md": "b3f43aef627f851a0756bd4998f8f85bfb43229c",
@@ -6749,7 +6751,7 @@
    "docs/AGENTS.md": "ecd85b52630ad34b6dc808c25615c6439e783365",
    "docs/README.md": "0b5b4e62272499e3ea4993e6e332629c1fefbacf"
   },
-  "pushed_at": "2026-12-20T11:55:04Z",
+  "pushed_at": "2026-12-24T11:35:08Z",
   "ref": "master",
   "repo": "vendurehq/vendure",
   "safe": {
@@ -6758,7 +6760,7 @@
    "verdict": "clear"
   },
   "seed": "vendure-ecommerce/vendure",
-  "stars": 8662,
+  "stars": 8665,
   "url": "https://github.com/vendurehq/vendure"
  },
  "victoriametrics/victoriametrics": {
@@ -6767,14 +6769,14 @@
   "good_first": {
    "capped": false,
    "label": "good first issue",
-   "open": 2
+   "open": 1
   },
   "license": "Apache-2.0",
-  "measured_on": "2026-12-20",
+  "measured_on": "2026-12-24",
   "outside_prs": {
    "closed_sample": 100,
    "merged": 61,
-   "outside": 42,
+   "outside": 41,
    "since": "2026-11-26T12:21:37Z"
   },
   "policy_files": {
@@ -6783,7 +6785,7 @@
    "CONTRIBUTING.md": "898160f50ab2634953102a2fd4097a3b8b194f48",
    "README.md": "a27c6e087a53c2e48ce323a595b94555df5e7cf3"
   },
-  "pushed_at": "2026-12-18T17:47:06Z",
+  "pushed_at": "2026-12-23T20:55:04Z",
   "ref": "master",
   "repo": "VictoriaMetrics/VictoriaMetrics",
   "safe": {
@@ -6792,7 +6794,7 @@
    "verdict": "caution"
   },
   "seed": "VictoriaMetrics/VictoriaMetrics",
-  "stars": 18382,
+  "stars": 18412,
   "url": "https://github.com/VictoriaMetrics/VictoriaMetrics"
  },
  "vuestorefront/vue-storefront": {
@@ -6804,7 +6806,7 @@
    "open": 0
   },
   "license": null,
-  "measured_on": "2026-12-20",
+  "measured_on": "2026-12-24",
   "outside_prs": {
    "closed_sample": 100,
    "merged": 85,
@@ -6823,7 +6825,7 @@
    "verdict": "clear"
   },
   "seed": "vuestorefront/vue-storefront",
-  "stars": 10961,
+  "stars": 10960,
   "url": "https://github.com/vuestorefront/vue-storefront"
  },
  "warrant-dev/warrant": {
@@ -6835,7 +6837,7 @@
    "open": 1
   },
   "license": "Apache-2.0",
-  "measured_on": "2026-12-20",
+  "measured_on": "2026-12-24",
   "outside_prs": {
    "closed_sample": 100,
    "merged": 91,
@@ -6857,7 +6859,7 @@
    "verdict": "clear"
   },
   "seed": "warrant-dev/warrant",
-  "stars": 1338,
+  "stars": 1337,
   "url": "https://github.com/warrant-dev/warrant"
  },
  "weaviate/weaviate": {
@@ -6904,12 +6906,12 @@
    "open": 0
   },
   "license": "NOASSERTION",
-  "measured_on": "2026-12-20",
+  "measured_on": "2026-12-24",
   "outside_prs": {
    "closed_sample": 100,
-   "merged": 93,
+   "merged": 92,
    "outside": 0,
-   "since": "2026-12-02T09:10:46Z"
+   "since": "2026-12-03T13:13:53Z"
   },
   "policy_files": {
    "AGENTS.md": "1a0ed9b8f6c2ab7b8af3f9c25de012a26285309d",
@@ -6919,7 +6921,7 @@
    "docs/CONTRIBUTING.md": "f9426789eb6e67007d4d350d563521b928ec17b5",
    "docs/PULL_REQUEST_TEMPLATE.md": "4a9bf6bace04a6fdc2d0c224fe5a3c7b3a73b79c"
   },
-  "pushed_at": "2026-12-19T19:38:16Z",
+  "pushed_at": "2026-12-24T13:55:22Z",
   "ref": "next",
   "repo": "webiny/webiny-js",
   "safe": {
@@ -6928,7 +6930,7 @@
    "verdict": "danger"
   },
   "seed": "webiny/webiny-js",
-  "stars": 8056,
+  "stars": 8054,
   "url": "https://github.com/webiny/webiny-js"
  },
  "windmill-labs/windmill": {
@@ -6940,12 +6942,12 @@
    "open": 0
   },
   "license": "NOASSERTION",
-  "measured_on": "2026-12-20",
+  "measured_on": "2026-12-24",
   "outside_prs": {
    "closed_sample": 100,
-   "merged": 97,
-   "outside": 73,
-   "since": "2026-12-15T17:39:15Z"
+   "merged": 95,
+   "outside": 56,
+   "since": "2026-12-16T21:10:19Z"
   },
   "policy_files": {
    ".github/PULL_REQUEST_TEMPLATE.md": "0e022ec8018a79881ac99c8bb3966c0f3dd43d97",
@@ -6954,7 +6956,7 @@
    "CONTRIBUTING.md": "e3bc91fd77b6c7d8d455a3397f3bf93c00b1886a",
    "README.md": "b7505151d3c748be012b5d7ec541df9bd484a035"
   },
-  "pushed_at": "2026-12-19T14:01:29Z",
+  "pushed_at": "2026-12-24T14:01:02Z",
   "ref": "main",
   "repo": "windmill-labs/windmill",
   "safe": {
@@ -6963,7 +6965,7 @@
    "verdict": "danger"
   },
   "seed": "windmill-labs/windmill",
-  "stars": 19175,
+  "stars": 19238,
   "url": "https://github.com/windmill-labs/windmill"
  },
  "yugabyte/yugabyte-db": {
@@ -6975,12 +6977,12 @@
    "open": 0
   },
   "license": "NOASSERTION",
-  "measured_on": "2026-12-20",
+  "measured_on": "2026-12-24",
   "outside_prs": {
    "closed_sample": 100,
-   "merged": 85,
-   "outside": 76,
-   "since": "2026-12-15T22:03:12Z"
+   "merged": 93,
+   "outside": 83,
+   "since": "2026-12-19T13:53:57Z"
   },
   "policy_files": {
    "AGENTS.md": "252b10f289781539e67e18b4ba6316900daf6736",
@@ -6988,7 +6990,7 @@
    "docs/README.md": "61c95c0bebe1cf39d9e444204ccc04de59dae548",
    "docs/contributing/README.md": "efbdc5da88ad5b9d76f56c9d77353e6fc41cc3ad"
   },
-  "pushed_at": "2026-12-20T12:13:22Z",
+  "pushed_at": "2026-12-24T13:04:56Z",
   "ref": "master",
   "repo": "yugabyte/yugabyte-db",
   "safe": {
@@ -6997,7 +6999,7 @@
    "verdict": "danger"
   },
   "seed": "yugabyte/yugabyte-db",
-  "stars": 10704,
+  "stars": 10708,
   "url": "https://github.com/yugabyte/yugabyte-db"
  },
  "zincsearch/zincsearch": {
@@ -7039,24 +7041,24 @@
   "good_first": {
    "capped": false,
    "label": "good first issue",
-   "open": 15
+   "open": 14
   },
   "license": "AGPL-3.0",
-  "measured_on": "2026-12-20",
+  "measured_on": "2026-12-24",
   "outside_prs": {
    "closed_sample": 100,
    "merged": 72,
    "outside": 14,
-   "since": "2026-10-16T05:06:45Z"
+   "since": "2026-10-21T12:31:46Z"
   },
   "policy_files": {
    ".github/pull_request_template.md": "2a6bb0e9175e8c285ecc7475676fc86e3dcbccb4",
    "AGENTS.md": "ddddd144a5f41baa3c875095eb3211090fd22fa3",
    "CODE_OF_CONDUCT.md": "802168b3422f16a54cb051e21ff3a338786c5d77",
-   "CONTRIBUTING.md": "a238fe955a57b2b4f020eb5b2ec0bf5821b06ae1",
+   "CONTRIBUTING.md": "7023e8d146bbdc765e60b249dc0367a9c0e4c34d",
    "README.md": "f3cda13d045381816d43ff9650ffc11673407c69"
   },
-  "pushed_at": "2026-12-18T14:04:34Z",
+  "pushed_at": "2026-12-23T18:58:18Z",
   "ref": "main",
   "repo": "zitadel/zitadel",
   "safe": {
@@ -7065,7 +7067,7 @@
    "verdict": "clear"
   },
   "seed": "zitadel/zitadel",
-  "stars": 15870,
+  "stars": 15907,
   "url": "https://github.com/zitadel/zitadel"
  },
  "zulip/zulip": {
@@ -7077,23 +7079,23 @@
    "open": 0
   },
   "license": "Apache-2.0",
-  "measured_on": "2026-12-20",
+  "measured_on": "2026-12-24",
   "outside_prs": {
    "closed_sample": 100,
-   "merged": 56,
-   "outside": 8,
-   "since": "2026-11-29T15:41:18Z"
+   "merged": 53,
+   "outside": 7,
+   "since": "2026-12-07T16:33:38Z"
   },
   "policy_files": {
    ".github/pull_request_template.md": "e1b468aa6f24e633fd4ca91b935ab04788025a53",
-   "AGENTS.md": "71c126bc572a22fd3be60809fab07dc828045d21",
+   "AGENTS.md": "90bb142d534e769851a7e525c7a81a278b10b4eb",
    "CODE_OF_CONDUCT.md": "059a97b410374a4f1bc06c016705396ef474d2d2",
    "CONTRIBUTING.md": "1a67347a41b83a55beb889690048a90683ed11ba",
    "README.md": "1651150492e3757762ebf3a0e2c8c2fb2cb0fa66",
    "docs/README.md": "d6aca053af9a4f257d4118b194e559714ab4ddd1",
    "docs/contributing/contributing.md": "f939e75f21a8badb5c40f527abd0e098fe9bc472"
   },
-  "pushed_at": "2026-12-19T14:27:28Z",
+  "pushed_at": "2026-12-24T14:01:52Z",
   "ref": "main",
   "repo": "zulip/zulip",
   "safe": {
@@ -7102,7 +7104,7 @@
    "verdict": "clear"
   },
   "seed": "zulip/zulip",
-  "stars": 26474,
+  "stars": 26550,
   "url": "https://github.com/zulip/zulip"
  }
 }
