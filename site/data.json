@@ -27,7 +27,7 @@
    "repo": "vanilla/vanilla"
   }
  ],
- "generated": "2026-12-25",
+ "generated": "2026-12-26",
  "license": "CC-BY-SA-4.0",
  "rows": [
   {
@@ -49,21 +49,21 @@
    },
    "inactive": false,
    "license": "NOASSERTION",
-   "measured_on": "2026-12-23",
+   "measured_on": "2026-12-26",
    "name": "Activepieces",
    "outside_prs": {
     "closed_sample": 100,
-    "merged": 93,
+    "merged": 91,
     "outside": 2,
-    "since": "2026-12-13T10:29:32Z"
+    "since": "2026-12-14T09:16:30Z"
    },
-   "pushed_at": "2026-12-23T13:48:47Z",
+   "pushed_at": "2026-12-26T12:24:34Z",
    "repo": "activepieces/activepieces",
    "safe": "caution",
    "seed_sources": [
     "RunaCapital/awesome-oss-alternatives"
    ],
-   "stars": 26262,
+   "stars": 26315,
    "url": "https://github.com/activepieces/activepieces"
   },
   {
@@ -84,21 +84,21 @@
    },
    "inactive": false,
    "license": "NOASSERTION",
-   "measured_on": "2026-12-23",
+   "measured_on": "2026-12-26",
    "name": "Airbyte",
    "outside_prs": {
     "closed_sample": 100,
     "merged": 88,
-    "outside": 64,
+    "outside": 65,
     "since": "2026-12-12T06:46:22Z"
    },
-   "pushed_at": "2026-12-23T13:45:33Z",
+   "pushed_at": "2026-12-24T18:24:53Z",
    "repo": "airbytehq/airbyte",
    "safe": "danger",
    "seed_sources": [
     "RunaCapital/awesome-oss-alternatives"
    ],
-   "stars": 22560,
+   "stars": 22566,
    "url": "https://github.com/airbytehq/airbyte"
   },
   {
@@ -119,7 +119,7 @@
    },
    "inactive": false,
    "license": "NOASSERTION",
-   "measured_on": "2026-12-23",
+   "measured_on": "2026-12-26",
    "name": "Amplication",
    "outside_prs": {
     "closed_sample": 100,
@@ -154,21 +154,21 @@
    },
    "inactive": false,
    "license": "Apache-2.0",
-   "measured_on": "2026-12-23",
+   "measured_on": "2026-12-26",
    "name": "Apache APISIX",
    "outside_prs": {
     "closed_sample": 100,
-    "merged": 83,
+    "merged": 84,
     "outside": 43,
-    "since": "2026-11-24T08:13:05Z"
+    "since": "2026-11-25T10:21:12Z"
    },
-   "pushed_at": "2026-12-23T08:56:48Z",
+   "pushed_at": "2026-12-25T14:30:48Z",
    "repo": "apache/apisix",
    "safe": "clear",
    "seed_sources": [
     "RunaCapital/awesome-oss-alternatives"
    ],
-   "stars": 17471,
+   "stars": 17475,
    "url": "https://github.com/apache/apisix"
   },
   {
@@ -191,21 +191,21 @@
    },
    "inactive": false,
    "license": "Apache-2.0",
-   "measured_on": "2026-12-23",
+   "measured_on": "2026-12-26",
    "name": "Preset",
    "outside_prs": {
     "closed_sample": 100,
-    "merged": 92,
-    "outside": 30,
-    "since": "2026-12-21T02:21:02Z"
+    "merged": 90,
+    "outside": 25,
+    "since": "2026-12-22T23:33:50Z"
    },
-   "pushed_at": "2026-12-23T13:33:00Z",
+   "pushed_at": "2026-12-26T10:31:42Z",
    "repo": "apache/superset",
    "safe": "danger",
    "seed_sources": [
     "RunaCapital/awesome-oss-alternatives"
    ],
-   "stars": 76095,
+   "stars": 76136,
    "url": "https://github.com/apache/superset"
   },
   {
@@ -226,7 +226,7 @@
    },
    "inactive": false,
    "license": "Apache-2.0",
-   "measured_on": "2026-12-23",
+   "measured_on": "2026-12-26",
    "name": "Fusio",
    "outside_prs": {
     "closed_sample": 15,
@@ -234,13 +234,13 @@
     "outside": 3,
     "since": "2021-04-07T16:50:30Z"
    },
-   "pushed_at": "2026-12-17T19:37:46Z",
+   "pushed_at": "2026-12-26T11:54:26Z",
    "repo": "apioo/fusio",
    "safe": "clear",
    "seed_sources": [
     "RunaCapital/awesome-oss-alternatives"
    ],
-   "stars": 2134,
+   "stars": 2135,
    "url": "https://github.com/apioo/fusio"
   },
   {
@@ -261,7 +261,7 @@
    },
    "inactive": false,
    "license": "Apache-2.0",
-   "measured_on": "2026-12-23",
+   "measured_on": "2026-12-26",
    "name": "AppBase",
    "outside_prs": {
     "closed_sample": 100,
@@ -269,13 +269,13 @@
     "outside": 15,
     "since": "2023-06-23T04:51:15Z"
    },
-   "pushed_at": "2026-12-22T01:43:24Z",
+   "pushed_at": "2026-12-23T20:30:22Z",
    "repo": "appbaseio/reactivesearch",
    "safe": "clear",
    "seed_sources": [
     "RunaCapital/awesome-oss-alternatives"
    ],
-   "stars": 4920,
+   "stars": 4921,
    "url": "https://github.com/appbaseio/reactivesearch"
   },
   {
@@ -296,7 +296,7 @@
    },
    "inactive": false,
    "license": "AGPL-3.0",
-   "measured_on": "2026-12-23",
+   "measured_on": "2026-12-26",
    "name": "AppFlowy",
    "outside_prs": {
     "closed_sample": 100,
@@ -310,7 +310,7 @@
    "seed_sources": [
     "RunaCapital/awesome-oss-alternatives"
    ],
-   "stars": 80823,
+   "stars": 80930,
    "url": "https://github.com/AppFlowy-IO/AppFlowy"
   },
   {
@@ -331,21 +331,21 @@
    },
    "inactive": false,
    "license": "Apache-2.0",
-   "measured_on": "2026-12-23",
+   "measured_on": "2026-12-26",
    "name": "AppSmith",
    "outside_prs": {
     "closed_sample": 100,
-    "merged": 82,
-    "outside": 43,
-    "since": "2026-11-25T20:46:19Z"
+    "merged": 80,
+    "outside": 39,
+    "since": "2026-11-28T19:53:12Z"
    },
-   "pushed_at": "2026-12-23T07:14:33Z",
+   "pushed_at": "2026-12-26T07:23:55Z",
    "repo": "appsmithorg/appsmith",
    "safe": "clear",
    "seed_sources": [
     "RunaCapital/awesome-oss-alternatives"
    ],
-   "stars": 41400,
+   "stars": 41414,
    "url": "https://github.com/appsmithorg/appsmith"
   },
   {
@@ -366,21 +366,21 @@
    },
    "inactive": false,
    "license": "BSD-3-Clause",
-   "measured_on": "2026-12-23",
+   "measured_on": "2026-12-26",
    "name": "Appwrite",
    "outside_prs": {
     "closed_sample": 100,
-    "merged": 97,
-    "outside": 1,
-    "since": "2026-12-21T22:30:31Z"
+    "merged": 99,
+    "outside": 3,
+    "since": "2026-12-24T21:09:56Z"
    },
-   "pushed_at": "2026-12-23T13:59:34Z",
+   "pushed_at": "2026-12-26T13:11:20Z",
    "repo": "appwrite/appwrite",
    "safe": "clear",
    "seed_sources": [
     "RunaCapital/awesome-oss-alternatives"
    ],
-   "stars": 59178,
+   "stars": 59420,
    "url": "https://github.com/appwrite/appwrite"
   },
   {
@@ -401,7 +401,7 @@
    },
    "inactive": false,
    "license": "MIT",
-   "measured_on": "2026-12-23",
+   "measured_on": "2026-12-26",
    "name": "AceBase",
    "outside_prs": {
     "closed_sample": 100,
@@ -437,21 +437,21 @@
    },
    "inactive": false,
    "license": "NOASSERTION",
-   "measured_on": "2026-12-23",
+   "measured_on": "2026-12-26",
    "name": "ArangoDB",
    "outside_prs": {
     "closed_sample": 100,
     "merged": 90,
-    "outside": 76,
-    "since": "2026-12-08T16:26:51Z"
+    "outside": 75,
+    "since": "2026-12-09T10:54:21Z"
    },
-   "pushed_at": "2026-12-23T13:28:45Z",
+   "pushed_at": "2026-12-26T12:54:25Z",
    "repo": "arangodb/arangodb",
    "safe": "clear",
    "seed_sources": [
     "RunaCapital/awesome-oss-alternatives"
    ],
-   "stars": 14316,
+   "stars": 14315,
    "url": "https://github.com/arangodb/arangodb"
   },
   {
@@ -472,7 +472,7 @@
    },
    "inactive": false,
    "license": "NOASSERTION",
-   "measured_on": "2026-12-23",
+   "measured_on": "2026-12-26",
    "name": "GoatCounter",
    "outside_prs": {
     "closed_sample": 100,
@@ -486,7 +486,7 @@
    "seed_sources": [
     "RunaCapital/awesome-oss-alternatives"
    ],
-   "stars": 6282,
+   "stars": 6288,
    "url": "https://github.com/arp242/goatcounter"
   },
   {
@@ -507,7 +507,7 @@
    },
    "inactive": true,
    "license": "NOASSERTION",
-   "measured_on": "2026-12-23",
+   "measured_on": "2026-12-26",
    "name": "Athens Research",
    "outside_prs": {
     "closed_sample": 100,
@@ -521,7 +521,7 @@
    "seed_sources": [
     "RunaCapital/awesome-oss-alternatives"
    ],
-   "stars": 6297,
+   "stars": 6296,
    "url": "https://github.com/athensresearch/athens"
   },
   {
@@ -543,21 +543,21 @@
    },
    "inactive": false,
    "license": "MIT",
-   "measured_on": "2026-12-23",
+   "measured_on": "2026-12-26",
    "name": "Bagisto",
    "outside_prs": {
     "closed_sample": 100,
-    "merged": 83,
-    "outside": 56,
-    "since": "2026-11-11T13:02:10Z"
+    "merged": 85,
+    "outside": 61,
+    "since": "2026-11-16T12:24:50Z"
    },
-   "pushed_at": "2026-12-23T12:38:54Z",
+   "pushed_at": "2026-12-25T07:46:52Z",
    "repo": "bagisto/bagisto",
    "safe": "clear",
    "seed_sources": [
     "RunaCapital/awesome-oss-alternatives"
    ],
-   "stars": 28606,
+   "stars": 28658,
    "url": "https://github.com/bagisto/bagisto"
   },
   {
@@ -578,7 +578,7 @@
    },
    "inactive": false,
    "license": "AGPL-3.0",
-   "measured_on": "2026-12-23",
+   "measured_on": "2026-12-26",
    "name": "Bangle.io",
    "outside_prs": {
     "closed_sample": 100,
@@ -592,7 +592,7 @@
    "seed_sources": [
     "RunaCapital/awesome-oss-alternatives"
    ],
-   "stars": 1236,
+   "stars": 1237,
    "url": "https://github.com/bangle-io/bangle-io"
   },
   {
@@ -1818,21 +1818,21 @@
    },
    "inactive": false,
    "license": "MPL-2.0",
-   "measured_on": "2026-12-22",
+   "measured_on": "2026-12-26",
    "name": "Encore",
    "outside_prs": {
     "closed_sample": 100,
     "merged": 97,
-    "outside": 7,
-    "since": "2026-12-15T21:26:10Z"
+    "outside": 8,
+    "since": "2026-12-15T21:46:59Z"
    },
-   "pushed_at": "2026-12-22T13:05:50Z",
+   "pushed_at": "2026-12-24T02:42:09Z",
    "repo": "encoredev/encore",
    "safe": "clear",
    "seed_sources": [
     "RunaCapital/awesome-oss-alternatives"
    ],
-   "stars": 12866,
+   "stars": 12877,
    "url": "https://github.com/encoredev/encore"
   },
   {
@@ -1853,7 +1853,7 @@
    },
    "inactive": false,
    "license": "MIT",
-   "measured_on": "2026-12-22",
+   "measured_on": "2026-12-26",
    "name": "Evidence",
    "outside_prs": {
     "closed_sample": 100,
@@ -1861,13 +1861,13 @@
     "outside": 7,
     "since": "2025-10-23T17:48:08Z"
    },
-   "pushed_at": "2026-12-22T00:27:24Z",
+   "pushed_at": "2026-12-24T17:53:21Z",
    "repo": "evidence-dev/evidence",
    "safe": "clear",
    "seed_sources": [
     "RunaCapital/awesome-oss-alternatives"
    ],
-   "stars": 7214,
+   "stars": 7228,
    "url": "https://github.com/evidence-dev/evidence"
   },
   {
@@ -3387,7 +3387,7 @@
    },
    "inactive": true,
    "license": "NOASSERTION",
-   "measured_on": "2026-12-22",
+   "measured_on": "2026-12-26",
    "name": "LunaTrace",
    "outside_prs": {
     "closed_sample": 100,
@@ -3401,7 +3401,7 @@
    "seed_sources": [
     "RunaCapital/awesome-oss-alternatives"
    ],
-   "stars": 1473,
+   "stars": 1475,
    "url": "https://github.com/lunasec-io/lunasec"
   },
   {
@@ -3425,21 +3425,21 @@
    },
    "inactive": false,
    "license": "AGPL-3.0",
-   "measured_on": "2026-12-22",
+   "measured_on": "2026-12-26",
    "name": "Plane",
    "outside_prs": {
     "closed_sample": 100,
-    "merged": 87,
-    "outside": 22,
-    "since": "2026-12-10T07:20:00Z"
+    "merged": 84,
+    "outside": 26,
+    "since": "2026-12-11T07:02:29Z"
    },
-   "pushed_at": "2026-12-22T12:41:54Z",
+   "pushed_at": "2026-12-25T18:59:42Z",
    "repo": "makeplane/plane",
    "safe": "clear",
    "seed_sources": [
     "RunaCapital/awesome-oss-alternatives"
    ],
-   "stars": 64539,
+   "stars": 64700,
    "url": "https://github.com/makeplane/plane"
   },
   {
@@ -3460,21 +3460,21 @@
    },
    "inactive": false,
    "license": "GPL-3.0",
-   "measured_on": "2026-12-22",
+   "measured_on": "2026-12-26",
    "name": "Manticore Search",
    "outside_prs": {
     "closed_sample": 100,
-    "merged": 87,
-    "outside": 36,
-    "since": "2026-10-30T12:13:10Z"
+    "merged": 89,
+    "outside": 37,
+    "since": "2026-11-07T07:47:51Z"
    },
-   "pushed_at": "2026-12-22T13:26:33Z",
+   "pushed_at": "2026-12-26T10:48:55Z",
    "repo": "manticoresoftware/manticoresearch",
    "safe": "caution",
    "seed_sources": [
     "RunaCapital/awesome-oss-alternatives"
    ],
-   "stars": 12130,
+   "stars": 12138,
    "url": "https://github.com/manticoresoftware/manticoresearch"
   },
   {
@@ -3496,7 +3496,7 @@
    },
    "inactive": true,
    "license": "Apache-2.0",
-   "measured_on": "2026-12-22",
+   "measured_on": "2026-12-26",
    "name": "Matano",
    "outside_prs": {
     "closed_sample": 75,
@@ -3531,21 +3531,21 @@
    },
    "inactive": false,
    "license": "GPL-3.0",
-   "measured_on": "2026-12-22",
+   "measured_on": "2026-12-26",
    "name": "Matomo",
    "outside_prs": {
     "closed_sample": 100,
-    "merged": 90,
-    "outside": 80,
+    "merged": 89,
+    "outside": 79,
     "since": "2026-12-07T06:45:34Z"
    },
-   "pushed_at": "2026-12-22T13:34:18Z",
+   "pushed_at": "2026-12-24T07:19:22Z",
    "repo": "matomo-org/matomo",
    "safe": "clear",
    "seed_sources": [
     "RunaCapital/awesome-oss-alternatives"
    ],
-   "stars": 22109,
+   "stars": 22128,
    "url": "https://github.com/matomo-org/matomo"
   },
   {
@@ -3568,7 +3568,7 @@
    },
    "inactive": false,
    "license": "NOASSERTION",
-   "measured_on": "2026-12-22",
+   "measured_on": "2026-12-26",
    "name": "Focalboard",
    "outside_prs": {
     "closed_sample": 100,
@@ -3582,7 +3582,7 @@
    "seed_sources": [
     "RunaCapital/awesome-oss-alternatives"
    ],
-   "stars": 26588,
+   "stars": 26585,
    "url": "https://github.com/mattermost-community/focalboard"
   },
   {
@@ -3603,21 +3603,21 @@
    },
    "inactive": false,
    "license": "NOASSERTION",
-   "measured_on": "2026-12-22",
+   "measured_on": "2026-12-26",
    "name": "Mattermost",
    "outside_prs": {
     "closed_sample": 100,
     "merged": 78,
-    "outside": 53,
-    "since": "2026-12-17T12:05:15Z"
+    "outside": 49,
+    "since": "2026-12-17T18:25:24Z"
    },
-   "pushed_at": "2026-12-22T13:40:19Z",
+   "pushed_at": "2026-12-26T09:08:06Z",
    "repo": "mattermost/mattermost",
    "safe": "caution",
    "seed_sources": [
     "RunaCapital/awesome-oss-alternatives"
    ],
-   "stars": 39928,
+   "stars": 39953,
    "url": "https://github.com/mattermost/mattermost"
   },
   {
@@ -3635,25 +3635,25 @@
    "good_first": {
     "capped": false,
     "label": "good first issue",
-    "open": 7
+    "open": 5
    },
    "inactive": false,
    "license": "NOASSERTION",
-   "measured_on": "2026-12-22",
+   "measured_on": "2026-12-26",
    "name": "Medusa",
    "outside_prs": {
     "closed_sample": 100,
-    "merged": 84,
-    "outside": 6,
-    "since": "2026-12-16T13:41:29Z"
+    "merged": 75,
+    "outside": 2,
+    "since": "2026-12-21T10:20:48Z"
    },
-   "pushed_at": "2026-12-22T14:15:41Z",
+   "pushed_at": "2026-12-26T10:17:22Z",
    "repo": "medusajs/medusa",
    "safe": "clear",
    "seed_sources": [
     "RunaCapital/awesome-oss-alternatives"
    ],
-   "stars": 37834,
+   "stars": 37900,
    "url": "https://github.com/medusajs/medusa"
   },
   {
@@ -3674,7 +3674,7 @@
    },
    "inactive": false,
    "license": "NOASSERTION",
-   "measured_on": "2026-12-22",
+   "measured_on": "2026-12-26",
    "name": "Meilisearch",
    "outside_prs": {
     "closed_sample": 100,
@@ -3682,13 +3682,13 @@
     "outside": 36,
     "since": "2026-10-01T09:51:24Z"
    },
-   "pushed_at": "2026-12-21T13:32:48Z",
+   "pushed_at": "2026-12-23T15:54:22Z",
    "repo": "meilisearch/meilisearch",
    "safe": "clear",
    "seed_sources": [
     "RunaCapital/awesome-oss-alternatives"
    ],
-   "stars": 60283,
+   "stars": 60329,
    "url": "https://github.com/meilisearch/meilisearch"
   },
   {
@@ -3710,15 +3710,15 @@
    },
    "inactive": false,
    "license": "NOASSERTION",
-   "measured_on": "2026-12-22",
+   "measured_on": "2026-12-26",
    "name": "Memgraph",
    "outside_prs": {
     "closed_sample": 100,
-    "merged": 81,
-    "outside": 77,
+    "merged": 82,
+    "outside": 78,
     "since": "2026-11-19T11:15:34Z"
    },
-   "pushed_at": "2026-12-22T14:02:14Z",
+   "pushed_at": "2026-12-24T17:57:18Z",
    "repo": "memgraph/memgraph",
    "safe": "danger",
    "seed_sources": [
@@ -3747,21 +3747,21 @@
    },
    "inactive": false,
    "license": "NOASSERTION",
-   "measured_on": "2026-12-22",
+   "measured_on": "2026-12-26",
    "name": "Metabase",
    "outside_prs": {
     "closed_sample": 100,
-    "merged": 86,
-    "outside": 78,
-    "since": "2026-12-18T12:56:22Z"
+    "merged": 74,
+    "outside": 65,
+    "since": "2026-12-22T15:16:15Z"
    },
-   "pushed_at": "2026-12-22T14:16:11Z",
+   "pushed_at": "2026-12-26T06:14:18Z",
    "repo": "metabase/metabase",
    "safe": "danger",
    "seed_sources": [
     "RunaCapital/awesome-oss-alternatives"
    ],
-   "stars": 51077,
+   "stars": 51129,
    "url": "https://github.com/metabase/metabase"
   },
   {
@@ -3783,21 +3783,21 @@
    },
    "inactive": false,
    "license": "Apache-2.0",
-   "measured_on": "2026-12-22",
+   "measured_on": "2026-12-26",
    "name": "Metarank",
    "outside_prs": {
     "closed_sample": 100,
     "merged": 71,
-    "outside": 49,
-    "since": "2026-09-07T14:18:31Z"
+    "outside": 52,
+    "since": "2026-09-09T05:47:34Z"
    },
-   "pushed_at": "2026-12-17T14:48:44Z",
+   "pushed_at": "2026-12-24T09:52:09Z",
    "repo": "metarank/metarank",
    "safe": "clear",
    "seed_sources": [
     "RunaCapital/awesome-oss-alternatives"
    ],
-   "stars": 2469,
+   "stars": 2471,
    "url": "https://github.com/metarank/metarank"
   },
   {
@@ -3818,7 +3818,7 @@
    },
    "inactive": true,
    "license": "Apache-2.0",
-   "measured_on": "2026-12-22",
+   "measured_on": "2026-12-26",
    "name": "MetriQL",
    "outside_prs": {
     "closed_sample": 10,
@@ -3832,7 +3832,7 @@
    "seed_sources": [
     "RunaCapital/awesome-oss-alternatives"
    ],
-   "stars": 327,
+   "stars": 326,
    "url": "https://github.com/metriql/metriql"
   },
   {
@@ -3854,7 +3854,7 @@
    },
    "inactive": false,
    "license": "AGPL-3.0",
-   "measured_on": "2026-12-22",
+   "measured_on": "2026-12-26",
    "name": "Filestash",
    "outside_prs": {
     "closed_sample": 100,
@@ -3868,7 +3868,7 @@
    "seed_sources": [
     "RunaCapital/awesome-oss-alternatives"
    ],
-   "stars": 14992,
+   "stars": 14994,
    "url": "https://github.com/mickael-kerjean/filestash"
   },
   {
@@ -3889,21 +3889,21 @@
    },
    "inactive": false,
    "license": "MIT",
-   "measured_on": "2026-12-22",
+   "measured_on": "2026-12-26",
    "name": "Umami",
    "outside_prs": {
     "closed_sample": 100,
-    "merged": 62,
-    "outside": 55,
-    "since": "2026-10-28T22:51:57Z"
+    "merged": 60,
+    "outside": 53,
+    "since": "2026-11-04T18:58:41Z"
    },
-   "pushed_at": "2026-12-19T18:02:08Z",
+   "pushed_at": "2026-12-24T03:44:09Z",
    "repo": "umami-software/umami",
    "safe": "clear",
    "seed_sources": [
     "RunaCapital/awesome-oss-alternatives"
    ],
-   "stars": 40978,
+   "stars": 41050,
    "url": "https://github.com/umami-software/umami"
   },
   {
@@ -3920,25 +3920,25 @@
    "good_first": {
     "capped": false,
     "label": "good first issue",
-    "open": 26
+    "open": 25
    },
    "inactive": false,
    "license": "Apache-2.0",
-   "measured_on": "2026-12-22",
+   "measured_on": "2026-12-26",
    "name": "Zilliz",
    "outside_prs": {
     "closed_sample": 100,
-    "merged": 85,
-    "outside": 69,
-    "since": "2026-12-16T04:02:24Z"
+    "merged": 91,
+    "outside": 76,
+    "since": "2026-12-22T03:27:22Z"
    },
-   "pushed_at": "2026-12-22T14:09:16Z",
+   "pushed_at": "2026-12-26T10:37:25Z",
    "repo": "milvus-io/milvus",
    "safe": "danger",
    "seed_sources": [
     "RunaCapital/awesome-oss-alternatives"
    ],
-   "stars": 46931,
+   "stars": 46954,
    "url": "https://github.com/milvus-io/milvus"
   },
   {
@@ -3959,7 +3959,7 @@
    },
    "inactive": false,
    "license": "MIT",
-   "measured_on": "2026-12-22",
+   "measured_on": "2026-12-26",
    "name": "MindsDB",
    "outside_prs": {
     "closed_sample": 100,
@@ -3973,7 +3973,7 @@
    "seed_sources": [
     "RunaCapital/awesome-oss-alternatives"
    ],
-   "stars": 39920,
+   "stars": 39922,
    "url": "https://github.com/mindsdb/mindshub"
   },
   {
@@ -3994,7 +3994,7 @@
    },
    "inactive": true,
    "license": "AGPL-3.0",
-   "measured_on": "2026-12-22",
+   "measured_on": "2026-12-26",
    "name": "Minio",
    "outside_prs": {
     "closed_sample": 100,
@@ -4008,7 +4008,7 @@
    "seed_sources": [
     "RunaCapital/awesome-oss-alternatives"
    ],
-   "stars": 61259,
+   "stars": 61273,
    "url": "https://github.com/minio/minio"
   },
   {
@@ -4029,7 +4029,7 @@
    },
    "inactive": true,
    "license": "NOASSERTION",
-   "measured_on": "2026-12-22",
+   "measured_on": "2026-12-26",
    "name": "MLCraft",
    "outside_prs": {
     "closed_sample": 93,
@@ -4043,7 +4043,7 @@
    "seed_sources": [
     "RunaCapital/awesome-oss-alternatives"
    ],
-   "stars": 628,
+   "stars": 629,
    "url": "https://github.com/synmetrix/synmetrix"
   },
   {
@@ -4064,21 +4064,21 @@
    },
    "inactive": false,
    "license": "NOASSERTION",
-   "measured_on": "2026-12-22",
+   "measured_on": "2026-12-26",
    "name": "N8N",
    "outside_prs": {
     "closed_sample": 100,
-    "merged": 78,
-    "outside": 33,
-    "since": "2026-12-19T02:49:17Z"
+    "merged": 91,
+    "outside": 37,
+    "since": "2026-12-22T12:24:42Z"
    },
-   "pushed_at": "2026-12-22T14:18:31Z",
+   "pushed_at": "2026-12-26T11:06:54Z",
    "repo": "n8n-io/n8n",
    "safe": "caution",
    "seed_sources": [
     "RunaCapital/awesome-oss-alternatives"
    ],
-   "stars": 214969,
+   "stars": 215607,
    "url": "https://github.com/n8n-io/n8n"
   },
   {
@@ -4100,7 +4100,7 @@
    },
    "inactive": false,
    "license": "GPL-3.0",
-   "measured_on": "2026-12-22",
+   "measured_on": "2026-12-26",
    "name": "Neo4j",
    "outside_prs": {
     "closed_sample": 100,
@@ -4114,7 +4114,7 @@
    "seed_sources": [
     "RunaCapital/awesome-oss-alternatives"
    ],
-   "stars": 17615,
+   "stars": 17624,
    "url": "https://github.com/neo4j/neo4j"
   },
   {
@@ -4136,21 +4136,21 @@
    },
    "inactive": false,
    "license": "NOASSERTION",
-   "measured_on": "2026-12-22",
+   "measured_on": "2026-12-26",
    "name": "NetBird",
    "outside_prs": {
     "closed_sample": 100,
-    "merged": 95,
-    "outside": 25,
-    "since": "2026-11-25T14:24:26Z"
+    "merged": 94,
+    "outside": 24,
+    "since": "2026-11-27T08:46:20Z"
    },
-   "pushed_at": "2026-12-22T14:07:54Z",
+   "pushed_at": "2026-12-26T10:04:39Z",
    "repo": "netbirdio/netbird",
    "safe": "clear",
    "seed_sources": [
     "RunaCapital/awesome-oss-alternatives"
    ],
-   "stars": 31996,
+   "stars": 32118,
    "url": "https://github.com/netbirdio/netbird"
   },
   {
@@ -4172,21 +4172,21 @@
    },
    "inactive": false,
    "license": "GPL-3.0",
-   "measured_on": "2026-12-22",
+   "measured_on": "2026-12-26",
    "name": "Netdata",
    "outside_prs": {
     "closed_sample": 100,
-    "merged": 99,
-    "outside": 1,
-    "since": "2026-12-17T12:11:08Z"
+    "merged": 97,
+    "outside": 0,
+    "since": "2026-12-24T07:48:00Z"
    },
-   "pushed_at": "2026-12-22T13:28:26Z",
+   "pushed_at": "2026-12-26T13:01:29Z",
    "repo": "netdata/netdata",
    "safe": "clear",
    "seed_sources": [
     "RunaCapital/awesome-oss-alternatives"
    ],
-   "stars": 82012,
+   "stars": 82044,
    "url": "https://github.com/netdata/netdata"
   },
   {
@@ -4208,21 +4208,21 @@
    },
    "inactive": false,
    "license": "AGPL-3.0",
-   "measured_on": "2026-12-22",
+   "measured_on": "2026-12-26",
    "name": "Nextcloud",
    "outside_prs": {
     "closed_sample": 100,
-    "merged": 98,
-    "outside": 18,
-    "since": "2026-12-16T00:01:49Z"
+    "merged": 92,
+    "outside": 19,
+    "since": "2026-12-17T08:41:28Z"
    },
-   "pushed_at": "2026-12-22T13:30:44Z",
+   "pushed_at": "2026-12-26T12:20:34Z",
    "repo": "nextcloud/server",
    "safe": "clear",
    "seed_sources": [
     "RunaCapital/awesome-oss-alternatives"
    ],
-   "stars": 37993,
+   "stars": 38035,
    "url": "https://github.com/nextcloud/server"
   },
   {
@@ -4243,21 +4243,21 @@
    },
    "inactive": false,
    "license": "MIT",
-   "measured_on": "2026-12-22",
+   "measured_on": "2026-12-26",
    "name": "Nhost",
    "outside_prs": {
     "closed_sample": 100,
-    "merged": 84,
-    "outside": 9,
-    "since": "2026-11-30T13:07:21Z"
+    "merged": 87,
+    "outside": 6,
+    "since": "2026-12-02T13:59:47Z"
    },
-   "pushed_at": "2026-12-22T12:22:03Z",
+   "pushed_at": "2026-12-26T04:10:41Z",
    "repo": "nhost/nhost",
    "safe": "danger",
    "seed_sources": [
     "RunaCapital/awesome-oss-alternatives"
    ],
-   "stars": 9416,
+   "stars": 9419,
    "url": "https://github.com/nhost/nhost"
   },
   {
@@ -4278,21 +4278,21 @@
    },
    "inactive": false,
    "license": "NOASSERTION",
-   "measured_on": "2026-12-22",
+   "measured_on": "2026-12-26",
    "name": "NocoDB",
    "outside_prs": {
     "closed_sample": 100,
-    "merged": 97,
-    "outside": 10,
-    "since": "2026-11-27T04:03:38Z"
+    "merged": 68,
+    "outside": 14,
+    "since": "2026-12-01T10:08:18Z"
    },
-   "pushed_at": "2026-12-22T06:38:05Z",
+   "pushed_at": "2026-12-26T11:57:17Z",
    "repo": "nocodb/nocodb",
    "safe": "clear",
    "seed_sources": [
     "RunaCapital/awesome-oss-alternatives"
    ],
-   "stars": 65808,
+   "stars": 65838,
    "url": "https://github.com/nocodb/nocodb"
   },
   {
@@ -4315,21 +4315,21 @@
    },
    "inactive": false,
    "license": "NOASSERTION",
-   "measured_on": "2026-12-22",
+   "measured_on": "2026-12-26",
    "name": "Novu",
    "outside_prs": {
     "closed_sample": 100,
-    "merged": 87,
-    "outside": 51,
-    "since": "2026-12-15T15:10:45Z"
+    "merged": 89,
+    "outside": 34,
+    "since": "2026-12-16T16:47:15Z"
    },
-   "pushed_at": "2026-12-22T14:18:18Z",
+   "pushed_at": "2026-12-24T14:46:39Z",
    "repo": "novuhq/novu",
    "safe": "clear",
    "seed_sources": [
     "RunaCapital/awesome-oss-alternatives"
    ],
-   "stars": 40533,
+   "stars": 40544,
    "url": "https://github.com/novuhq/novu"
   },
   {
@@ -4351,21 +4351,21 @@
    },
    "inactive": false,
    "license": "NOASSERTION",
-   "measured_on": "2026-12-22",
+   "measured_on": "2026-12-26",
    "name": "OpenReplay",
    "outside_prs": {
     "closed_sample": 100,
-    "merged": 89,
-    "outside": 86,
-    "since": "2026-12-04T10:25:20Z"
+    "merged": 93,
+    "outside": 90,
+    "since": "2026-12-07T14:01:28Z"
    },
-   "pushed_at": "2026-12-22T13:36:05Z",
+   "pushed_at": "2026-12-26T11:10:30Z",
    "repo": "openreplay/openreplay",
    "safe": "danger",
    "seed_sources": [
     "RunaCapital/awesome-oss-alternatives"
    ],
-   "stars": 13324,
+   "stars": 13339,
    "url": "https://github.com/openreplay/openreplay"
   },
   {
@@ -4387,21 +4387,21 @@
    },
    "inactive": false,
    "license": "AGPL-3.0",
-   "measured_on": "2026-12-22",
+   "measured_on": "2026-12-26",
    "name": "OpenStatus",
    "outside_prs": {
     "closed_sample": 100,
-    "merged": 98,
-    "outside": 11,
-    "since": "2026-11-29T13:00:56Z"
+    "merged": 96,
+    "outside": 19,
+    "since": "2026-12-05T13:00:15Z"
    },
-   "pushed_at": "2026-12-22T12:26:47Z",
+   "pushed_at": "2026-12-26T09:48:43Z",
    "repo": "openstatusHQ/openstatus",
    "safe": "danger",
    "seed_sources": [
     "RunaCapital/awesome-oss-alternatives"
    ],
-   "stars": 9329,
+   "stars": 9333,
    "url": "https://github.com/openstatusHQ/openstatus"
   },
   {
@@ -4422,21 +4422,21 @@
    },
    "inactive": false,
    "license": "Apache-2.0",
-   "measured_on": "2026-12-22",
+   "measured_on": "2026-12-26",
    "name": "OpenVidu",
    "outside_prs": {
     "closed_sample": 100,
-    "merged": 96,
-    "outside": 20,
-    "since": "2026-11-10T19:31:23Z"
+    "merged": 94,
+    "outside": 24,
+    "since": "2026-11-13T13:50:22Z"
    },
-   "pushed_at": "2026-12-21T14:29:40Z",
+   "pushed_at": "2026-12-26T12:48:52Z",
    "repo": "OpenVidu/openvidu",
    "safe": "clear",
    "seed_sources": [
     "RunaCapital/awesome-oss-alternatives"
    ],
-   "stars": 2155,
+   "stars": 2156,
    "url": "https://github.com/OpenVidu/openvidu"
   },
   {
@@ -4458,21 +4458,21 @@
    },
    "inactive": false,
    "license": "GPL-3.0",
-   "measured_on": "2026-12-22",
+   "measured_on": "2026-12-26",
    "name": "OpenProject",
    "outside_prs": {
     "closed_sample": 100,
-    "merged": 85,
-    "outside": 45,
-    "since": "2026-12-16T09:09:04Z"
+    "merged": 74,
+    "outside": 34,
+    "since": "2026-12-21T07:02:31Z"
    },
-   "pushed_at": "2026-12-22T14:06:14Z",
+   "pushed_at": "2026-12-26T08:32:30Z",
    "repo": "opf/openproject",
    "safe": "clear",
    "seed_sources": [
     "RunaCapital/awesome-oss-alternatives"
    ],
-   "stars": 18531,
+   "stars": 18596,
    "url": "https://github.com/opf/openproject"
   },
   {
@@ -4493,7 +4493,7 @@
    },
    "inactive": true,
    "license": "Apache-2.0",
-   "measured_on": "2026-12-22",
+   "measured_on": "2026-12-26",
    "name": "Orchest",
    "outside_prs": {
     "closed_sample": 100,
@@ -4529,7 +4529,7 @@
    },
    "inactive": false,
    "license": "Apache-2.0",
-   "measured_on": "2026-12-22",
+   "measured_on": "2026-12-26",
    "name": "Ory",
    "outside_prs": {
     "closed_sample": 100,
@@ -4543,7 +4543,7 @@
    "seed_sources": [
     "RunaCapital/awesome-oss-alternatives"
    ],
-   "stars": 14058,
+   "stars": 14067,
    "url": "https://github.com/ory/kratos"
   },
   {
@@ -4565,7 +4565,7 @@
    },
    "inactive": true,
    "license": "Apache-2.0",
-   "measured_on": "2026-12-22",
+   "measured_on": "2026-12-26",
    "name": "Oso",
    "outside_prs": {
     "closed_sample": 100,
@@ -4600,21 +4600,21 @@
    },
    "inactive": false,
    "license": "NOASSERTION",
-   "measured_on": "2026-12-22",
+   "measured_on": "2026-12-26",
    "name": "Outline",
    "outside_prs": {
     "closed_sample": 100,
-    "merged": 100,
+    "merged": 98,
     "outside": 0,
-    "since": "2026-12-12T16:41:52Z"
+    "since": "2026-12-17T16:24:30Z"
    },
-   "pushed_at": "2026-12-22T11:11:48Z",
+   "pushed_at": "2026-12-25T18:48:01Z",
    "repo": "outline/outline",
    "safe": "clear",
    "seed_sources": [
     "RunaCapital/awesome-oss-alternatives"
    ],
-   "stars": 41656,
+   "stars": 41690,
    "url": "https://github.com/outline/outline"
   },
   {
@@ -4636,7 +4636,7 @@
    },
    "inactive": false,
    "license": "AGPL-3.0",
-   "measured_on": "2026-12-22",
+   "measured_on": "2026-12-26",
    "name": "Owncloud",
    "outside_prs": {
     "closed_sample": 100,
@@ -4650,7 +4650,7 @@
    "seed_sources": [
     "RunaCapital/awesome-oss-alternatives"
    ],
-   "stars": 8860,
+   "stars": 8857,
    "url": "https://github.com/owncloud/core"
   },
   {
@@ -4671,15 +4671,15 @@
    },
    "inactive": false,
    "license": "NOASSERTION",
-   "measured_on": "2026-12-22",
+   "measured_on": "2026-12-26",
    "name": "Padloc",
    "outside_prs": {
     "closed_sample": 100,
-    "merged": 66,
-    "outside": 27,
-    "since": "2022-10-10T13:10:53Z"
+    "merged": 55,
+    "outside": 13,
+    "since": "2022-12-29T14:54:41Z"
    },
-   "pushed_at": "2026-12-22T14:00:22Z",
+   "pushed_at": "2026-12-25T23:54:12Z",
    "repo": "padloc/padloc",
    "safe": "clear",
    "seed_sources": [
