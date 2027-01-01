@@ -1,0 +1,18 @@
+[
+  ["banned", "Não aceitamos contribuições geradas integralmente por IA."],
+  ["banned", "O projeto rejeita código escrito por inteligência artificial."],
+  ["banned", "PRs criados por ferramentas de IA serão recusados."],
+  ["banned", "Não envie patches produzidos pelo ChatGPT."],
+  ["disclose", "Declare o uso de IA na descrição da contribuição."],
+  ["disclose", "Se você usou o Copilot, informe isso no PR."],
+  ["disclose", "O uso de inteligência artificial deve ser declarado no formulário."],
+  ["disclose", "Commits assistidos por IA devem incluir o rodapé Assisted-by."],
+  ["allowed", "Ferramentas de IA são bem-vindas como apoio, mas revise cada linha."],
+  ["allowed", "Você pode usar IA para preparar testes."],
+  ["allowed", "Aceitamos alterações geradas com IA desde que você revise e teste o resultado."],
+  ["allowed", "O uso de IA é permitido para escrever documentação."],
+  ["none", "O módulo de IA usa um modelo local para sugerir etiquetas."],
+  ["none", "A integração com o Copilot é permitida apenas no editor de testes."],
+  ["none", "Eu ia abrir um PR para atualizar os exemplos."],
+  ["none", "Não aceitamos alterações no provedor de IA sem um teste de integração."]
+]

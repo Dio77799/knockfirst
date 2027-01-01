@@ -38,6 +38,19 @@ class ClassifierScoring(unittest.TestCase):
 class WelcomeSentences(unittest.TestCase):
     """Sentences modeled on real policies, plus traps that must not be classified."""
 
+    def test_portuguese_policy(self):
+        fixtures = os.path.join(os.path.dirname(__file__), "fixtures")
+        with open(os.path.join(fixtures, "lang_pt.json"), encoding="utf-8") as fh:
+            for expected, sentence in json.load(fh):
+                with self.subTest(sentence=sentence):
+                    self.assertEqual(kind(sentence) or "none", expected)
+        found = classify_paragraph(7, ["Não envie código gerado", "por **IA** sem revisão humana."])
+        self.assertEqual(found, ("allowed", 8, "por **IA** sem revisão humana.", True))
+        self.assertEqual(kind("Não é permitido usar IA. Aceitamos correções manuais."), "banned")
+        self.assertEqual(kind("Rejeitamos sem revisão os PRs gerados por IA."), "banned")
+        self.assertEqual(kind("Declare o uso de IA. Não envie conteúdo criado por IA."), "banned")
+        self.assertIsNone(kind("A biblioteca de IA é permitida no servidor."))
+
     def test_banned(self):
         for text in [
             "It is expressly forbidden to contribute to this project any content that has been created "

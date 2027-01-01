@@ -28,7 +28,7 @@ AGENT_FILES = {"agents.md", "claude.md", ".cursorrules", ".windsurfrules", "gemi
 # A paragraph is only classified when it talks about AI. "AI" is matched case sensitive so that
 # words like "said" or "Ai" in a name do not count.
 AI_TERM = re.compile(
-    r"\bA\.?I\b|(?i:\b(LLMs?|GenAI)\b|\b(large )?language models?\b|\bartificial intelligence\b|\bgenerative\b|\bChatGPT\b|\bCopilot\b|"
+    r"\bA\.?I\b|\bIA\b|(?i:\binteligência\s+artificial\b|\b(LLMs?|GenAI)\b|\b(large )?language models?\b|\bartificial intelligence\b|\bgenerative\b|\bChatGPT\b|\bCopilot\b|"
     r"\bClaude\b|\bmachine[- ]generated\b|\bvibe[- ]?cod\w*|\bcoding (agents?|assistants?)\b)")
 
 A = (r"(ai|a\.i\.|llms?|genai|generative ai|generative|language models?|artificial intelligence|chatgpt|copilot|"
@@ -98,6 +98,33 @@ ALLOWED = [
     rf"\b(welcome|accept)\w*\b[^.;,]{{0,50}}?{O}",
     rf"\b{A}[^.;]{{0,30}}\b(may|can) be used\b",
 ]
+# Brazilian Portuguese. Keep IA out of the English authorship patterns: lowercase
+# "ia" is also a verb. Match how a contribution was made, not a project's AI features.
+PT_AI = r"(?:ia|inteligência artificial|chatgpt|copilot|claude)\b"
+PT_TOOL = rf"(?:ferramentas? de )?{PT_AI}"
+PT_MADE = rf"\b(?:gerad|escrit|criad|produzid|assistid)[oa]s? (?:integralmente )?(?:por|pelo|pela|com) (?:a |o )?{PT_TOOL}"
+PT_USE = rf"\b(?:uso de|usou|usar|utilizou|utilizar) (?:a |o )?{PT_TOOL}"
+
+
+def _pt(patterns):
+    # Markdown can wrap a sentence between the authorship phrase and the tool.
+    return [pat.replace(" ", r"\s+") for pat in patterns]
+
+
+BANNED += _pt([
+    rf"\b(?:não (?:aceitamos|permitimos|enviem?|aceita)|rejeitamos|rejeita)\b[^.;]{{0,80}}?{PT_MADE}",
+    rf"{PT_MADE} (?:não (?:são|é) (?:aceit|permitid)|(?:serão|será) (?:recusad|rejeitad))[oa]s?\b",
+    rf"\b(?:é proibido|não é permitido|não pode|não permitimos) (?:o )?{PT_USE}",
+])
+DISCLOSE += _pt([
+    rf"\b(?:declare|declarar|informe|informar|mencione|indique)\b[^.;]{{0,60}}?{PT_USE}",
+    rf"(?:{PT_USE}|{PT_MADE})[^.;]{{0,70}}?\b(?:informe|declare|mencione|assisted-by|deve ser declarad[oa])\b",
+])
+ALLOWED += _pt([
+    rf"\b(?:pode|podem|é permitido) (?:usar|utilizar) (?:a |o )?{PT_TOOL}",
+    rf"\b(?:aceitamos|permitimos)\b[^.;,]{{0,60}}?{PT_MADE}",
+    rf"(?:{PT_USE}|{PT_MADE}|\bferramentas? de {PT_AI}) (?:é|são) (?:permitid|aceit|bem-vind)[oa]s?\b",
+])
 SENTENCE_END = re.compile(r"(?<=[.!?])\s+(?=[A-Z*_`\[>(-])|(?<=[.!?])\s*\n")
 
 
@@ -216,6 +243,11 @@ CLOSING = re.compile(r"\b(we|we'll|we will|maintainers|they|will be|are|is|gets?
 
 
 def _condition(low):
+    if re.search(r"\b(?:desde que|revise (?:cada linha|o resultado))\b", low):
+        return True
+    if re.search(r"\bsem (?:revisão|revisar|testar)\b", low) and not re.search(
+            r"\b(?:rejeitamos|recusamos|fechamos) sem revisão\b", low):
+        return True
     for m in CONDITION.finditer(low):
         clause = re.split(r"[,;:]", low[:m.start()])[-1]  # only the part of the sentence the "without" is in
         if m.group(0).startswith("without") and CLOSING.search(clause):
@@ -232,7 +264,7 @@ def classify_sentence(sentence):
             m = re.search(pat, low, re.M)
             if not m:
                 continue
-            if kind == "allowed" and re.search(r"\b(no|not|never)\s+(\w+\s+)?$", low[:m.start()]):
+            if kind == "allowed" and re.search(r"\b(no|not|never|não)\s+(\w+\s+)?$", low[:m.start()]):
                 continue  # "No AI generated media is allowed" is not a permission
             if kind == "banned" and _condition(low):
                 return "allowed", where[m.start()], True  # "we close AI PRs that were not reviewed" is a condition
@@ -250,7 +282,7 @@ def classify_paragraph(start, lines):
         if hit:
             kind, at, cond = hit
             # quote the line where the AI word sits, not where a long match happens to begin
-            term = re.search(rf"\b{A}", sentence[at:].lower())
+            term = re.search(rf"\b(?:{A}|ia\b|inteligência\s+artificial\b)", sentence[at:].lower())
             line, text = _line_of(start, lines, offset + at + (term.start() if term else 0))
             found.append((kind, line, text, cond))
     if not found:
